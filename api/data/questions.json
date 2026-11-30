@@ -1,0 +1,6329 @@
+[
+ {
+  "id": "e01",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "What does FBLA stand for?",
+  "options": [
+   "Future Business Leaders of America",
+   "Future Banking Leaders of America",
+   "Federation of Business Learners of America",
+   "Future Business Learners Association"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA stands for Future Business Leaders of America.",
+   "Close, but FBLA covers all of business, not just banking.",
+   "Not quite. FBLA is not a 'federation' and the word is 'Leaders', not 'Learners'.",
+   "The word is 'Leaders', and the name ends with 'of America', not 'Association'."
+  ]
+ },
+ {
+  "id": "e02",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "What are FBLA's official colors?",
+  "options": [
+   "Red and white",
+   "Blue and gold",
+   "Green and silver",
+   "Black and orange"
+  ],
+  "answer": 1,
+  "why": [
+   "Red and white are not FBLA's colors.",
+   "Correct! FBLA's official colors are blue and gold.",
+   "Green and silver are not FBLA's colors.",
+   "Black and orange are not FBLA's colors."
+  ]
+ },
+ {
+  "id": "e03",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "What is FBLA's motto?",
+  "options": [
+   "Learning to Do, Doing to Learn",
+   "Lead, Serve, Succeed",
+   "Service, Education, Progress",
+   "Think Big, Start Small"
+  ],
+  "answer": 2,
+  "why": [
+   "That phrase is part of the FFA motto, a different student organization.",
+   "This sounds good, but it is not FBLA's official motto.",
+   "Correct! FBLA's motto is 'Service, Education, Progress.'",
+   "That is a common business saying, not FBLA's motto."
+  ]
+ },
+ {
+  "id": "e04",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "What type of organization is FBLA?",
+  "options": [
+   "A government agency",
+   "A for-profit company",
+   "A professional sports league",
+   "A Career and Technical Student Organization (CTSO)"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA is not part of the government; it is a nonprofit student organization.",
+   "FBLA is a nonprofit, not a company that earns profit for owners.",
+   "FBLA has nothing to do with professional sports.",
+   "Correct! FBLA is a CTSO that helps students prepare for business careers."
+  ]
+ },
+ {
+  "id": "e05",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "Who came up with the idea for FBLA?",
+  "options": [
+   "Hamden L. Forkner",
+   "Henry Ford",
+   "Benjamin Franklin",
+   "Andrew Carnegie"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Hamden L. Forkner, a business educator, developed the idea for FBLA.",
+   "Henry Ford founded Ford Motor Company, not FBLA.",
+   "Benjamin Franklin lived long before FBLA existed (he died in 1790).",
+   "Andrew Carnegie was a steel industrialist, not FBLA's founder."
+  ]
+ },
+ {
+  "id": "e06",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "In which state was the very first FBLA chapter started?",
+  "options": [
+   "Virginia",
+   "Tennessee",
+   "California",
+   "New York"
+  ],
+  "answer": 1,
+  "why": [
+   "Virginia is where FBLA's national headquarters is today, but the first chapter was elsewhere.",
+   "Correct! The first chapter was chartered in Johnson City, Tennessee.",
+   "California has many chapters, but it was not home to the first one.",
+   "New York is where FBLA's idea was developed (at Columbia University), but the first chapter was in Tennessee."
+  ]
+ },
+ {
+  "id": "e07",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "In what year was the first FBLA chapter chartered?",
+  "options": [
+   "1937",
+   "1969",
+   "1942",
+   "1995"
+  ],
+  "answer": 2,
+  "why": [
+   "1937 is when Hamden Forkner developed the idea, not when the first chapter started.",
+   "1969 is when FBLA became its own independent nonprofit.",
+   "Correct! The first FBLA chapter was chartered in 1942.",
+   "By 1995 FBLA had been around for more than 50 years."
+  ]
+ },
+ {
+  "id": "e08",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "What is FBLA's biggest national conference called?",
+  "options": [
+   "The National Business Summit",
+   "The FBLA World Cup",
+   "The Annual Shareholders Meeting",
+   "The National Leadership Conference (NLC)"
+  ],
+  "answer": 3,
+  "why": [
+   "That is not the name of an FBLA conference.",
+   "FBLA competitions are not called a World Cup.",
+   "Shareholder meetings are for companies and their investors, not FBLA.",
+   "Correct! The NLC is held each summer, where members compete and attend workshops."
+  ]
+ },
+ {
+  "id": "e09",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "Where is FBLA's national headquarters?",
+  "options": [
+   "Reston, Virginia",
+   "Johnson City, Tennessee",
+   "Chicago, Illinois",
+   "Washington, D.C."
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA's national office is in Reston, Virginia.",
+   "Johnson City is where the first chapter started, not the headquarters.",
+   "Chicago is not home to FBLA's headquarters.",
+   "Close geographically! Reston is near Washington, D.C., but the office is in Virginia."
+  ]
+ },
+ {
+  "id": "e10",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which FBLA division is for college and university students?",
+  "options": [
+   "FBLA Middle School",
+   "FBLA Collegiate",
+   "FBLA Junior",
+   "FBLA High School"
+  ],
+  "answer": 1,
+  "why": [
+   "FBLA Middle School is for younger students.",
+   "Correct! FBLA Collegiate (formerly Phi Beta Lambda) is for college students.",
+   "There is no 'FBLA Junior' division.",
+   "FBLA High School is for high school students, not college students."
+  ]
+ },
+ {
+  "id": "e11",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Who usually leads (presides over) a local chapter meeting?",
+  "options": [
+   "The chapter treasurer",
+   "The chapter reporter",
+   "The chapter president",
+   "The national CEO"
+  ],
+  "answer": 2,
+  "why": [
+   "The treasurer handles money, not running the meeting.",
+   "The reporter handles publicity, not running the meeting.",
+   "Correct! The president presides over chapter meetings.",
+   "The national CEO leads the whole organization, not local meetings."
+  ]
+ },
+ {
+  "id": "e12",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which chapter officer takes the minutes (the written record) of a meeting?",
+  "options": [
+   "Treasurer",
+   "Parliamentarian",
+   "Historian",
+   "Secretary"
+  ],
+  "answer": 3,
+  "why": [
+   "The treasurer keeps track of money, not meeting minutes.",
+   "The parliamentarian advises on meeting rules.",
+   "The historian keeps a record of chapter activities over the year, like a scrapbook, but not the official minutes.",
+   "Correct! The secretary records the minutes of each meeting."
+  ]
+ },
+ {
+  "id": "e13",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which chapter officer is in charge of the chapter's money?",
+  "options": [
+   "Treasurer",
+   "Secretary",
+   "Reporter",
+   "Vice President"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The treasurer keeps financial records and reports on the chapter's funds.",
+   "The secretary keeps minutes and correspondence, not money.",
+   "The reporter shares chapter news and publicity.",
+   "The vice president helps the president and leads when the president is absent."
+  ]
+ },
+ {
+  "id": "e14",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which officer helps make sure meetings follow parliamentary procedure?",
+  "options": [
+   "Historian",
+   "Parliamentarian",
+   "Treasurer",
+   "Reporter"
+  ],
+  "answer": 1,
+  "why": [
+   "The historian keeps a record of chapter history and activities.",
+   "Correct! The parliamentarian advises the president on proper meeting rules.",
+   "The treasurer manages money.",
+   "The reporter handles publicity."
+  ]
+ },
+ {
+  "id": "e15",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which officer shares chapter news with the school and local media?",
+  "options": [
+   "Parliamentarian",
+   "Secretary",
+   "Reporter",
+   "Treasurer"
+  ],
+  "answer": 2,
+  "why": [
+   "The parliamentarian focuses on meeting rules.",
+   "The secretary keeps minutes, though they may help with communication.",
+   "Correct! The reporter publicizes chapter activities.",
+   "The treasurer handles money, not publicity."
+  ]
+ },
+ {
+  "id": "e16",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which officer keeps a scrapbook or record of the chapter's activities for the year?",
+  "options": [
+   "President",
+   "Treasurer",
+   "Parliamentarian",
+   "Historian"
+  ],
+  "answer": 3,
+  "why": [
+   "The president leads the chapter but does not usually keep its history record.",
+   "The treasurer keeps financial records, not the chapter's history.",
+   "The parliamentarian focuses on meeting rules.",
+   "Correct! The historian collects photos and records of the chapter's year."
+  ]
+ },
+ {
+  "id": "e17",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Who is the adult that guides and supervises a local FBLA chapter?",
+  "options": [
+   "The chapter adviser",
+   "The chapter president",
+   "The state governor",
+   "The school principal's assistant"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Every chapter has an adviser, usually a teacher, who guides the members.",
+   "The president is a student officer, not the adult adviser.",
+   "The state governor runs the state government, not FBLA chapters.",
+   "An assistant principal is not the FBLA adviser unless they volunteer for that role."
+  ]
+ },
+ {
+  "id": "e18",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "Which book is the standard guide for parliamentary procedure used by FBLA?",
+  "options": [
+   "The FBLA Yearbook",
+   "Robert's Rules of Order",
+   "The U.S. Constitution",
+   "The Wall Street Journal"
+  ],
+  "answer": 1,
+  "why": [
+   "There is no rulebook called the FBLA Yearbook for meetings.",
+   "Correct! FBLA uses Robert's Rules of Order (Newly Revised) to run meetings.",
+   "The Constitution is the law of the country, not a meeting rulebook.",
+   "The Wall Street Journal is a business newspaper, not a meeting guide."
+  ]
+ },
+ {
+  "id": "e19",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "What is a gavel used for in a meeting?",
+  "options": [
+   "To count votes",
+   "To collect dues",
+   "To help the presiding officer keep order",
+   "To decorate the stage"
+  ],
+  "answer": 2,
+  "why": [
+   "Votes are counted by members or tellers, not with a gavel.",
+   "Dues are collected by the treasurer.",
+   "Correct! The presiding officer taps the gavel to open meetings and keep order.",
+   "A gavel is a working tool, not decoration."
+  ]
+ },
+ {
+  "id": "e20",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "What should members wear at FBLA conferences?",
+  "options": [
+   "Pajamas",
+   "Gym clothes",
+   "Beach wear",
+   "Business professional attire"
+  ],
+  "answer": 3,
+  "why": [
+   "Pajamas are not appropriate for a professional conference.",
+   "Gym clothes are too casual for FBLA events.",
+   "Beach wear does not meet the FBLA dress code.",
+   "Correct! FBLA has a business professional dress code for conferences."
+  ]
+ },
+ {
+  "id": "e21",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which of these is an FBLA competitive event?",
+  "options": [
+   "Public Speaking",
+   "Free Throw Contest",
+   "Marching Band",
+   "Science Fair Volcano"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Public Speaking is a well-known FBLA competitive event.",
+   "Free throws are basketball, not FBLA.",
+   "Marching band is a music activity, not an FBLA event.",
+   "Science fair projects are not FBLA events."
+  ]
+ },
+ {
+  "id": "e22",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "What is a budget?",
+  "options": [
+   "A type of bank account",
+   "A plan for how you will earn and spend money",
+   "A loan from the government",
+   "A tax on purchases"
+  ],
+  "answer": 1,
+  "why": [
+   "A bank account holds money; a budget is a plan.",
+   "Correct! A budget plans your income and spending.",
+   "A loan is borrowed money, not a spending plan.",
+   "A tax on purchases is a sales tax, not a budget."
+  ]
+ },
+ {
+  "id": "e23",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "How do you calculate profit?",
+  "options": [
+   "Revenue + Expenses",
+   "Expenses − Revenue",
+   "Revenue − Expenses",
+   "Revenue × Expenses"
+  ],
+  "answer": 2,
+  "why": [
+   "Adding expenses makes the number bigger, but expenses reduce profit.",
+   "This is backwards and would give a loss when the business is profitable.",
+   "Correct! Profit is what's left after subtracting expenses from revenue.",
+   "Multiplying revenue and expenses has no business meaning."
+  ]
+ },
+ {
+  "id": "e24",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "What is an entrepreneur?",
+  "options": [
+   "A person who only works for the government",
+   "A type of bank loan",
+   "A person who inspects businesses",
+   "A person who starts and runs a business, taking on risk"
+  ],
+  "answer": 3,
+  "why": [
+   "Government workers are employees, not necessarily entrepreneurs.",
+   "An entrepreneur is a person, not a loan.",
+   "Inspectors check businesses; they don't start them.",
+   "Correct! Entrepreneurs create businesses and take the risk to earn a reward."
+  ]
+ },
+ {
+  "id": "e25",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "Which of these is a SERVICE rather than a good?",
+  "options": [
+   "A haircut",
+   "A pair of shoes",
+   "A smartphone",
+   "A box of cereal"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A haircut is work done for you, which is a service.",
+   "Shoes are a physical product, so they are a good.",
+   "A smartphone is a physical product, so it is a good.",
+   "Cereal is a physical product, so it is a good."
+  ]
+ },
+ {
+  "id": "e26",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "If more people want a product (demand goes up) and supply stays the same, what usually happens to the price?",
+  "options": [
+   "It goes down",
+   "It goes up",
+   "It stays exactly the same",
+   "It becomes free"
+  ],
+  "answer": 1,
+  "why": [
+   "Prices usually fall when demand drops, not when it rises.",
+   "Correct! Higher demand with the same supply usually pushes prices up.",
+   "When demand changes, the price usually changes too.",
+   "Higher demand makes things more valuable, not free."
+  ]
+ },
+ {
+  "id": "e27",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "What is the money a bank pays you for keeping money in a savings account called?",
+  "options": [
+   "A tax",
+   "A tariff",
+   "Interest",
+   "A fee"
+  ],
+  "answer": 2,
+  "why": [
+   "Taxes are paid to the government, not paid to you by a bank.",
+   "A tariff is a tax on imported goods.",
+   "Correct! Banks pay interest on savings.",
+   "A fee is money you pay the bank, not money it pays you."
+  ]
+ },
+ {
+  "id": "e28",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "What is the main purpose of a résumé?",
+  "options": [
+   "To list your favorite movies",
+   "To apply for a driver's license",
+   "To pay your taxes",
+   "To summarize your skills, experience and education for employers"
+  ],
+  "answer": 3,
+  "why": [
+   "Hobbies can appear briefly, but a résumé is mainly about work skills.",
+   "A driver's license application is a different form.",
+   "Taxes are filed with tax forms, not a résumé.",
+   "Correct! A résumé shows employers why you're a good fit."
+  ]
+ },
+ {
+  "id": "e29",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "Which of these is a NEED rather than a want?",
+  "options": [
+   "Food",
+   "Video games",
+   "Designer sneakers",
+   "Concert tickets"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Food is necessary to survive, so it is a need.",
+   "Video games are fun but not necessary, so they are a want.",
+   "You need shoes, but designer brands are a want.",
+   "Concerts are enjoyable but not necessary."
+  ]
+ },
+ {
+  "id": "e30",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "A customer is upset about a mistake. What is the best customer service response?",
+  "options": [
+   "Ignore them",
+   "Listen, apologize and help fix the problem",
+   "Argue until they leave",
+   "Tell them it's their fault"
+  ],
+  "answer": 1,
+  "why": [
+   "Ignoring customers makes the problem worse.",
+   "Correct! Listening and solving the problem builds trust and loyalty.",
+   "Arguing usually loses the customer.",
+   "Blaming the customer damages the relationship."
+  ]
+ },
+ {
+  "id": "e31",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "FBLA's mission focuses on inspiring and preparing students to become what?",
+  "options": [
+   "Professional athletes",
+   "Famous entertainers",
+   "Community-minded business leaders",
+   "Government politicians"
+  ],
+  "answer": 2,
+  "why": [
+   "FBLA is about business and leadership, not sports.",
+   "FBLA is not focused on entertainment careers.",
+   "Correct! FBLA prepares students to become community-minded business leaders in a global society.",
+   "Some members may enter politics, but that is not FBLA's mission."
+  ]
+ },
+ {
+  "id": "e32",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which FBLA division is designed for middle school students?",
+  "options": [
+   "FBLA Collegiate",
+   "FBLA Professional",
+   "FBLA Elementary",
+   "FBLA Middle School"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA Collegiate is for college students.",
+   "FBLA Professional is for adults and alumni who support FBLA.",
+   "There is no FBLA Elementary division.",
+   "Correct! FBLA Middle School is for middle school students."
+  ]
+ },
+ {
+  "id": "e33",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "At what level do members usually compete before going to the National Leadership Conference?",
+  "options": [
+   "State Leadership Conference",
+   "International Olympics",
+   "City Council Meeting",
+   "School Board Meeting"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Members typically qualify for nationals by placing at their State Leadership Conference.",
+   "The Olympics are a sports event, not FBLA.",
+   "City council meetings are local government meetings.",
+   "School board meetings are about running school districts."
+  ]
+ },
+ {
+  "id": "e34",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "Why do FBLA chapters do community service projects?",
+  "options": [
+   "Only to earn money for members",
+   "To help the community while building leadership skills",
+   "Because it's required by law",
+   "To skip classes"
+  ],
+  "answer": 1,
+  "why": [
+   "Service is about helping others, not personal profit.",
+   "Correct! Service is part of FBLA's motto and builds leadership.",
+   "No law requires FBLA chapters to do service.",
+   "Service projects are not a way to skip school."
+  ]
+ },
+ {
+  "id": "e35",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "What does CTSO stand for?",
+  "options": [
+   "Certified Teacher Support Office",
+   "Corporate Training and Sales Organization",
+   "Career and Technical Student Organization",
+   "Community Team Service Office"
+  ],
+  "answer": 2,
+  "why": [
+   "That is not what CTSO stands for.",
+   "That sounds business-like, but it is not the meaning of CTSO.",
+   "Correct! FBLA is a Career and Technical Student Organization.",
+   "That is not what CTSO stands for."
+  ]
+ },
+ {
+  "id": "e36",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "In a meeting, what is a 'motion'?",
+  "options": [
+   "A dance move",
+   "A request to leave early",
+   "A vote count",
+   "A formal proposal for the group to take action"
+  ],
+  "answer": 3,
+  "why": [
+   "In meetings, 'motion' has nothing to do with dancing.",
+   "Leaving early isn't a motion.",
+   "Counting votes happens after a motion is discussed.",
+   "Correct! A motion is a formal proposal, like 'I move that we hold a car wash.'"
+  ]
+ },
+ {
+  "id": "e37",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "After a member makes a main motion, what usually needs to happen next?",
+  "options": [
+   "Another member seconds it",
+   "The meeting ends",
+   "Everyone votes immediately without discussion",
+   "The treasurer approves it"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A second shows at least one other member wants to discuss it.",
+   "The meeting continues so the motion can be handled.",
+   "Main motions are usually discussed (debated) before voting.",
+   "The treasurer doesn't approve motions; the members vote."
+  ]
+ },
+ {
+  "id": "e38",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "What does it mean to 'adjourn' a meeting?",
+  "options": [
+   "To start the meeting",
+   "To end the meeting",
+   "To take a vote",
+   "To read the minutes"
+  ],
+  "answer": 1,
+  "why": [
+   "Starting a meeting is 'calling it to order'.",
+   "Correct! Adjourning formally ends the meeting.",
+   "Voting is a separate step.",
+   "Reading minutes is a step near the beginning of a meeting."
+  ]
+ },
+ {
+  "id": "e39",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "What is a quorum?",
+  "options": [
+   "A type of motion",
+   "The chapter's bank account",
+   "The minimum number of members needed to conduct business",
+   "The person who runs the meeting"
+  ],
+  "answer": 2,
+  "why": [
+   "A quorum is a number of people, not a motion.",
+   "A quorum has nothing to do with money.",
+   "Correct! Without a quorum, the group can't officially make decisions.",
+   "The person who runs the meeting is the presiding officer (chair)."
+  ]
+ },
+ {
+  "id": "e40",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "Which of these is one of the '4 Ps' of marketing?",
+  "options": [
+   "Payroll",
+   "Patent",
+   "Partnership",
+   "Promotion"
+  ],
+  "answer": 3,
+  "why": [
+   "Payroll is about paying employees, not marketing.",
+   "A patent protects inventions; it's not one of the 4 Ps.",
+   "A partnership is a type of business ownership.",
+   "Correct! The 4 Ps are Product, Price, Place and Promotion."
+  ]
+ },
+ {
+  "id": "e41",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "When you buy something with a credit card, what are you really doing?",
+  "options": [
+   "Borrowing money that you must pay back",
+   "Using money from your savings",
+   "Getting the item for free",
+   "Paying with a gift card"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Credit cards are loans, and unpaid balances can grow with interest.",
+   "Debit cards use your own money; credit cards borrow money.",
+   "Nothing is free; you must pay the bill later.",
+   "Gift cards are prepaid; credit cards are borrowed money."
+  ]
+ },
+ {
+  "id": "e42",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "A business owned and run by one person is called a…",
+  "options": [
+   "Corporation",
+   "Sole proprietorship",
+   "Partnership",
+   "Cooperative"
+  ],
+  "answer": 1,
+  "why": [
+   "A corporation is a legal entity, usually owned by many shareholders.",
+   "Correct! A sole proprietorship has one owner.",
+   "A partnership has two or more owners.",
+   "A cooperative is owned by its members."
+  ]
+ },
+ {
+  "id": "e43",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "What does owning a share of stock mean?",
+  "options": [
+   "You lent money to a company",
+   "You work for the company",
+   "You own a small piece of the company",
+   "You are the company's customer"
+  ],
+  "answer": 2,
+  "why": [
+   "Lending money to a company is buying a bond, not stock.",
+   "Employees work for a company; owning stock makes you a part owner.",
+   "Correct! A share of stock is a small slice of ownership.",
+   "Customers buy products; shareholders own part of the company."
+  ]
+ },
+ {
+  "id": "e44",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "In business, what does 'networking' mean?",
+  "options": [
+   "Fixing computer cables",
+   "Playing online games",
+   "Watching TV",
+   "Building professional relationships with people"
+  ],
+  "answer": 3,
+  "why": [
+   "That is IT networking, a different meaning.",
+   "Gaming isn't professional networking.",
+   "TV is not networking.",
+   "Correct! Networking means making connections that can help your career."
+  ]
+ },
+ {
+  "id": "e45",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "Which of these is an example of ethical behavior at work?",
+  "options": [
+   "Reporting your hours honestly",
+   "Taking supplies home for personal use",
+   "Sharing a coworker's private information",
+   "Copying a competitor's work and calling it yours"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Honesty is the foundation of business ethics.",
+   "Taking company supplies for personal use is a form of theft.",
+   "Sharing private information breaks trust and may break the law.",
+   "Passing off others' work as your own is dishonest."
+  ]
+ },
+ {
+  "id": "e46",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "What is an 'elevator pitch'?",
+  "options": [
+   "A sales pitch for elevators",
+   "A short, persuasive introduction of yourself or an idea",
+   "A baseball term",
+   "A loud speech"
+  ],
+  "answer": 1,
+  "why": [
+   "It isn't about selling elevators.",
+   "Correct! It's short enough to deliver during an elevator ride, about 30 to 60 seconds.",
+   "It's a business term, not a sports term.",
+   "It's about being brief and clear, not loud."
+  ]
+ },
+ {
+  "id": "e47",
+  "level": "easy",
+  "topic": "Parliamentary Procedure",
+  "q": "What is a meeting agenda?",
+  "options": [
+   "A list of members' phone numbers",
+   "The chapter budget",
+   "A list of topics to cover in the meeting, in order",
+   "A thank-you note"
+  ],
+  "answer": 2,
+  "why": [
+   "A member directory lists contact information.",
+   "A budget plans money.",
+   "Correct! An agenda keeps a meeting organized.",
+   "A thank-you note is a courtesy, not an agenda."
+  ]
+ },
+ {
+  "id": "e48",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "Which of these is an ASSET for a business?",
+  "options": [
+   "A loan the business owes",
+   "Unpaid bills",
+   "Taxes owed",
+   "Cash in the bank"
+  ],
+  "answer": 3,
+  "why": [
+   "A loan owed is a liability, money the business must pay.",
+   "Unpaid bills are liabilities.",
+   "Taxes owed are liabilities.",
+   "Correct! Cash is something of value the business owns, so it's an asset."
+  ]
+ },
+ {
+  "id": "e49",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which groups of students can join FBLA?",
+  "options": [
+   "Middle school, high school and college students",
+   "Only college students",
+   "Only students who own a business",
+   "Only students in grade 12"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA has divisions for middle school, high school and college students.",
+   "FBLA welcomes younger students too.",
+   "You don't need to own a business to join.",
+   "Students in many grades can join FBLA."
+  ]
+ },
+ {
+  "id": "e50",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "Which is the best thing to do before a job interview?",
+  "options": [
+   "Show up late to look relaxed",
+   "Research the company",
+   "Wear the most casual clothes you own",
+   "Avoid preparing so you sound natural"
+  ],
+  "answer": 1,
+  "why": [
+   "Arriving late makes a bad first impression.",
+   "Correct! Knowing about the company helps you answer and ask good questions.",
+   "Dress professionally for interviews.",
+   "Preparation helps you feel confident and give strong answers."
+  ]
+ },
+ {
+  "id": "m01",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "In what year did Hamden L. Forkner develop the concept of FBLA?",
+  "options": [
+   "1937",
+   "1942",
+   "1958",
+   "1969"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Forkner developed the FBLA concept in 1937.",
+   "1942 is when the first chapter was chartered, five years after the idea.",
+   "1958 is when the college division (Phi Beta Lambda) began.",
+   "1969 is when FBLA became an independent nonprofit."
+  ]
+ },
+ {
+  "id": "m02",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "Hamden L. Forkner developed the FBLA concept while at which school?",
+  "options": [
+   "Harvard Business School",
+   "Teachers College, Columbia University",
+   "Stanford University",
+   "University of Tennessee"
+  ],
+  "answer": 1,
+  "why": [
+   "Harvard is famous for business, but it is not where FBLA began.",
+   "Correct! Forkner was a professor at Teachers College, Columbia University in New York.",
+   "Stanford is not connected to FBLA's founding.",
+   "The first chapter was in Tennessee, but the idea came from Columbia's Teachers College."
+  ]
+ },
+ {
+  "id": "m03",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "In which city was the first FBLA chapter chartered?",
+  "options": [
+   "Reston, Virginia",
+   "Nashville, Tennessee",
+   "Johnson City, Tennessee",
+   "New York City, New York"
+  ],
+  "answer": 2,
+  "why": [
+   "Reston is the national headquarters today, not the first chapter's city.",
+   "Right state, wrong city.",
+   "Correct! The first chapter was at Science Hill High School in Johnson City, Tennessee.",
+   "New York is where the idea started, not the first chapter."
+  ]
+ },
+ {
+  "id": "m04",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "Which organization officially agreed to sponsor FBLA in 1940?",
+  "options": [
+   "The U.S. Chamber of Commerce",
+   "The Federal Reserve",
+   "The U.S. Department of Labor",
+   "The National Council for Business Education"
+  ],
+  "answer": 3,
+  "why": [
+   "The Chamber of Commerce supports businesses but did not sponsor FBLA's start.",
+   "The Federal Reserve is the central bank and does not sponsor student groups.",
+   "The Department of Labor is a government agency, not FBLA's sponsor.",
+   "Correct! The National Council for Business Education accepted sponsorship of FBLA in 1940."
+  ]
+ },
+ {
+  "id": "m05",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "In what year was the college division, originally called Phi Beta Lambda, formed?",
+  "options": [
+   "1958",
+   "1937",
+   "1994",
+   "2022"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Phi Beta Lambda, the postsecondary division, was formed in 1958.",
+   "1937 is when the overall FBLA idea was developed.",
+   "1994 is when the middle school division was created.",
+   "2022 is when Phi Beta Lambda was renamed FBLA Collegiate."
+  ]
+ },
+ {
+  "id": "m06",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "In what year did FBLA become an independent, nonprofit educational association with its own board of directors?",
+  "options": [
+   "1942",
+   "1969",
+   "1987",
+   "2001"
+  ],
+  "answer": 1,
+  "why": [
+   "1942 is when the first chapter was chartered.",
+   "Correct! In 1969 FBLA-PBL, Inc. became an independent nonprofit.",
+   "1987 is not the year FBLA became independent.",
+   "FBLA was independent long before 2001."
+  ]
+ },
+ {
+  "id": "m07",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "In what year was the middle school division (originally FBLA-Middle Level) created?",
+  "options": [
+   "1958",
+   "1969",
+   "1994",
+   "2010"
+  ],
+  "answer": 2,
+  "why": [
+   "1958 is when the college division started.",
+   "1969 is when FBLA became independent.",
+   "Correct! The middle school division was created in 1994.",
+   "The middle school division already existed by 2010."
+  ]
+ },
+ {
+  "id": "m08",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "In 2022, what was Phi Beta Lambda renamed?",
+  "options": [
+   "FBLA Professional",
+   "FBLA University",
+   "Business Leaders Alliance",
+   "FBLA Collegiate"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA Professional is the division for adults and alumni.",
+   "There is no 'FBLA University' division.",
+   "This is not an FBLA division name.",
+   "Correct! In 2022 Phi Beta Lambda became FBLA Collegiate."
+  ]
+ },
+ {
+  "id": "m09",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "How does the FBLA Creed begin?",
+  "options": [
+   "\"I believe education is the right of every person.\"",
+   "\"I pledge allegiance to business.\"",
+   "\"We the members, in order to form a more perfect chapter…\"",
+   "\"Leadership is earned, not given.\""
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The FBLA Creed opens with 'I believe education is the right of every person.'",
+   "This is not part of the FBLA Creed.",
+   "This imitates the U.S. Constitution, not the FBLA Creed.",
+   "This is a nice quote, but not the Creed's opening."
+  ]
+ },
+ {
+  "id": "m10",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "During which season is the National Leadership Conference usually held?",
+  "options": [
+   "Winter",
+   "Summer",
+   "Fall",
+   "Spring"
+  ],
+  "answer": 1,
+  "why": [
+   "Winter is busy with chapter and regional activities, but not NLC.",
+   "Correct! NLC is held each summer, usually in late June or early July.",
+   "FBLA has fall leadership events, but NLC is in summer.",
+   "Spring is when most State Leadership Conferences happen."
+  ]
+ },
+ {
+  "id": "m11",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "In which type of FBLA event do competitors act out a business scenario in front of judges?",
+  "options": [
+   "Objective test",
+   "Production event",
+   "Role play",
+   "Written report"
+  ],
+  "answer": 2,
+  "why": [
+   "Objective tests are multiple-choice exams.",
+   "Production events focus on creating a product or skill demonstration.",
+   "Correct! In role play events, you respond to a business situation as if it were real.",
+   "Written reports are submitted documents, not acted out."
+  ]
+ },
+ {
+  "id": "m12",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "What do FBLA objective test events mainly measure?",
+  "options": [
+   "Public speaking skills",
+   "Teamwork during a skit",
+   "Artistic design ability",
+   "Knowledge, through a timed multiple-choice test"
+  ],
+  "answer": 3,
+  "why": [
+   "Speaking is judged in presentation or speaking events.",
+   "Skits are part of role plays or presentations.",
+   "Design is judged in events like Graphic Design.",
+   "Correct! Objective tests measure knowledge of a subject like Accounting or Economics."
+  ]
+ },
+ {
+  "id": "m13",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion is used to stop debate and vote right away?",
+  "options": [
+   "Previous Question",
+   "Amend",
+   "Refer to a Committee",
+   "Recess"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! 'Previous Question' closes debate and needs a two-thirds vote.",
+   "Amend changes the wording of a motion.",
+   "Refer sends the motion to a committee for study.",
+   "Recess is a short break in the meeting."
+  ]
+ },
+ {
+  "id": "m14",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "What vote is normally needed to pass a main motion?",
+  "options": [
+   "Two-thirds",
+   "A majority (more than half of votes cast)",
+   "Unanimous",
+   "One-quarter"
+  ],
+  "answer": 1,
+  "why": [
+   "Two-thirds is needed for motions that limit rights, like closing debate.",
+   "Correct! A main motion passes with a majority vote.",
+   "Unanimous consent is used for routine matters, not required for main motions.",
+   "One-quarter is far too low to pass a motion."
+  ]
+ },
+ {
+  "id": "m15",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion changes the wording of a pending motion?",
+  "options": [
+   "Adjourn",
+   "Lay on the Table",
+   "Amend",
+   "Previous Question"
+  ],
+  "answer": 2,
+  "why": [
+   "Adjourn ends the meeting.",
+   "Lay on the Table temporarily sets a motion aside.",
+   "Correct! Amend changes a motion by adding, striking out or substituting words.",
+   "Previous Question ends debate."
+  ]
+ },
+ {
+  "id": "m16",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion sends an issue to a smaller group for study?",
+  "options": [
+   "Amend",
+   "Adjourn",
+   "Point of Order",
+   "Refer to a Committee"
+  ],
+  "answer": 3,
+  "why": [
+   "Amend changes the wording but keeps the motion with the whole group.",
+   "Adjourn ends the meeting.",
+   "Point of Order points out a rule being broken.",
+   "Correct! Referring (Commit) sends the motion to a committee to study and report back."
+  ]
+ },
+ {
+  "id": "m17",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "When should a member use a 'Point of Order'?",
+  "options": [
+   "When a rule of the meeting is being broken",
+   "When they want to end the meeting",
+   "When they want a snack break",
+   "When they want to change a motion"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A Point of Order calls attention to a rule violation.",
+   "Ending the meeting is done with a motion to adjourn.",
+   "A break is a motion to recess.",
+   "Changing a motion is done by amending."
+  ]
+ },
+ {
+  "id": "m18",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "Two taps of the gavel usually mean what?",
+  "options": [
+   "The meeting is over",
+   "The meeting is called to order",
+   "Everyone stands",
+   "A vote has failed"
+  ],
+  "answer": 1,
+  "why": [
+   "One tap usually follows the announcement of adjournment.",
+   "Correct! Two taps call the meeting to order.",
+   "Three taps signal members to stand.",
+   "Vote results are announced aloud, not with two taps."
+  ]
+ },
+ {
+  "id": "m19",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "After a meeting is called to order, what usually comes next in the standard order of business?",
+  "options": [
+   "New business",
+   "Adjournment",
+   "Reading and approval of the minutes",
+   "Announcements"
+  ],
+  "answer": 2,
+  "why": [
+   "New business comes later in the meeting.",
+   "Adjournment is the last step.",
+   "Correct! Approving the last meeting's minutes comes early.",
+   "Announcements come near the end."
+  ]
+ },
+ {
+  "id": "m20",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "If the chapter president is absent, who normally presides over the meeting?",
+  "options": [
+   "The secretary",
+   "The adviser",
+   "The treasurer",
+   "The vice president"
+  ],
+  "answer": 3,
+  "why": [
+   "The secretary takes minutes and does not normally preside.",
+   "The adviser guides the chapter, but student officers run meetings.",
+   "The treasurer handles money.",
+   "Correct! The vice president presides when the president is absent."
+  ]
+ },
+ {
+  "id": "m21",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which month is Career and Technical Education (CTE) Month, which FBLA chapters celebrate?",
+  "options": [
+   "February",
+   "May",
+   "September",
+   "December"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! February is CTE Month, and many chapters celebrate FBLA Week then too.",
+   "May is not CTE Month.",
+   "September is not CTE Month.",
+   "December is not CTE Month."
+  ]
+ },
+ {
+  "id": "m22",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "What are the four levels of FBLA's Business Achievement Awards (BAA)?",
+  "options": [
+   "Bronze, Silver, Gold, Platinum",
+   "Future, Business, Leader, America",
+   "Rookie, Pro, All-Star, Legend",
+   "Service, Education, Progress, Leadership"
+  ],
+  "answer": 1,
+  "why": [
+   "Those sound like medal levels, but not BAA.",
+   "Correct! The BAA levels spell out the organization's name: Future, Business, Leader, America.",
+   "Those are sports-style levels, not BAA.",
+   "'Service, Education, Progress' is FBLA's motto, not the BAA levels."
+  ]
+ },
+ {
+  "id": "m23",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "What does FBLA's Community Service Awards program recognize?",
+  "options": [
+   "The best fundraiser",
+   "The highest test score",
+   "Members' volunteer service hours",
+   "Perfect attendance"
+  ],
+  "answer": 2,
+  "why": [
+   "Fundraising may be part of projects, but this award is about service hours.",
+   "Test scores are recognized in competitive events.",
+   "Correct! Members earn Community Service Awards for documented volunteer hours.",
+   "Attendance is not what this program recognizes."
+  ]
+ },
+ {
+  "id": "m24",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "Who is the FBLA Professional division for?",
+  "options": [
+   "Middle school students",
+   "High school seniors only",
+   "College freshmen only",
+   "Alumni and adults who support FBLA"
+  ],
+  "answer": 3,
+  "why": [
+   "Middle schoolers belong to FBLA Middle School.",
+   "High school students belong to FBLA High School.",
+   "College students belong to FBLA Collegiate.",
+   "Correct! FBLA Professional connects alumni, business people and supporters."
+  ]
+ },
+ {
+  "id": "m25",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "Which is the basic accounting equation?",
+  "options": [
+   "Assets = Liabilities + Owner's Equity",
+   "Assets = Revenue − Expenses",
+   "Liabilities = Assets + Equity",
+   "Equity = Revenue + Liabilities"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Everything a business owns is funded by debts or by owners.",
+   "Revenue minus expenses gives net income, not assets.",
+   "This has the pieces in the wrong order.",
+   "This combines unrelated items."
+  ]
+ },
+ {
+  "id": "m26",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What is the difference between gross pay and net pay?",
+  "options": [
+   "They are the same thing",
+   "Net pay is what you take home after taxes and deductions",
+   "Gross pay is after taxes",
+   "Net pay includes your bonus only"
+  ],
+  "answer": 1,
+  "why": [
+   "They're different; deductions make net pay smaller.",
+   "Correct! Gross pay is your total earnings; net pay is what's left after deductions.",
+   "Gross pay is before taxes and deductions.",
+   "Net pay is all take-home pay, not just bonuses."
+  ]
+ },
+ {
+  "id": "m27",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "You choose to work a shift instead of going to a movie. What is the movie in this decision?",
+  "options": [
+   "Your profit",
+   "Your revenue",
+   "Your opportunity cost",
+   "Your sunk cost"
+  ],
+  "answer": 2,
+  "why": [
+   "Profit is money left after expenses.",
+   "Revenue is money earned from sales.",
+   "Correct! Opportunity cost is the value of the next-best choice you give up.",
+   "A sunk cost is money already spent that can't be recovered."
+  ]
+ },
+ {
+  "id": "m28",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What makes compound interest powerful?",
+  "options": [
+   "It is never taxed",
+   "It only applies to loans",
+   "It stays the same every year",
+   "You earn interest on your interest, so growth speeds up"
+  ],
+  "answer": 3,
+  "why": [
+   "Interest is often taxable.",
+   "Compound interest applies to savings and investments too.",
+   "Compound interest grows each period.",
+   "Correct! Interest is added to your balance, so the next round earns even more."
+  ]
+ },
+ {
+  "id": "m29",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is inflation?",
+  "options": [
+   "A general rise in prices over time",
+   "A drop in unemployment",
+   "An increase in imports",
+   "A tax on savings"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! With inflation, each dollar buys a little less.",
+   "Unemployment is a separate measure.",
+   "Imports relate to trade, not inflation directly.",
+   "Inflation is not a tax, though it reduces buying power."
+  ]
+ },
+ {
+  "id": "m30",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What does GDP (Gross Domestic Product) measure?",
+  "options": [
+   "The national debt",
+   "The total value of goods and services produced in a country",
+   "The number of people employed",
+   "The total value of the stock market"
+  ],
+  "answer": 1,
+  "why": [
+   "National debt is what the government owes.",
+   "Correct! GDP measures a country's total economic output.",
+   "Employment is measured by labor statistics.",
+   "The stock market's value is not GDP."
+  ]
+ },
+ {
+  "id": "m31",
+  "level": "medium",
+  "topic": "Management & Leadership",
+  "q": "In a SWOT analysis, what does the 'O' stand for?",
+  "options": [
+   "Operations",
+   "Objectives",
+   "Opportunities",
+   "Obligations"
+  ],
+  "answer": 2,
+  "why": [
+   "Operations are how a business runs, not part of SWOT.",
+   "Objectives are goals, not part of SWOT.",
+   "Correct! SWOT stands for Strengths, Weaknesses, Opportunities and Threats.",
+   "Obligations are not part of SWOT."
+  ]
+ },
+ {
+  "id": "m32",
+  "level": "medium",
+  "topic": "Business Law & Ethics",
+  "q": "What is the main advantage of forming an LLC (limited liability company)?",
+  "options": [
+   "No taxes at all",
+   "It can't be sued",
+   "Only one person can own it",
+   "Owners' personal assets are generally protected from business debts"
+  ],
+  "answer": 3,
+  "why": [
+   "LLCs still pay taxes, usually through their owners.",
+   "An LLC can be sued; the owners are protected personally.",
+   "LLCs can have one or many owners.",
+   "Correct! Limited liability protects personal property like a home or car."
+  ]
+ },
+ {
+  "id": "m33",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "What is a 'target market'?",
+  "options": [
+   "The specific group of customers a business aims to reach",
+   "A shopping mall",
+   "The stock market",
+   "A competitor's customers only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A target market is the group most likely to buy your product.",
+   "A mall is a place to sell, not a target market.",
+   "The stock market is for buying and selling company shares.",
+   "A target market can include anyone likely to buy, not just a competitor's customers."
+  ]
+ },
+ {
+  "id": "m34",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "What is the break-even point?",
+  "options": [
+   "When a business makes its first million",
+   "When total revenue equals total costs, so there's no profit or loss",
+   "When a business closes",
+   "When prices are cut in half"
+  ],
+  "answer": 1,
+  "why": [
+   "Making a million has nothing to do with break-even.",
+   "Correct! Beyond the break-even point, the business starts earning profit.",
+   "Closing is different from break-even.",
+   "Cutting prices doesn't define break-even."
+  ]
+ },
+ {
+  "id": "m35",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "Which of these is usually a FIXED cost for a business?",
+  "options": [
+   "Raw materials",
+   "Shipping per order",
+   "Monthly rent",
+   "Sales commissions"
+  ],
+  "answer": 2,
+  "why": [
+   "Materials rise with production, so they're variable.",
+   "Shipping depends on order volume, so it's variable.",
+   "Correct! Rent stays the same no matter how much you sell.",
+   "Commissions rise with sales, so they're variable."
+  ]
+ },
+ {
+  "id": "m36",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "Which factor has the biggest impact on a FICO credit score?",
+  "options": [
+   "Your income",
+   "Your age",
+   "The number of bank accounts you have",
+   "Your payment history"
+  ],
+  "answer": 3,
+  "why": [
+   "Income isn't part of your credit score.",
+   "Age itself isn't scored, though length of credit history is.",
+   "Bank accounts aren't part of a credit score.",
+   "Correct! Paying bills on time is the biggest factor (about 35%)."
+  ]
+ },
+ {
+  "id": "m37",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What does it mean to diversify investments?",
+  "options": [
+   "Spread money across different investments to lower risk",
+   "Put all your money in one company",
+   "Only keep cash under the mattress",
+   "Buy only lottery tickets"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Diversifying means one bad investment won't sink everything.",
+   "That is the opposite of diversification and is riskier.",
+   "Cash at home earns nothing and can be lost or stolen.",
+   "Lottery tickets are gambling, not investing."
+  ]
+ },
+ {
+  "id": "m38",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "When you buy a bond, what are you doing?",
+  "options": [
+   "Buying ownership in a company",
+   "Lending money to a company or government in exchange for interest",
+   "Opening a checking account",
+   "Buying insurance"
+  ],
+  "answer": 1,
+  "why": [
+   "Ownership is stock, not bonds.",
+   "Correct! Bonds are loans you make, which are repaid with interest.",
+   "A checking account is for everyday banking.",
+   "Insurance protects against risk; it is not a bond."
+  ]
+ },
+ {
+  "id": "m39",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "What are a chapter's bylaws?",
+  "options": [
+   "The chapter's social media posts",
+   "A list of fundraisers",
+   "The written rules that govern how the chapter operates",
+   "The meeting snack schedule"
+  ],
+  "answer": 2,
+  "why": [
+   "Social media posts are publicity, not rules.",
+   "Fundraisers are activities, not governing rules.",
+   "Correct! Bylaws cover things like officer duties, elections and dues.",
+   "Snack schedules are not bylaws."
+  ]
+ },
+ {
+  "id": "m40",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "What should meeting minutes mainly record?",
+  "options": [
+   "Every word everyone said",
+   "Only the jokes",
+   "Only the president's opinions",
+   "What was done: motions, votes and decisions"
+  ],
+  "answer": 3,
+  "why": [
+   "Minutes are a record of actions, not a full transcript.",
+   "Jokes aren't part of the official record.",
+   "Minutes should be neutral and not reflect opinions.",
+   "Correct! Minutes record actions taken, not every word."
+  ]
+ },
+ {
+  "id": "m41",
+  "level": "medium",
+  "topic": "Careers & Communication",
+  "q": "Which of these is a 'soft skill'?",
+  "options": [
+   "Communication",
+   "Typing speed",
+   "Spreadsheet formulas",
+   "Coding in Python"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Soft skills are people skills like communication and teamwork.",
+   "Typing speed is a hard (technical) skill.",
+   "Spreadsheet skills are hard skills.",
+   "Programming is a hard skill."
+  ]
+ },
+ {
+  "id": "m42",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "A market where one company is the only seller of a product is called a…",
+  "options": [
+   "Perfect competition",
+   "Monopoly",
+   "Oligopoly",
+   "Partnership"
+  ],
+  "answer": 1,
+  "why": [
+   "Perfect competition has many sellers.",
+   "Correct! A monopoly has a single seller and no close substitutes.",
+   "An oligopoly has a few large sellers.",
+   "A partnership is a type of business ownership, not a market structure."
+  ]
+ },
+ {
+  "id": "m43",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is a recession?",
+  "options": [
+   "A sudden rise in stock prices",
+   "A tax increase",
+   "A significant decline in economic activity lasting months",
+   "A new product launch"
+  ],
+  "answer": 2,
+  "why": [
+   "Rising stock prices usually signal growth.",
+   "Tax increases are government policy, not a recession.",
+   "Correct! Recessions usually bring falling output and rising unemployment.",
+   "A product launch is a business event."
+  ]
+ },
+ {
+  "id": "m44",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "What is a brand?",
+  "options": [
+   "Only the company's logo",
+   "The price of a product",
+   "The store where a product is sold",
+   "The name, image and reputation that set a company apart"
+  ],
+  "answer": 3,
+  "why": [
+   "A logo is part of a brand, but a brand is much bigger.",
+   "Price is one of the 4 Ps, not the brand itself.",
+   "That's 'place' in the marketing mix.",
+   "Correct! A brand is how customers recognize and feel about a company."
+  ]
+ },
+ {
+  "id": "m45",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "Surveys and focus groups are examples of what?",
+  "options": [
+   "Market research",
+   "Accounting",
+   "Payroll",
+   "Manufacturing"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Market research gathers information about customers and markets.",
+   "Accounting tracks financial information.",
+   "Payroll pays employees.",
+   "Manufacturing makes products."
+  ]
+ },
+ {
+  "id": "m46",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "You invest $100 and get back $120. What is your return on investment (ROI)?",
+  "options": [
+   "120%",
+   "20%",
+   "2%",
+   "12%"
+  ],
+  "answer": 1,
+  "why": [
+   "$120 is the total returned, but the gain is only $20.",
+   "Correct! ROI = gain ÷ cost = $20 ÷ $100 = 20%.",
+   "That's ten times too small.",
+   "That would mean a $12 gain."
+  ]
+ },
+ {
+  "id": "m47",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "How do members usually earn a spot to compete at the National Leadership Conference?",
+  "options": [
+   "By paying an extra fee",
+   "By being chapter president",
+   "By placing at their State Leadership Conference",
+   "By selling the most fundraiser items"
+  ],
+  "answer": 2,
+  "why": [
+   "Registration fees exist, but money doesn't earn a competition spot.",
+   "Holding an office doesn't automatically qualify you to compete.",
+   "Correct! Top finishers at state usually advance to nationals.",
+   "Fundraising doesn't determine competitive eligibility."
+  ]
+ },
+ {
+  "id": "m48",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which FBLA event asks competitors to write a plan for a new business and present it?",
+  "options": [
+   "Accounting",
+   "Impromptu Speaking",
+   "Job Interview",
+   "Business Plan"
+  ],
+  "answer": 3,
+  "why": [
+   "Accounting is an objective test about financial records.",
+   "Impromptu Speaking gives you a topic with little prep time.",
+   "Job Interview focuses on applying for a position.",
+   "Correct! Business Plan involves writing a plan and presenting it to judges."
+  ]
+ },
+ {
+  "id": "m49",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "What does 'majority vote' mean?",
+  "options": [
+   "More than half of the votes cast",
+   "Exactly half of the votes",
+   "Two-thirds of the votes",
+   "Every member agrees"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A majority is more than half of the votes cast.",
+   "Exactly half is a tie, which fails.",
+   "Two-thirds is a higher threshold for special motions.",
+   "That's unanimous, not majority."
+  ]
+ },
+ {
+  "id": "m50",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "Which phrase best describes FBLA's vision?",
+  "options": [
+   "To be the largest sports club",
+   "To be the premier student business organization",
+   "To replace business classes in schools",
+   "To run businesses for profit"
+  ],
+  "answer": 1,
+  "why": [
+   "FBLA is not a sports club.",
+   "Correct! FBLA's vision is to be the premier student business organization.",
+   "FBLA supports business education; it doesn't replace classes.",
+   "FBLA is a nonprofit focused on education."
+  ]
+ },
+ {
+  "id": "h01",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "On what date was the first FBLA chapter chartered?",
+  "options": [
+   "February 3, 1942",
+   "July 4, 1937",
+   "September 1, 1958",
+   "November 15, 1969"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The first chapter was chartered on February 3, 1942.",
+   "1937 is when the idea was developed, and July 4 is Independence Day.",
+   "1958 is the start of the college division.",
+   "1969 is when FBLA became independent."
+  ]
+ },
+ {
+  "id": "h02",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "At which school was the first FBLA chapter chartered?",
+  "options": [
+   "Central High School",
+   "Science Hill High School",
+   "Columbia High School",
+   "Reston Academy"
+  ],
+  "answer": 1,
+  "why": [
+   "That is not the school of the first chapter.",
+   "Correct! Science Hill High School in Johnson City, Tennessee, had the first chapter.",
+   "The idea came from Columbia's Teachers College, but this school is not the answer.",
+   "Reston is home to the headquarters, not the first chapter."
+  ]
+ },
+ {
+  "id": "h03",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "Complete this line from the FBLA Creed: \"I believe every person should prepare for a useful ___.\"",
+  "options": [
+   "career path",
+   "education",
+   "occupation",
+   "citizenship"
+  ],
+  "answer": 2,
+  "why": [
+   "Close in meaning, but not the Creed's wording.",
+   "Education appears in the Creed's first line, not here.",
+   "Correct! The line continues: '…and carry on that occupation in a manner that brings the greatest good to the greatest number.'",
+   "Citizenship is not the word used in this line."
+  ]
+ },
+ {
+  "id": "h04",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "Which of these is one of FBLA's official goals?",
+  "options": [
+   "Guarantee every member a job",
+   "Win every competitive event",
+   "Lobby Congress on tax policy",
+   "Facilitate the transition from school to work"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA prepares members for jobs but doesn't guarantee them.",
+   "Competing is encouraged, but winning everything is not a goal.",
+   "FBLA is not a lobbying organization.",
+   "Correct! Helping students move from school to work is one of FBLA's goals."
+  ]
+ },
+ {
+  "id": "h05",
+  "level": "hard",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which nonprofit was FBLA's long-time national service partner, supported through decades of chapter fundraising?",
+  "options": [
+   "March of Dimes",
+   "Habitat for Humanity",
+   "Red Cross",
+   "Make-A-Wish"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA chapters raised money for the March of Dimes for decades.",
+   "Habitat is a great cause, but it was not FBLA's long-time national partner.",
+   "Chapters may hold blood drives, but the Red Cross wasn't the long-time national partner.",
+   "Make-A-Wish was not FBLA's long-time national service partner."
+  ]
+ },
+ {
+  "id": "h06",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What is the proper purpose of the motion to 'Lay on the Table'?",
+  "options": [
+   "To kill a motion permanently",
+   "To set a motion aside temporarily so something more urgent can be handled",
+   "To send a motion to a committee",
+   "To end the meeting"
+  ],
+  "answer": 1,
+  "why": [
+   "Using Lay on the Table to kill a motion is an improper use; Postpone Indefinitely does that.",
+   "Correct! It sets a motion aside temporarily for urgent business; it can be taken from the table later.",
+   "Sending to a committee is the motion to Refer (Commit).",
+   "Ending the meeting is Adjourn."
+  ]
+ },
+ {
+  "id": "h07",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Who may make a motion to Reconsider a vote?",
+  "options": [
+   "Any member at all",
+   "Only the presiding officer",
+   "A member who voted on the prevailing (winning) side",
+   "Only a member who was absent for the vote"
+  ],
+  "answer": 2,
+  "why": [
+   "Only certain members can move to reconsider.",
+   "The chair does not usually make motions.",
+   "Correct! This prevents the losing side from simply re-arguing every decision.",
+   "Absent members can't move to reconsider."
+  ]
+ },
+ {
+  "id": "h08",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which of these is a PRIVILEGED motion?",
+  "options": [
+   "Amend",
+   "Main motion",
+   "Reconsider",
+   "Recess"
+  ],
+  "answer": 3,
+  "why": [
+   "Amend is a subsidiary motion.",
+   "A main motion brings business before the group and ranks lowest.",
+   "Reconsider is a motion that brings a question again before the assembly.",
+   "Correct! Recess is a privileged motion, like Adjourn and Raise a Question of Privilege."
+  ]
+ },
+ {
+  "id": "h09",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which of these motions is NOT debatable?",
+  "options": [
+   "Lay on the Table",
+   "Main motion",
+   "Amend a debatable motion",
+   "Postpone to a certain time"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Lay on the Table is not debatable; the vote is taken immediately.",
+   "Main motions are fully debatable.",
+   "An amendment to a debatable motion is itself debatable.",
+   "Postpone to a certain time is debatable, but only on the postponement."
+  ]
+ },
+ {
+  "id": "h10",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion ranks the HIGHEST in order of precedence?",
+  "options": [
+   "Adjourn",
+   "Fix the time to which to adjourn",
+   "Recess",
+   "Previous Question"
+  ],
+  "answer": 1,
+  "why": [
+   "Adjourn ranks just below Fix the Time to Which to Adjourn.",
+   "Correct! Fix the Time to Which to Adjourn is the highest-ranking motion.",
+   "Recess ranks below Adjourn.",
+   "Previous Question is a subsidiary motion and ranks below all privileged motions."
+  ]
+ },
+ {
+  "id": "h11",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What vote is needed to Suspend the Rules?",
+  "options": [
+   "Majority",
+   "Unanimous",
+   "Two-thirds",
+   "One-third"
+  ],
+  "answer": 2,
+  "why": [
+   "A majority is not enough to set aside the group's rules.",
+   "Unanimous consent can be used, but it's not required.",
+   "Correct! Suspending the rules requires a two-thirds vote.",
+   "One-third is far too low."
+  ]
+ },
+ {
+  "id": "h12",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What vote is needed to Limit or Extend Limits of Debate?",
+  "options": [
+   "Majority",
+   "Unanimous",
+   "One-quarter",
+   "Two-thirds"
+  ],
+  "answer": 3,
+  "why": [
+   "A majority is not enough, because limiting debate restricts members' rights.",
+   "Unanimity isn't required.",
+   "One-quarter is far too low.",
+   "Correct! Changing the limits of debate requires a two-thirds vote."
+  ]
+ },
+ {
+  "id": "h13",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What does a member call for with 'Division of the Assembly'?",
+  "options": [
+   "A rising (standing) vote to verify an unclear voice vote",
+   "Splitting the chapter into two",
+   "Dividing a motion into parts",
+   "Electing new officers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A Division requires a rising vote when the voice vote result seems unclear.",
+   "No motion splits the chapter itself.",
+   "Separating a motion into parts is 'Division of a Question', a different motion.",
+   "Elections follow the bylaws and are not called a Division."
+  ]
+ },
+ {
+  "id": "h14",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "A member disagrees with the chair's ruling on a point of order. Which motion should they make?",
+  "options": [
+   "Reconsider",
+   "Appeal from the decision of the chair",
+   "Adjourn",
+   "Lay on the Table"
+  ],
+  "answer": 1,
+  "why": [
+   "Reconsider applies to votes, not chair rulings.",
+   "Correct! An Appeal lets the assembly decide whether to uphold the chair's ruling.",
+   "Adjourn ends the meeting and doesn't address the ruling.",
+   "Lay on the Table sets aside pending business, not rulings."
+  ]
+ },
+ {
+  "id": "h15",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "How many levels (degrees) of amendment can be pending on a motion at the same time?",
+  "options": [
+   "One",
+   "Unlimited",
+   "Two (primary and secondary)",
+   "Three"
+  ],
+  "answer": 2,
+  "why": [
+   "You can amend an amendment, so there can be more than one.",
+   "Unlimited amendments would make meetings confusing.",
+   "Correct! A primary amendment can be amended once by a secondary amendment, and no further.",
+   "Amendments of the third degree are not allowed."
+  ]
+ },
+ {
+  "id": "h16",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Under Robert's Rules, if the bylaws don't set a quorum, what is it?",
+  "options": [
+   "Two members",
+   "One-third of members",
+   "Everyone present",
+   "A majority of the membership"
+  ],
+  "answer": 3,
+  "why": [
+   "Two members is far too low for most organizations.",
+   "One-third may be set by bylaws, but it's not the default.",
+   "Whoever attends is not automatically a quorum.",
+   "Correct! The default quorum is a majority of the entire membership."
+  ]
+ },
+ {
+  "id": "h17",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What happens to a motion when the vote is tied?",
+  "options": [
+   "It fails",
+   "It passes",
+   "The secretary decides",
+   "The vote is automatically repeated until someone wins"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A tie is not a majority, so the motion fails.",
+   "A motion needs more 'yes' than 'no' votes to pass.",
+   "The secretary does not break ties.",
+   "There's no automatic revote."
+  ]
+ },
+ {
+  "id": "h18",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "What is the effect of the motion to Postpone Indefinitely?",
+  "options": [
+   "It delays a motion until the next meeting",
+   "It kills the main motion without a direct vote on it",
+   "It sends the motion to a committee",
+   "It ends the meeting"
+  ],
+  "answer": 1,
+  "why": [
+   "Postpone to a certain time delays a motion; Postpone Indefinitely does not.",
+   "Correct! It drops the motion for the rest of the session.",
+   "That is Refer to a Committee.",
+   "That is Adjourn."
+  ]
+ },
+ {
+  "id": "h19",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "In a large assembly, when may the presiding officer vote on a show-of-hands motion?",
+  "options": [
+   "Always, on every motion",
+   "Never, under any circumstance",
+   "When their vote would change the result, such as breaking or creating a tie",
+   "Only on motions to adjourn"
+  ],
+  "answer": 2,
+  "why": [
+   "The chair keeps impartial by not voting routinely in large meetings.",
+   "The chair is a member and keeps the right to vote in some cases.",
+   "Correct! The chair may vote when it affects the result, and always on secret ballots.",
+   "There's no special rule about voting only on adjournment."
+  ]
+ },
+ {
+  "id": "h20",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "What is depreciation?",
+  "options": [
+   "A drop in the stock market",
+   "Losing a customer",
+   "A tax on profit",
+   "Spreading the cost of a long-term asset over its useful life"
+  ],
+  "answer": 3,
+  "why": [
+   "Stock market drops are not depreciation.",
+   "Losing customers is not an accounting term like this.",
+   "Taxes on profit are income taxes.",
+   "Correct! A $10,000 machine used for 5 years might be expensed at $2,000 per year."
+  ]
+ },
+ {
+  "id": "h21",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "What are accounts receivable?",
+  "options": [
+   "Money customers owe the business",
+   "Money the business owes suppliers",
+   "Cash in the register",
+   "The owner's investment"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Accounts receivable is an asset, money the business expects to collect.",
+   "Money owed to suppliers is accounts payable, a liability.",
+   "Cash is its own asset account.",
+   "The owner's investment is owner's equity."
+  ]
+ },
+ {
+  "id": "h22",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "How is the current ratio calculated?",
+  "options": [
+   "Net income ÷ Revenue",
+   "Current assets ÷ Current liabilities",
+   "Total liabilities ÷ Equity",
+   "Revenue ÷ Total assets"
+  ],
+  "answer": 1,
+  "why": [
+   "That is profit margin.",
+   "Correct! The current ratio shows whether a business can pay its short-term debts.",
+   "That is the debt-to-equity ratio.",
+   "That is asset turnover."
+  ]
+ },
+ {
+  "id": "h23",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "In double-entry accounting, how is an INCREASE in an asset recorded?",
+  "options": [
+   "As a credit",
+   "It isn't recorded",
+   "As a debit",
+   "As equity"
+  ],
+  "answer": 2,
+  "why": [
+   "Credits decrease assets.",
+   "Every transaction must be recorded.",
+   "Correct! Assets increase with debits and decrease with credits.",
+   "Equity is a separate category of accounts."
+  ]
+ },
+ {
+  "id": "h24",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "Revenue is $200 and cost of goods sold is $120. What is the gross profit margin?",
+  "options": [
+   "60%",
+   "80%",
+   "20%",
+   "40%"
+  ],
+  "answer": 3,
+  "why": [
+   "60% is the cost of goods sold as a share of revenue.",
+   "$80 is the gross profit in dollars, not the margin.",
+   "Check the math: 200 − 120 = 80, and 80 ÷ 200 = 40%.",
+   "Correct! Gross profit is $80, and $80 ÷ $200 = 40%."
+  ]
+ },
+ {
+  "id": "h25",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "A product sells for $25, the variable cost is $15 per unit, and fixed costs are $1,000. How many units must be sold to break even?",
+  "options": [
+   "100",
+   "40",
+   "67",
+   "250"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Each unit contributes $25 − $15 = $10, and $1,000 ÷ $10 = 100 units.",
+   "That divides fixed costs by the price, ignoring variable costs.",
+   "That divides fixed costs by the variable cost.",
+   "That uses the wrong contribution per unit."
+  ]
+ },
+ {
+  "id": "h26",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "Which financial statement shows how cash moved through operating, investing and financing activities?",
+  "options": [
+   "Balance sheet",
+   "Statement of cash flows",
+   "Income statement",
+   "Trial balance"
+  ],
+  "answer": 1,
+  "why": [
+   "The balance sheet shows assets, liabilities and equity at one point in time.",
+   "Correct! The cash flow statement tracks where cash came from and where it went.",
+   "The income statement shows revenue, expenses and net income.",
+   "A trial balance checks that debits equal credits."
+  ]
+ },
+ {
+  "id": "h27",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Which product most likely has INELASTIC demand?",
+  "options": [
+   "Luxury vacations",
+   "Movie tickets",
+   "Insulin for people with diabetes",
+   "Designer handbags"
+  ],
+  "answer": 2,
+  "why": [
+   "Luxury vacations are easy to skip when prices rise, so demand is elastic.",
+   "Movie tickets have many substitutes, so demand is elastic.",
+   "Correct! People need insulin regardless of price, so demand barely changes.",
+   "Designer handbags are luxuries, so demand is elastic."
+  ]
+ },
+ {
+  "id": "h28",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Which organization conducts U.S. monetary policy?",
+  "options": [
+   "Congress",
+   "The U.S. Treasury",
+   "The Securities and Exchange Commission",
+   "The Federal Reserve"
+  ],
+  "answer": 3,
+  "why": [
+   "Congress controls fiscal policy (taxes and spending).",
+   "The Treasury manages government finances and issues debt.",
+   "The SEC regulates securities markets.",
+   "Correct! The Fed manages the money supply and interest rates."
+  ]
+ },
+ {
+  "id": "h29",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Why does the Federal Reserve raise interest rates?",
+  "options": [
+   "To slow down inflation",
+   "To make loans cheaper",
+   "To increase government spending",
+   "To raise income taxes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Higher rates make borrowing costlier, cooling spending and inflation.",
+   "Raising rates makes loans more expensive.",
+   "Government spending is set by Congress.",
+   "The Fed doesn't set taxes."
+  ]
+ },
+ {
+  "id": "h30",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "What usually happens when the government sets a price ceiling below the market price?",
+  "options": [
+   "A surplus",
+   "A shortage",
+   "No change",
+   "Prices rise"
+  ],
+  "answer": 1,
+  "why": [
+   "Surpluses come from price floors set above market price.",
+   "Correct! At the lower price, buyers want more than sellers will supply.",
+   "A binding ceiling changes how much is supplied and demanded.",
+   "A ceiling keeps prices from rising above it."
+  ]
+ },
+ {
+  "id": "h31",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "A country should specialize in producing goods where it has the lowest opportunity cost. This is the idea of…",
+  "options": [
+   "Absolute advantage",
+   "Protectionism",
+   "Comparative advantage",
+   "Inflation"
+  ],
+  "answer": 2,
+  "why": [
+   "Absolute advantage means producing more with the same resources, not lower opportunity cost.",
+   "Protectionism limits trade with tariffs and quotas.",
+   "Correct! Comparative advantage explains why trade benefits both sides.",
+   "Inflation is rising prices."
+  ]
+ },
+ {
+  "id": "h32",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Which market structure has many sellers offering identical products, with no single seller able to set the price?",
+  "options": [
+   "Monopoly",
+   "Oligopoly",
+   "Monopolistic competition",
+   "Perfect competition"
+  ],
+  "answer": 3,
+  "why": [
+   "A monopoly has one seller.",
+   "An oligopoly has a few large sellers.",
+   "Monopolistic competition has many sellers with differentiated products.",
+   "Correct! In perfect competition, sellers are price takers."
+  ]
+ },
+ {
+  "id": "h33",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Your first slice of pizza is great, but the fifth is less satisfying. This illustrates…",
+  "options": [
+   "Diminishing marginal utility",
+   "Economies of scale",
+   "Opportunity cost",
+   "Inflation"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Each extra unit gives less added satisfaction.",
+   "Economies of scale are about lower cost per unit as production grows.",
+   "Opportunity cost is the next-best alternative you give up.",
+   "Inflation is a rise in prices."
+  ]
+ },
+ {
+  "id": "h34",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "Using the Rule of 72, about how long does it take money to double at 8% annual interest?",
+  "options": [
+   "8 years",
+   "9 years",
+   "12 years",
+   "72 years"
+  ],
+  "answer": 1,
+  "why": [
+   "That would need a 9% rate (72 ÷ 9 = 8).",
+   "Correct! 72 ÷ 8 = 9 years.",
+   "That would be a 6% rate.",
+   "72 is the number you divide by, not the answer."
+  ]
+ },
+ {
+  "id": "h35",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What do FICA payroll taxes fund?",
+  "options": [
+   "Public schools",
+   "Unemployment benefits only",
+   "Social Security and Medicare",
+   "State highways"
+  ],
+  "answer": 2,
+  "why": [
+   "Schools are mostly funded by state and local taxes.",
+   "Unemployment is funded mostly by employer taxes (FUTA/SUTA).",
+   "Correct! FICA stands for the Federal Insurance Contributions Act.",
+   "Highways are funded by fuel taxes and other sources."
+  ]
+ },
+ {
+  "id": "h36",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What is the key feature of a Roth IRA?",
+  "options": [
+   "Contributions are tax-deductible now",
+   "Only employers can contribute",
+   "There are no contribution limits",
+   "You contribute after-tax money, and qualified withdrawals are tax-free"
+  ],
+  "answer": 3,
+  "why": [
+   "That describes a Traditional IRA.",
+   "IRAs are individual accounts you fund yourself.",
+   "Roth IRAs have annual contribution limits.",
+   "Correct! You pay tax now so qualified withdrawals in retirement are tax-free."
+  ]
+ },
+ {
+  "id": "h37",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What is an employer 401(k) 'match'?",
+  "options": [
+   "Money your employer adds to your retirement account based on what you contribute",
+   "A bonus for perfect attendance",
+   "A loan from your employer",
+   "A type of health insurance"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A match is like free money for saving for retirement.",
+   "Attendance bonuses aren't retirement matches.",
+   "A match does not need to be repaid.",
+   "Health insurance is a separate benefit."
+  ]
+ },
+ {
+  "id": "h38",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What does APR (Annual Percentage Rate) represent?",
+  "options": [
+   "Your monthly payment",
+   "The yearly cost of borrowing, including interest and certain fees",
+   "Your credit score",
+   "The amount you borrowed"
+  ],
+  "answer": 1,
+  "why": [
+   "The payment depends on APR, but APR is a rate.",
+   "Correct! APR helps you compare the true cost of loans.",
+   "Credit scores are separate, though they affect your APR.",
+   "That's the principal."
+  ]
+ },
+ {
+  "id": "h39",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "A person has $50,000 in assets and $20,000 in debts. What is their net worth?",
+  "options": [
+   "$70,000",
+   "$50,000",
+   "$30,000",
+   "$20,000"
+  ],
+  "answer": 2,
+  "why": [
+   "You subtract debts, not add them.",
+   "That ignores the debts.",
+   "Correct! Net worth = assets − liabilities = $30,000.",
+   "That's the debt amount."
+  ]
+ },
+ {
+  "id": "h40",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "Which business type faces 'double taxation'?",
+  "options": [
+   "Sole proprietorship",
+   "Partnership",
+   "S corporation",
+   "C corporation"
+  ],
+  "answer": 3,
+  "why": [
+   "Sole proprietorship profits are taxed once, on the owner's return.",
+   "Partnership profits pass through to partners and are taxed once.",
+   "S corporations pass income through to shareholders.",
+   "Correct! C corps pay corporate tax, then shareholders pay tax on dividends."
+  ]
+ },
+ {
+  "id": "h41",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "In contract law, what is 'consideration'?",
+  "options": [
+   "Something of value exchanged by each party",
+   "Being polite in negotiations",
+   "Thinking it over before signing",
+   "A lawyer's fee"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Consideration, like money for goods, is required for a valid contract.",
+   "Politeness is nice but not a legal element.",
+   "Taking time to think is wise, but it's not the legal meaning.",
+   "Lawyer fees are not consideration in this sense."
+  ]
+ },
+ {
+  "id": "h42",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "Which form of intellectual property protects a brand name or logo?",
+  "options": [
+   "Patent",
+   "Trademark",
+   "Copyright",
+   "Trade secret"
+  ],
+  "answer": 1,
+  "why": [
+   "Patents protect inventions.",
+   "Correct! Trademarks protect names, logos and slogans that identify a brand.",
+   "Copyrights protect creative works like books, music and software.",
+   "Trade secrets protect confidential business information, like recipes."
+  ]
+ },
+ {
+  "id": "h43",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "A company launches a new product at a low price to quickly win market share. What pricing strategy is this?",
+  "options": [
+   "Price skimming",
+   "Prestige pricing",
+   "Penetration pricing",
+   "Cost-plus pricing"
+  ],
+  "answer": 2,
+  "why": [
+   "Skimming starts with a high price and lowers it later.",
+   "Prestige pricing uses high prices to signal luxury.",
+   "Correct! Penetration pricing uses a low price to attract customers fast.",
+   "Cost-plus adds a markup to cost and isn't about market share."
+  ]
+ },
+ {
+  "id": "h44",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "What is the correct order of the product life cycle?",
+  "options": [
+   "Growth, Introduction, Decline, Maturity",
+   "Maturity, Growth, Introduction, Decline",
+   "Introduction, Maturity, Growth, Decline",
+   "Introduction, Growth, Maturity, Decline"
+  ],
+  "answer": 3,
+  "why": [
+   "A product must be introduced before it can grow.",
+   "Maturity comes after growth.",
+   "Growth comes before maturity.",
+   "Correct! Products are introduced, grow, mature, then decline."
+  ]
+ },
+ {
+  "id": "h45",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "What sits at the top of Maslow's hierarchy of needs?",
+  "options": [
+   "Self-actualization",
+   "Safety",
+   "Esteem",
+   "Physiological needs"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Self-actualization means reaching your full potential.",
+   "Safety is the second level.",
+   "Esteem is just below the top.",
+   "Physiological needs like food and water form the base."
+  ]
+ },
+ {
+  "id": "h46",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "What are the four functions of management?",
+  "options": [
+   "Hiring, firing, paying, training",
+   "Planning, organizing, leading, controlling",
+   "Buying, selling, saving, investing",
+   "Product, price, place, promotion"
+  ],
+  "answer": 1,
+  "why": [
+   "Those are HR tasks, not the four functions.",
+   "Correct! These four functions describe what managers do.",
+   "Those are financial activities.",
+   "Those are the 4 Ps of marketing."
+  ]
+ },
+ {
+  "id": "h47",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "How is a stakeholder different from a shareholder?",
+  "options": [
+   "They mean the same thing",
+   "A shareholder is anyone affected by the business",
+   "A stakeholder is anyone affected by the business; a shareholder owns stock",
+   "Stakeholders only work in restaurants"
+  ],
+  "answer": 2,
+  "why": [
+   "They're related but different.",
+   "That's the definition of a stakeholder.",
+   "Correct! Employees, customers and the community are stakeholders; shareholders are owners.",
+   "The term has nothing to do with steak!"
+  ]
+ },
+ {
+  "id": "h48",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "What is a key feature of an S corporation?",
+  "options": [
+   "It can have unlimited shareholders",
+   "It pays corporate income tax plus dividend tax",
+   "It must be a nonprofit",
+   "Profits pass through to shareholders' personal tax returns"
+  ],
+  "answer": 3,
+  "why": [
+   "S corps are limited to 100 shareholders.",
+   "That describes a C corporation's double taxation.",
+   "S corps are usually for-profit businesses.",
+   "Correct! S corps avoid double taxation through pass-through taxation."
+  ]
+ },
+ {
+  "id": "h49",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which type of motion is a 'Point of Order'?",
+  "options": [
+   "Incidental",
+   "Subsidiary",
+   "Privileged",
+   "Main"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Incidental motions deal with questions of procedure that arise during business.",
+   "Subsidiary motions change or dispose of the main motion, like Amend.",
+   "Privileged motions deal with urgent matters, like Recess or Adjourn.",
+   "Main motions bring new business before the group."
+  ]
+ },
+ {
+  "id": "h50",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Three taps of the gavel signal what?",
+  "options": [
+   "Call the meeting to order",
+   "All members should stand",
+   "Adjourn the meeting",
+   "The motion is approved"
+  ],
+  "answer": 1,
+  "why": [
+   "Two taps call the meeting to order.",
+   "Correct! Three taps signal members to rise, for example for the pledge.",
+   "One tap follows the announcement of adjournment.",
+   "Vote results are announced aloud, followed by one tap."
+  ]
+ },
+ {
+  "id": "e051",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "What are the three levels of FBLA, from smallest to largest?",
+  "options": [
+   "Class, grade, school",
+   "Club, team, league",
+   "City, county, country",
+   "Local chapter, state chapter, national organization"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA is organized by chapters, not by classes or grades.",
+   "Those words fit sports, not FBLA's structure.",
+   "FBLA isn't organized by government areas like counties.",
+   "Correct! Members join a local chapter, which belongs to a state chapter and the national organization."
+  ]
+ },
+ {
+  "id": "e052",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which FBLA division is for students in grades 9 through 12?",
+  "options": [
+   "FBLA Elementary",
+   "FBLA Professional",
+   "FBLA High School",
+   "FBLA Collegiate"
+  ],
+  "answer": 2,
+  "why": [
+   "There is no elementary division.",
+   "FBLA Professional is for adults and alumni.",
+   "Correct! FBLA High School serves students in grades 9 to 12.",
+   "FBLA Collegiate is for college students."
+  ]
+ },
+ {
+  "id": "e053",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which officer helps the president and takes over when the president is absent?",
+  "options": [
+   "Reporter",
+   "Treasurer",
+   "Historian",
+   "Vice president"
+  ],
+  "answer": 3,
+  "why": [
+   "The reporter handles chapter publicity.",
+   "The treasurer manages chapter money.",
+   "The historian keeps a record of chapter activities.",
+   "Correct! The vice president supports the president and presides when needed."
+  ]
+ },
+ {
+  "id": "e054",
+  "level": "easy",
+  "topic": "FBLA Organization & Officers",
+  "q": "How are chapter officers usually chosen?",
+  "options": [
+   "The principal picks them at random",
+   "Whoever arrives first gets the job",
+   "Members elect them",
+   "The national office appoints them"
+  ],
+  "answer": 2,
+  "why": [
+   "Principals don't randomly assign FBLA officers.",
+   "Officers are elected, not first come, first served.",
+   "Correct! Chapter members vote to elect officers, following the bylaws.",
+   "The national office doesn't choose local officers."
+  ]
+ },
+ {
+  "id": "e055",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "Which word is NOT part of FBLA's motto 'Service, Education, Progress'?",
+  "options": [
+   "Service",
+   "Education",
+   "Progress",
+   "Victory"
+  ],
+  "answer": 3,
+  "why": [
+   "Service is the first word of the motto.",
+   "Education is the second word of the motto.",
+   "Progress is the third word of the motto.",
+   "Correct! 'Victory' is not in the motto."
+  ]
+ },
+ {
+  "id": "e056",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "The letter 'A' in FBLA stands for what?",
+  "options": [
+   "Association",
+   "Academy",
+   "Achievement",
+   "America"
+  ],
+  "answer": 3,
+  "why": [
+   "FBLA's name ends with 'of America', not 'Association'.",
+   "FBLA is not an academy.",
+   "Achievement is important, but it is not part of the name.",
+   "Correct! Future Business Leaders of America."
+  ]
+ },
+ {
+  "id": "e057",
+  "level": "easy",
+  "topic": "FBLA History & Traditions",
+  "q": "The 'L' in FBLA stands for what?",
+  "options": [
+   "League",
+   "Learners",
+   "Leaders",
+   "Legal"
+  ],
+  "answer": 2,
+  "why": [
+   "FBLA is not a league.",
+   "FBLA members are learners, but the name says 'Leaders'.",
+   "Correct! FBLA prepares students to become business leaders.",
+   "Business law is a topic, but 'L' stands for Leaders."
+  ]
+ },
+ {
+  "id": "e058",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "What do FBLA members do at conferences besides competing?",
+  "options": [
+   "Take final exams for school",
+   "Nothing besides competing",
+   "Attend workshops, network and hear speakers",
+   "Play video games all day"
+  ],
+  "answer": 2,
+  "why": [
+   "School exams aren't given at FBLA conferences.",
+   "There's a lot more than competitions at a conference.",
+   "Correct! Conferences are full of learning and networking.",
+   "Conferences are focused on leadership and learning."
+  ]
+ },
+ {
+  "id": "e059",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which FBLA event asks you to answer an interviewer's questions about a job?",
+  "options": [
+   "Job Interview",
+   "Graphic Design",
+   "Accounting",
+   "Economics"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Job Interview tests your résumé, letter and interview skills.",
+   "Graphic Design is about creating visuals.",
+   "Accounting is an objective test about financial records.",
+   "Economics is an objective test."
+  ]
+ },
+ {
+  "id": "e060",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which FBLA event involves building a website?",
+  "options": [
+   "Business Law",
+   "Personal Finance",
+   "Website Design",
+   "Public Speaking"
+  ],
+  "answer": 2,
+  "why": [
+   "Business Law is a test about laws.",
+   "Personal Finance is a test about money management.",
+   "Correct! Competitors design and build a website on a given topic.",
+   "Public Speaking is a speech, not a website."
+  ]
+ },
+ {
+  "id": "e061",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which FBLA event involves writing computer programs?",
+  "options": [
+   "Banking & Financial Systems",
+   "Impromptu Speaking",
+   "Marketing",
+   "Coding & Programming"
+  ],
+  "answer": 3,
+  "why": [
+   "That event focuses on banking and finance.",
+   "Impromptu Speaking is about speaking with little prep.",
+   "Marketing focuses on promoting products.",
+   "Correct! Competitors create and present a program that solves a problem."
+  ]
+ },
+ {
+  "id": "e062",
+  "level": "easy",
+  "topic": "Conferences, Events & Programs",
+  "q": "In Impromptu Speaking, how much preparation time do you get?",
+  "options": [
+   "You read a speech someone else wrote",
+   "A full day",
+   "Several weeks",
+   "Very little, since you get the topic just before speaking"
+  ],
+  "answer": 3,
+  "why": [
+   "You create your own speech on the spot.",
+   "Impromptu speakers get only a few minutes at most.",
+   "That's a prepared speech, not impromptu.",
+   "Correct! 'Impromptu' means without much preparation."
+  ]
+ },
+ {
+  "id": "e063",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "What do we call money a business earns from selling products or services?",
+  "options": [
+   "Tax",
+   "Expense",
+   "Revenue",
+   "Debt"
+  ],
+  "answer": 2,
+  "why": [
+   "Taxes are paid to the government.",
+   "Expenses are money going out.",
+   "Correct! Revenue (or sales) is money coming in from customers.",
+   "Debt is money owed to others."
+  ]
+ },
+ {
+  "id": "e064",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "Money a business spends to operate, like rent and wages, is called…",
+  "options": [
+   "Profit",
+   "Assets",
+   "Revenue",
+   "Expenses"
+  ],
+  "answer": 3,
+  "why": [
+   "Profit is what's left after expenses.",
+   "Assets are things the business owns.",
+   "Revenue is money coming in, not going out.",
+   "Correct! Expenses are the costs of running a business."
+  ]
+ },
+ {
+  "id": "e065",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "A business owned by two or more people who share profits is a…",
+  "options": [
+   "Partnership",
+   "Sole proprietorship",
+   "Franchise fee",
+   "Monopoly"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Partners share ownership, profits and responsibility.",
+   "A sole proprietorship has only one owner.",
+   "A franchise fee is a payment, not a type of business ownership.",
+   "A monopoly is a market with one seller, not an ownership type."
+  ]
+ },
+ {
+  "id": "e066",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "What is a 'consumer'?",
+  "options": [
+   "A bank that lends money",
+   "A person who buys and uses goods and services",
+   "A government tax collector",
+   "A person who makes products"
+  ],
+  "answer": 1,
+  "why": [
+   "That's a lender.",
+   "Correct! Every time you buy a snack, you're a consumer.",
+   "That's not a consumer.",
+   "That's a producer."
+  ]
+ },
+ {
+  "id": "e067",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "What is a 'producer'?",
+  "options": [
+   "Someone who only buys things",
+   "A store's security guard",
+   "A type of bank account",
+   "A person or business that makes goods or provides services"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a consumer.",
+   "That's not the economic meaning of producer.",
+   "That's not what a producer is.",
+   "Correct! Producers create what consumers buy."
+  ]
+ },
+ {
+  "id": "e068",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "A company that sells its products in many countries is called a…",
+  "options": [
+   "Sole proprietorship",
+   "Startup garage",
+   "Multinational company",
+   "Local nonprofit"
+  ],
+  "answer": 2,
+  "why": [
+   "That's a one-owner business, usually small.",
+   "That's not a type of business organization.",
+   "Correct! Multinational companies operate across many countries.",
+   "A local nonprofit serves its community."
+  ]
+ },
+ {
+  "id": "e069",
+  "level": "easy",
+  "topic": "Business Basics",
+  "q": "What is a nonprofit organization?",
+  "options": [
+   "A government department",
+   "A business that pays no employees",
+   "A business that always loses money",
+   "An organization that uses its money to serve a mission instead of paying owners profits"
+  ],
+  "answer": 3,
+  "why": [
+   "Nonprofits are private organizations, not government.",
+   "Many nonprofits have paid staff.",
+   "Nonprofits can earn more than they spend; they reinvest it.",
+   "Correct! FBLA itself is a nonprofit."
+  ]
+ },
+ {
+  "id": "e070",
+  "level": "easy",
+  "topic": "Marketing",
+  "q": "What is advertising?",
+  "options": [
+   "Paid messages that promote a product or service",
+   "Making the product in a factory",
+   "Counting the cash at the end of the day",
+   "Hiring new workers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Ads are a key part of promotion.",
+   "That's production.",
+   "That's accounting.",
+   "That's human resources."
+  ]
+ },
+ {
+  "id": "e071",
+  "level": "easy",
+  "topic": "Marketing",
+  "q": "What is a logo?",
+  "options": [
+   "A symbol or design that identifies a brand",
+   "A company's bank account",
+   "A written contract",
+   "A type of tax"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Logos help customers recognize a company quickly.",
+   "A logo is a visual symbol.",
+   "A contract is a legal agreement, not a logo.",
+   "A logo is not a tax."
+  ]
+ },
+ {
+  "id": "e072",
+  "level": "easy",
+  "topic": "Marketing",
+  "q": "What is a slogan?",
+  "options": [
+   "A short, memorable phrase used in marketing",
+   "A list of employees",
+   "A company's yearly profit",
+   "A long legal document"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Slogans help people remember a brand.",
+   "That's a staff directory.",
+   "That's net income.",
+   "Slogans are short and catchy."
+  ]
+ },
+ {
+  "id": "e073",
+  "level": "easy",
+  "topic": "Marketing",
+  "q": "Which is an example of 'place' in the 4 Ps of marketing?",
+  "options": [
+   "Lowering the price for a sale",
+   "Changing the product's color",
+   "Running a TV ad",
+   "Selling a product online and in stores"
+  ],
+  "answer": 3,
+  "why": [
+   "That's price.",
+   "That's product.",
+   "That's promotion.",
+   "Correct! Place is about where and how customers can buy the product."
+  ]
+ },
+ {
+  "id": "e074",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "What is a 'debit card' linked to?",
+  "options": [
+   "Your school ID",
+   "Your phone bill",
+   "Your bank checking account",
+   "A loan from the store"
+  ],
+  "answer": 2,
+  "why": [
+   "A school ID isn't a payment card.",
+   "Debit cards draw from a bank account.",
+   "Correct! Debit cards spend money you already have.",
+   "That's store credit."
+  ]
+ },
+ {
+  "id": "e075",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "Why is it smart to have an emergency fund?",
+  "options": [
+   "Because banks require it",
+   "To cover surprise expenses without going into debt",
+   "To buy whatever you want on impulse",
+   "To pay more taxes"
+  ],
+  "answer": 1,
+  "why": [
+   "Banks don't require emergency funds.",
+   "Correct! Experts often suggest saving 3 to 6 months of expenses.",
+   "That's not what emergency savings are for.",
+   "Emergency funds aren't for taxes."
+  ]
+ },
+ {
+  "id": "e076",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "Which of these is the best way to save money?",
+  "options": [
+   "Spend everything and save what's left",
+   "Borrow money to put in savings",
+   "Set aside part of every paycheck first",
+   "Only save when you win a prize"
+  ],
+  "answer": 2,
+  "why": [
+   "Usually nothing is left that way.",
+   "Borrowing to save usually costs more in interest than you earn.",
+   "Correct! 'Pay yourself first' builds savings automatically.",
+   "Waiting for luck isn't a plan."
+  ]
+ },
+ {
+  "id": "e077",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "What is 'income'?",
+  "options": [
+   "The price of an item",
+   "Money you owe",
+   "Money you spend",
+   "Money you receive, such as wages or allowance"
+  ],
+  "answer": 3,
+  "why": [
+   "Price is what something costs.",
+   "That's debt.",
+   "That's spending or expenses.",
+   "Correct! Income is money coming in."
+  ]
+ },
+ {
+  "id": "e078",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "Comparing prices at different stores before buying is called…",
+  "options": [
+   "Impulse buying",
+   "Investing",
+   "Comparison shopping",
+   "Bartering"
+  ],
+  "answer": 2,
+  "why": [
+   "Impulse buying is buying without planning.",
+   "Investing is putting money to work to grow.",
+   "Correct! It helps you get the best value.",
+   "Bartering is trading goods without money."
+  ]
+ },
+ {
+  "id": "e079",
+  "level": "easy",
+  "topic": "Personal Finance",
+  "q": "Buying something you didn't plan to buy, on the spot, is called…",
+  "options": [
+   "A budget",
+   "A planned purchase",
+   "An impulse purchase",
+   "An investment"
+  ],
+  "answer": 2,
+  "why": [
+   "A budget is a spending plan.",
+   "Planned purchases are thought out ahead of time.",
+   "Correct! Stores often place items near checkout to encourage these.",
+   "An investment is meant to grow your money."
+  ]
+ },
+ {
+  "id": "e080",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "Trading goods or services directly without using money is called…",
+  "options": [
+   "Bartering",
+   "Banking",
+   "Investing",
+   "Taxing"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Like trading your sandwich for a friend's apple.",
+   "Banking involves money and accounts.",
+   "Investing uses money to try to earn more.",
+   "Taxes are paid to governments."
+  ]
+ },
+ {
+  "id": "e081",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "When there is not enough of something to meet everyone's wants, economists call it…",
+  "options": [
+   "Inflation",
+   "Scarcity",
+   "Profit",
+   "Surplus"
+  ],
+  "answer": 1,
+  "why": [
+   "Inflation is rising prices.",
+   "Correct! Scarcity is why we must make choices.",
+   "Profit is money left after expenses.",
+   "A surplus is having more than enough."
+  ]
+ },
+ {
+  "id": "e082",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "Money paid to the government to fund services like roads and schools is called…",
+  "options": [
+   "Taxes",
+   "Tips",
+   "Wages",
+   "Dividends"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Taxes pay for public goods and services.",
+   "Tips are given for good service.",
+   "Wages are paid to workers.",
+   "Dividends are paid by companies to shareholders."
+  ]
+ },
+ {
+  "id": "e083",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "Goods brought INTO a country from another country are called…",
+  "options": [
+   "Imports",
+   "Exports",
+   "Tariffs",
+   "Subsidies"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Imports come in; exports go out.",
+   "Exports are sent out to other countries.",
+   "Tariffs are taxes on imports.",
+   "Subsidies are government payments to support industries."
+  ]
+ },
+ {
+  "id": "e084",
+  "level": "easy",
+  "topic": "Economics",
+  "q": "Goods sold and shipped OUT to another country are called…",
+  "options": [
+   "Imports",
+   "Embargoes",
+   "Exports",
+   "Quotas"
+  ],
+  "answer": 2,
+  "why": [
+   "Imports come into a country.",
+   "An embargo is a ban on trade.",
+   "Correct! Exports go out to other countries.",
+   "Quotas limit the amount of imports."
+  ]
+ },
+ {
+  "id": "e085",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "Which is a good habit when speaking in front of a group?",
+  "options": [
+   "Read every word from your notes without looking up",
+   "Speak as fast as possible",
+   "Make eye contact with the audience",
+   "Keep your hands in your pockets the whole time"
+  ],
+  "answer": 2,
+  "why": [
+   "That makes it hard to connect with the audience.",
+   "Speaking too fast makes you hard to follow.",
+   "Correct! Eye contact builds trust and keeps people engaged.",
+   "Natural gestures make you look more confident."
+  ]
+ },
+ {
+  "id": "e086",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "What should you do with your phone during a job interview?",
+  "options": [
+   "Keep it on the table and check messages",
+   "Take calls if they come in",
+   "Play music to stay calm",
+   "Silence it and put it away"
+  ],
+  "answer": 3,
+  "why": [
+   "That looks distracted and disrespectful.",
+   "Answering calls in an interview is a big mistake.",
+   "Music would distract the interviewer.",
+   "Correct! It shows respect and keeps you focused."
+  ]
+ },
+ {
+  "id": "e087",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "Which is the most professional email address for a résumé?",
+  "options": [
+   "coolkid2009@email.com",
+   "jordan.lee@email.com",
+   "pizzalover99@email.com",
+   "sleepyhead@email.com"
+  ],
+  "answer": 1,
+  "why": [
+   "Fun nicknames look unprofessional to employers.",
+   "Correct! A simple name-based address looks professional.",
+   "Hobbies in an email address don't look professional.",
+   "This could give the wrong first impression."
+  ]
+ },
+ {
+  "id": "e088",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "What is the best way to end a job interview?",
+  "options": [
+   "Thank the interviewer and send a thank-you note later",
+   "Ask how soon you can take a vacation",
+   "Leave without saying anything",
+   "Complain about your last job"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It shows courtesy and keeps you memorable.",
+   "That's not a good first question to ask.",
+   "Always thank the interviewer for their time.",
+   "Speaking negatively about past jobs looks unprofessional."
+  ]
+ },
+ {
+  "id": "e089",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "What does 'teamwork' mean?",
+  "options": [
+   "Doing all the work yourself",
+   "Working together toward a shared goal",
+   "Competing against your teammates",
+   "Letting others do all the work"
+  ],
+  "answer": 1,
+  "why": [
+   "That's working alone.",
+   "Correct! Teams accomplish more by combining strengths.",
+   "Teammates cooperate rather than compete.",
+   "That's not fair to your team."
+  ]
+ },
+ {
+  "id": "e090",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "A firm handshake, eye contact and a smile help you make a good…",
+  "options": [
+   "Spreadsheet",
+   "Tax return",
+   "Budget",
+   "First impression"
+  ],
+  "answer": 3,
+  "why": [
+   "Spreadsheets organize data.",
+   "Tax returns are for reporting income.",
+   "A budget is a money plan.",
+   "Correct! People form opinions within seconds of meeting you."
+  ]
+ },
+ {
+  "id": "e091",
+  "level": "easy",
+  "topic": "Careers & Communication",
+  "q": "Which is an example of good time management?",
+  "options": [
+   "Doing the fun tasks first and skipping the rest",
+   "Starting every project the night before",
+   "Using a planner to track deadlines",
+   "Ignoring due dates"
+  ],
+  "answer": 2,
+  "why": [
+   "Important tasks still need to get done.",
+   "Procrastinating leads to rushed work.",
+   "Correct! Planning ahead helps you meet deadlines.",
+   "Ignoring deadlines causes problems."
+  ]
+ },
+ {
+  "id": "e092",
+  "level": "easy",
+  "topic": "Management & Leadership",
+  "q": "Which quality is most important for a good leader?",
+  "options": [
+   "Never asking for help",
+   "Always being the loudest person",
+   "Listening to and respecting others",
+   "Taking credit for others' work"
+  ],
+  "answer": 2,
+  "why": [
+   "Good leaders ask for help when needed.",
+   "Volume isn't leadership.",
+   "Correct! Great leaders listen, support and earn trust.",
+   "That destroys trust."
+  ]
+ },
+ {
+  "id": "e093",
+  "level": "easy",
+  "topic": "Management & Leadership",
+  "q": "What is a 'goal'?",
+  "options": [
+   "A meeting agenda",
+   "A random wish with no plan",
+   "A type of tax form",
+   "Something specific you plan to achieve"
+  ],
+  "answer": 3,
+  "why": [
+   "An agenda lists meeting topics.",
+   "A goal comes with a plan to achieve it.",
+   "That's not a goal.",
+   "Correct! Clear goals guide your actions."
+  ]
+ },
+ {
+  "id": "e094",
+  "level": "easy",
+  "topic": "Management & Leadership",
+  "q": "In a SMART goal, what does the 'S' stand for?",
+  "options": [
+   "Secret",
+   "Specific",
+   "Speedy",
+   "Simple"
+  ],
+  "answer": 1,
+  "why": [
+   "Goals don't need to be secret.",
+   "Correct! SMART goals are Specific, Measurable, Achievable, Relevant and Time-bound.",
+   "Speed isn't part of SMART.",
+   "Close, but the S stands for Specific."
+  ]
+ },
+ {
+  "id": "e095",
+  "level": "easy",
+  "topic": "Business Law & Ethics",
+  "q": "What does 'integrity' mean?",
+  "options": [
+   "Being the best salesperson",
+   "Being honest and doing the right thing even when no one is watching",
+   "Winning at all costs",
+   "Following the latest trend"
+  ],
+  "answer": 1,
+  "why": [
+   "Sales skill is different from integrity.",
+   "Correct! Integrity is a core business value.",
+   "Winning at all costs can lead to unethical choices.",
+   "Trends aren't about character."
+  ]
+ },
+ {
+  "id": "e096",
+  "level": "easy",
+  "topic": "Business Law & Ethics",
+  "q": "What is 'plagiarism'?",
+  "options": [
+   "Quoting someone and giving them credit",
+   "Using someone else's work or ideas as your own without credit",
+   "Studying with a friend",
+   "Writing your own original report"
+  ],
+  "answer": 1,
+  "why": [
+   "That's proper citation.",
+   "Correct! Always cite your sources.",
+   "Studying together is fine.",
+   "That's original work."
+  ]
+ },
+ {
+  "id": "e097",
+  "level": "easy",
+  "topic": "Business Law & Ethics",
+  "q": "A legally binding agreement between two or more people is a…",
+  "options": [
+   "Budget",
+   "Résumé",
+   "Receipt",
+   "Contract"
+  ],
+  "answer": 3,
+  "why": [
+   "A budget is a money plan.",
+   "A résumé summarizes your experience.",
+   "A receipt proves a purchase.",
+   "Correct! Contracts can be enforced in court."
+  ]
+ },
+ {
+  "id": "e098",
+  "level": "easy",
+  "topic": "Technology & Digital Citizenship",
+  "q": "Which is the strongest password?",
+  "options": [
+   "password123",
+   "your birthday",
+   "T!ger$Run_42Blue",
+   "123456"
+  ],
+  "answer": 2,
+  "why": [
+   "This is one of the most commonly guessed passwords.",
+   "Birthdays are easy for others to find.",
+   "Correct! Long passwords with mixed characters are hardest to guess.",
+   "This is extremely easy to guess."
+  ]
+ },
+ {
+  "id": "e099",
+  "level": "easy",
+  "topic": "Technology & Digital Citizenship",
+  "q": "Before posting on social media, you should ask yourself…",
+  "options": [
+   "How can I share my home address?",
+   "Would I be okay with a future employer seeing this?",
+   "How many likes will this get?",
+   "Nothing, because posts disappear"
+  ],
+  "answer": 1,
+  "why": [
+   "Never share private information publicly.",
+   "Correct! Your digital footprint can last forever.",
+   "Likes matter less than whether the post could hurt you or others later.",
+   "Posts can be saved, shared and found later."
+  ]
+ },
+ {
+  "id": "e100",
+  "level": "easy",
+  "topic": "Technology & Digital Citizenship",
+  "q": "What is 'phishing'?",
+  "options": [
+   "A fishing trip with coworkers",
+   "A way to back up files",
+   "A type of spreadsheet",
+   "A scam message that tries to trick you into sharing private information"
+  ],
+  "answer": 3,
+  "why": [
+   "It sounds like fishing, but it's a cyber scam.",
+   "That's not phishing.",
+   "Spreadsheets organize data.",
+   "Correct! Don't click suspicious links or share passwords."
+  ]
+ },
+ {
+  "id": "e101",
+  "level": "easy",
+  "topic": "Technology & Digital Citizenship",
+  "q": "Which program is best for making a budget with formulas?",
+  "options": [
+   "A web browser game",
+   "A photo editor",
+   "A music player",
+   "A spreadsheet program"
+  ],
+  "answer": 3,
+  "why": [
+   "Games don't build budgets.",
+   "Photo editors work with images.",
+   "Music players play audio.",
+   "Correct! Spreadsheets calculate totals automatically."
+  ]
+ },
+ {
+  "id": "e102",
+  "level": "easy",
+  "topic": "Entrepreneurship",
+  "q": "What is a 'startup'?",
+  "options": [
+   "A company that is over 100 years old",
+   "A government office",
+   "The button that turns on a computer",
+   "A new business, often built around a new idea"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a long-established company.",
+   "A startup is a private business.",
+   "That's a different meaning of 'start up'.",
+   "Correct! Many startups aim to grow quickly."
+  ]
+ },
+ {
+  "id": "e103",
+  "level": "easy",
+  "topic": "Entrepreneurship",
+  "q": "Why do entrepreneurs write a business plan?",
+  "options": [
+   "To map out goals, costs and strategy, and to attract investors",
+   "To decorate the office",
+   "To avoid paying taxes",
+   "Because it's a school requirement for all adults"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A business plan is a roadmap for the business.",
+   "It's a planning tool, not decoration.",
+   "A business plan doesn't change taxes.",
+   "No law requires it, but it's very useful."
+  ]
+ },
+ {
+  "id": "e104",
+  "level": "easy",
+  "topic": "Entrepreneurship",
+  "q": "Which is an example of a small business a teen could start?",
+  "options": [
+   "Pet sitting for neighbors",
+   "Opening a national bank",
+   "Launching a car factory",
+   "Building an airline"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Service businesses like pet sitting need little money to start.",
+   "Banks need government charters and lots of capital.",
+   "Car factories cost billions to build.",
+   "Airlines need huge amounts of money and licenses."
+  ]
+ },
+ {
+  "id": "e105",
+  "level": "easy",
+  "topic": "Entrepreneurship",
+  "q": "A business owner's reward for taking risk is…",
+  "options": [
+   "A tax refund every month",
+   "Profit",
+   "Free supplies",
+   "A salary guaranteed by the government"
+  ],
+  "answer": 1,
+  "why": [
+   "That's not how taxes work.",
+   "Correct! Profit is the entrepreneur's reward.",
+   "Businesses must pay for supplies.",
+   "No one guarantees a business owner's pay."
+  ]
+ },
+ {
+  "id": "e106",
+  "level": "easy",
+  "topic": "Accounting & Finance",
+  "q": "What is a receipt?",
+  "options": [
+   "Proof that a purchase was made and paid for",
+   "A job application",
+   "A bill you still have to pay",
+   "A loan document"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Keep receipts for returns and records.",
+   "That's not a receipt.",
+   "That's an invoice.",
+   "That's a loan agreement."
+  ]
+ },
+ {
+  "id": "e107",
+  "level": "easy",
+  "topic": "Accounting & Finance",
+  "q": "Something a business owes, like a loan, is called a…",
+  "options": [
+   "Liability",
+   "Asset",
+   "Revenue",
+   "Equity"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Liabilities are debts the business must pay.",
+   "Assets are things the business owns.",
+   "Revenue is money earned from sales.",
+   "Equity is the owner's share of the business."
+  ]
+ },
+ {
+  "id": "m051",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "Before 2022, what was the full organization (high school plus college divisions) commonly called?",
+  "options": [
+   "DECA-FBLA",
+   "BPA",
+   "FBLA International",
+   "FBLA-PBL"
+  ],
+  "answer": 3,
+  "why": [
+   "DECA is a separate student organization.",
+   "Business Professionals of America is a different CTSO.",
+   "That was not the organization's name.",
+   "Correct! FBLA-PBL combined FBLA and Phi Beta Lambda."
+  ]
+ },
+ {
+  "id": "m052",
+  "level": "medium",
+  "topic": "FBLA History & Traditions",
+  "q": "What do the Greek letters in 'Phi Beta Lambda' represent in English letters?",
+  "options": [
+   "D, E, C",
+   "A, B, C",
+   "F, B, A",
+   "P, B, L"
+  ],
+  "answer": 3,
+  "why": [
+   "Those letters don't match Phi, Beta, Lambda.",
+   "Phi isn't Alpha, and Lambda isn't Gamma.",
+   "Lambda is the Greek letter L, not A. The division was abbreviated PBL.",
+   "Correct! Phi = P, Beta = B, Lambda = L."
+  ]
+ },
+ {
+  "id": "m053",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which group elects FBLA's national officers?",
+  "options": [
+   "Only the national CEO",
+   "Voting delegates at the National Leadership Conference",
+   "A random drawing of all members",
+   "The U.S. Department of Education"
+  ],
+  "answer": 1,
+  "why": [
+   "The CEO is staff; members' delegates elect officers.",
+   "Correct! Chapters send voting delegates who elect national officers at NLC.",
+   "Officers are elected, not drawn.",
+   "The government doesn't elect FBLA officers."
+  ]
+ },
+ {
+  "id": "m054",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "Who represents a chapter and casts its votes during national business sessions?",
+  "options": [
+   "Every member who attends",
+   "The chapter adviser alone",
+   "The conference keynote speaker",
+   "The chapter's voting delegates"
+  ],
+  "answer": 3,
+  "why": [
+   "Only official voting delegates vote for the chapter.",
+   "Advisers guide; student delegates vote.",
+   "Speakers inspire, but they don't vote.",
+   "Correct! Voting delegates carry the chapter's voice."
+  ]
+ },
+ {
+  "id": "m055",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "What should a chapter treasurer prepare for each meeting?",
+  "options": [
+   "A ruling on parliamentary procedure",
+   "A list of upcoming news articles",
+   "A report of money received, spent and the current balance",
+   "The meeting minutes"
+  ],
+  "answer": 2,
+  "why": [
+   "That's the parliamentarian's area.",
+   "That's the reporter's area.",
+   "Correct! The treasurer's report keeps members informed about funds.",
+   "That's the secretary's job."
+  ]
+ },
+ {
+  "id": "m056",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which officer is responsible for letters and official chapter correspondence?",
+  "options": [
+   "Historian",
+   "Parliamentarian",
+   "Secretary",
+   "Treasurer"
+  ],
+  "answer": 2,
+  "why": [
+   "The historian records the chapter's year.",
+   "The parliamentarian advises on procedure.",
+   "Correct! The secretary handles minutes and correspondence.",
+   "The treasurer manages finances."
+  ]
+ },
+ {
+  "id": "m057",
+  "level": "medium",
+  "topic": "FBLA Organization & Officers",
+  "q": "What is a chapter committee?",
+  "options": [
+   "A small group of members assigned to plan or study a specific task",
+   "The whole school student body",
+   "A conference competitive event",
+   "The national board of directors"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Committees do detailed work and report back to the chapter.",
+   "That's much larger than a committee.",
+   "Committees are work groups, not events.",
+   "That's the national governing board."
+  ]
+ },
+ {
+  "id": "m058",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "How are most FBLA competitive event performances scored?",
+  "options": [
+   "By a coin toss",
+   "Judges use a rating sheet with set criteria",
+   "The competitor with the most fans wins",
+   "Audience applause decides the winner"
+  ],
+  "answer": 1,
+  "why": [
+   "Scores are based on performance.",
+   "Correct! Rating sheets keep judging fair and consistent.",
+   "Popularity isn't scored.",
+   "Applause doesn't count toward scores."
+  ]
+ },
+ {
+  "id": "m059",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Where can members find the official rules for each competitive event?",
+  "options": [
+   "The school cafeteria menu",
+   "A social media comment",
+   "The FBLA competitive event guidelines",
+   "A newspaper sports section"
+  ],
+  "answer": 2,
+  "why": [
+   "That's unrelated to FBLA events.",
+   "Social posts aren't official rules.",
+   "Correct! Guidelines explain format, time limits and rating sheets.",
+   "That's not where FBLA rules are published."
+  ]
+ },
+ {
+  "id": "m060",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which event lets members demonstrate how to run a meeting using proper procedure?",
+  "options": [
+   "Graphic Design",
+   "Accounting",
+   "Parliamentary Procedure",
+   "Coding & Programming"
+  ],
+  "answer": 2,
+  "why": [
+   "Graphic Design is about visuals.",
+   "Accounting is a financial test.",
+   "Correct! Teams conduct a mock meeting and are judged on their procedure.",
+   "That's about creating software."
+  ]
+ },
+ {
+  "id": "m061",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which event is designed for younger members to test their knowledge of FBLA itself?",
+  "options": [
+   "Website Design",
+   "Business Law",
+   "Economics",
+   "Introduction to FBLA"
+  ],
+  "answer": 3,
+  "why": [
+   "That's about building websites.",
+   "Business Law covers legal topics.",
+   "Economics covers markets and the economy.",
+   "Correct! It covers FBLA history, structure and programs."
+  ]
+ },
+ {
+  "id": "m062",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "Which event involves creating an app for phones or tablets?",
+  "options": [
+   "Mobile Application Development",
+   "Job Interview",
+   "Public Speaking",
+   "Personal Finance"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Competitors design and present a mobile app.",
+   "Job Interview focuses on hiring skills.",
+   "Public Speaking is a speech.",
+   "Personal Finance is an objective test."
+  ]
+ },
+ {
+  "id": "m063",
+  "level": "medium",
+  "topic": "Conferences, Events & Programs",
+  "q": "What happens if a competitor goes far over the time limit in a presentation event?",
+  "options": [
+   "They get bonus points for effort",
+   "They can lose points or be stopped",
+   "Nothing ever happens",
+   "The judges must listen as long as needed"
+  ],
+  "answer": 1,
+  "why": [
+   "Going over time doesn't earn extra credit.",
+   "Correct! Time limits are enforced, so practice with a timer.",
+   "Time limits are part of the rules.",
+   "Judges follow the guidelines' time rules."
+  ]
+ },
+ {
+  "id": "m064",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "What does it mean when the chair says 'Is there any discussion?'",
+  "options": [
+   "The vote has already passed",
+   "The meeting is over",
+   "Members should leave the room",
+   "Debate on the motion is open"
+  ],
+  "answer": 3,
+  "why": [
+   "The vote comes after discussion.",
+   "Adjournment ends the meeting.",
+   "No one is asked to leave.",
+   "Correct! Members can now speak for or against the motion."
+  ]
+ },
+ {
+  "id": "m065",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "In Robert's Rules, how many times may a member normally speak on the same motion on the same day?",
+  "options": [
+   "Once",
+   "Never",
+   "Twice",
+   "Unlimited times"
+  ],
+  "answer": 2,
+  "why": [
+   "Robert's Rules normally allow two speeches.",
+   "Members have the right to debate.",
+   "Correct! Each member may speak twice per motion per day, unless the rules are changed.",
+   "Limits keep debate fair for everyone."
+  ]
+ },
+ {
+  "id": "m066",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion takes a short break without ending the meeting?",
+  "options": [
+   "Amend",
+   "Refer",
+   "Recess",
+   "Adjourn"
+  ],
+  "answer": 2,
+  "why": [
+   "Amend changes a motion's wording.",
+   "Refer sends a motion to a committee.",
+   "Correct! A recess is a short intermission.",
+   "Adjourn ends the meeting."
+  ]
+ },
+ {
+  "id": "m067",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "During 'unfinished business', what is the group handling?",
+  "options": [
+   "The treasurer's report",
+   "Items carried over from a previous meeting",
+   "Announcements",
+   "Brand-new ideas"
+  ],
+  "answer": 1,
+  "why": [
+   "That's part of officer reports.",
+   "Correct! Unfinished business picks up where the last meeting left off.",
+   "Announcements come near the end.",
+   "That's new business."
+  ]
+ },
+ {
+  "id": "m068",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "What is 'unanimous consent' (general consent)?",
+  "options": [
+   "A secret ballot",
+   "Approving something without a formal vote when no one objects",
+   "A vote that needs two-thirds",
+   "When only the president votes"
+  ],
+  "answer": 1,
+  "why": [
+   "Ballots are a formal voting method.",
+   "Correct! The chair asks 'Is there any objection?' and, hearing none, it's approved.",
+   "That's a two-thirds vote.",
+   "Everyone has the chance to object."
+  ]
+ },
+ {
+  "id": "m069",
+  "level": "medium",
+  "topic": "Parliamentary Procedure",
+  "q": "How should a member get permission to speak in a formal meeting?",
+  "options": [
+   "Text the president",
+   "Just start talking",
+   "Shout over others",
+   "Rise or raise a hand and be recognized by the chair"
+  ],
+  "answer": 3,
+  "why": [
+   "Members are recognized in the meeting.",
+   "You must be recognized first.",
+   "Interrupting breaks the rules of order.",
+   "Correct! This is called 'obtaining the floor'."
+  ]
+ },
+ {
+  "id": "m070",
+  "level": "medium",
+  "topic": "Business Basics",
+  "q": "What is a franchise?",
+  "options": [
+   "A government-owned business",
+   "A nonprofit charity",
+   "A type of bank loan",
+   "A business that pays to use another company's brand and system"
+  ],
+  "answer": 3,
+  "why": [
+   "Franchises are privately owned.",
+   "Franchises are usually for-profit.",
+   "A franchise is a business arrangement.",
+   "Correct! Many fast-food restaurants are franchises."
+  ]
+ },
+ {
+  "id": "m071",
+  "level": "medium",
+  "topic": "Business Basics",
+  "q": "What is a corporation?",
+  "options": [
+   "A business owned by exactly one person with no legal separation",
+   "A business with no owners",
+   "A small team inside a company",
+   "A business that is a separate legal entity from its owners"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a sole proprietorship.",
+   "Corporations are owned by shareholders.",
+   "That's a department.",
+   "Correct! Shareholders own it, and it can sign contracts and be sued."
+  ]
+ },
+ {
+  "id": "m072",
+  "level": "medium",
+  "topic": "Business Basics",
+  "q": "What does a company's human resources (HR) department do?",
+  "options": [
+   "Hires, trains and supports employees",
+   "Prepares tax returns only",
+   "Designs the products",
+   "Runs advertisements"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! HR manages the people side of a business.",
+   "That's accounting.",
+   "That's product development or R&D.",
+   "That's marketing."
+  ]
+ },
+ {
+  "id": "m073",
+  "level": "medium",
+  "topic": "Business Basics",
+  "q": "What is 'outsourcing'?",
+  "options": [
+   "Firing all employees",
+   "Hiring an outside company to do a task",
+   "Selling products overseas",
+   "Opening a new store outdoors"
+  ],
+  "answer": 1,
+  "why": [
+   "Outsourcing moves tasks, not necessarily jobs.",
+   "Correct! For example, a store hiring another firm for IT support.",
+   "That's exporting.",
+   "That's not outsourcing."
+  ]
+ },
+ {
+  "id": "m074",
+  "level": "medium",
+  "topic": "Business Basics",
+  "q": "What is e-commerce?",
+  "options": [
+   "Paper invoices",
+   "Buying and selling goods or services online",
+   "Email spam",
+   "Electric cars"
+  ],
+  "answer": 1,
+  "why": [
+   "E-commerce is digital.",
+   "Correct! Online shopping is e-commerce.",
+   "Spam is unwanted email.",
+   "That's not e-commerce."
+  ]
+ },
+ {
+  "id": "m075",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "Dividing customers into groups by age, location or interests is called…",
+  "options": [
+   "Market segmentation",
+   "Downsizing",
+   "Market crash",
+   "Bartering"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Segmentation helps target marketing.",
+   "That's reducing a company's size.",
+   "That's a sudden drop in stock prices.",
+   "Bartering is trading without money."
+  ]
+ },
+ {
+  "id": "m076",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "What is a 'demographic'?",
+  "options": [
+   "A characteristic of a population, like age or income",
+   "A store layout",
+   "A type of election",
+   "A sales tax"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Marketers use demographics to understand customers.",
+   "That's visual merchandising.",
+   "That's not a demographic.",
+   "Taxes aren't demographics."
+  ]
+ },
+ {
+  "id": "m077",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "A company pays a popular online creator to promote its product. This is…",
+  "options": [
+   "Wholesaling",
+   "Insurance",
+   "Influencer marketing",
+   "Accounting"
+  ],
+  "answer": 2,
+  "why": [
+   "Wholesaling is selling in bulk to retailers.",
+   "Insurance protects against risk.",
+   "Correct! Brands partner with creators to reach their followers.",
+   "Accounting records finances."
+  ]
+ },
+ {
+  "id": "m078",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "What is a 'competitive advantage'?",
+  "options": [
+   "Having the most employees",
+   "A loan with no interest",
+   "Something that makes a business better than its rivals in customers' eyes",
+   "A government rule against competition"
+  ],
+  "answer": 2,
+  "why": [
+   "Size alone isn't a competitive advantage.",
+   "That's a financing term.",
+   "Correct! It could be lower prices, better quality or great service.",
+   "That's not what it means."
+  ]
+ },
+ {
+  "id": "m079",
+  "level": "medium",
+  "topic": "Marketing",
+  "q": "Which company sells products directly to consumers in small quantities?",
+  "options": [
+   "A wholesaler",
+   "A central bank",
+   "A retailer",
+   "A manufacturer only"
+  ],
+  "answer": 2,
+  "why": [
+   "Wholesalers sell in bulk to other businesses.",
+   "Central banks manage a country's money supply.",
+   "Correct! Retailers sell to the final consumer.",
+   "Manufacturers make products and often sell through others."
+  ]
+ },
+ {
+  "id": "m080",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "What does an income statement show?",
+  "options": [
+   "What the business owns and owes on one date",
+   "Revenue, expenses and profit over a period of time",
+   "A list of employees",
+   "The company's mission"
+  ],
+  "answer": 1,
+  "why": [
+   "That's the balance sheet.",
+   "Correct! It's also called a profit and loss statement.",
+   "That's a staff roster.",
+   "That's a mission statement."
+  ]
+ },
+ {
+  "id": "m081",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "What does a balance sheet show?",
+  "options": [
+   "Sales over a year",
+   "The product catalog",
+   "Cash coming in and out",
+   "Assets, liabilities and owner's equity at a point in time"
+  ],
+  "answer": 3,
+  "why": [
+   "That's the income statement.",
+   "That's marketing material.",
+   "That's the cash flow statement.",
+   "Correct! It must balance: assets = liabilities + equity."
+  ]
+ },
+ {
+  "id": "m082",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "What are accounts payable?",
+  "options": [
+   "The owner's investment",
+   "Cash in the bank",
+   "Money the business owes to suppliers",
+   "Money customers owe the business"
+  ],
+  "answer": 2,
+  "why": [
+   "That's equity.",
+   "That's an asset.",
+   "Correct! Accounts payable is a liability.",
+   "That's accounts receivable."
+  ]
+ },
+ {
+  "id": "m083",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "A bill a business sends a customer asking for payment is called an…",
+  "options": [
+   "Résumé",
+   "Invoice",
+   "Agenda",
+   "Receipt"
+  ],
+  "answer": 1,
+  "why": [
+   "A résumé is for job applications.",
+   "Correct! Invoices list what was sold and the amount due.",
+   "An agenda lists meeting topics.",
+   "A receipt shows payment was already made."
+  ]
+ },
+ {
+  "id": "m084",
+  "level": "medium",
+  "topic": "Accounting & Finance",
+  "q": "Why do businesses keep accurate financial records?",
+  "options": [
+   "To avoid ever paying taxes",
+   "To make decisions, pay taxes correctly and track performance",
+   "Because it's fun",
+   "Only to impress customers"
+  ],
+  "answer": 1,
+  "why": [
+   "Records help you pay the correct taxes, not avoid them.",
+   "Correct! Good records are essential for every business.",
+   "It can be, but there are important reasons.",
+   "Customers rarely see the books."
+  ]
+ },
+ {
+  "id": "m085",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What is a 'credit report'?",
+  "options": [
+   "Your paycheck stub",
+   "A list of your purchases at one store",
+   "Your school report card",
+   "A record of how you've borrowed and repaid money"
+  ],
+  "answer": 3,
+  "why": [
+   "That shows your pay and deductions.",
+   "That's a purchase history.",
+   "That's about grades.",
+   "Correct! Lenders use it to decide whether to lend to you."
+  ]
+ },
+ {
+  "id": "m086",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What is the main purpose of insurance?",
+  "options": [
+   "To raise your credit score",
+   "To make money quickly",
+   "To protect you from large financial losses",
+   "To avoid paying bills"
+  ],
+  "answer": 2,
+  "why": [
+   "Insurance doesn't directly affect your credit score.",
+   "Insurance isn't an investment for quick profit.",
+   "Correct! You pay a premium to transfer risk to the insurer.",
+   "You still pay premiums."
+  ]
+ },
+ {
+  "id": "m087",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "The regular amount you pay for an insurance policy is the…",
+  "options": [
+   "Premium",
+   "Dividend",
+   "Principal",
+   "Deductible"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Premiums are paid monthly or yearly.",
+   "Dividends are paid to shareholders.",
+   "Principal is the original amount of a loan.",
+   "A deductible is what you pay before insurance pays a claim."
+  ]
+ },
+ {
+  "id": "m088",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What is a 'deductible' in insurance?",
+  "options": [
+   "The amount you pay out of pocket before insurance pays",
+   "The insurance company's profit",
+   "A tax refund",
+   "The monthly price of the policy"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A higher deductible usually means a lower premium.",
+   "That's not a deductible.",
+   "That's unrelated.",
+   "That's the premium."
+  ]
+ },
+ {
+  "id": "m089",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What does 'principal' mean for a loan?",
+  "options": [
+   "The interest rate",
+   "The original amount borrowed",
+   "The school principal",
+   "The late fee"
+  ],
+  "answer": 1,
+  "why": [
+   "That's the rate, not the principal.",
+   "Correct! Interest is charged on the principal.",
+   "Different meaning!",
+   "Late fees are penalties."
+  ]
+ },
+ {
+  "id": "m090",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "Which pay stub item is money taken out for taxes or benefits?",
+  "options": [
+   "Overtime",
+   "Bonus",
+   "Gross pay",
+   "Deductions"
+  ],
+  "answer": 3,
+  "why": [
+   "Overtime is extra pay for extra hours.",
+   "A bonus is extra pay.",
+   "Gross pay is before deductions.",
+   "Correct! Deductions reduce gross pay to net pay."
+  ]
+ },
+ {
+  "id": "m091",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "Which form does a new employee fill out so the employer withholds the right federal income tax?",
+  "options": [
+   "W-2",
+   "I-9",
+   "1040",
+   "W-4"
+  ],
+  "answer": 3,
+  "why": [
+   "The W-2 is the yearly earnings summary your employer gives you.",
+   "The I-9 verifies you're eligible to work.",
+   "Form 1040 is your yearly tax return.",
+   "Correct! The W-4 tells your employer how much to withhold."
+  ]
+ },
+ {
+  "id": "m092",
+  "level": "medium",
+  "topic": "Personal Finance",
+  "q": "What form does an employer give workers each year to report wages and taxes withheld?",
+  "options": [
+   "Pay stub",
+   "W-4",
+   "W-2",
+   "1099-INT"
+  ],
+  "answer": 2,
+  "why": [
+   "Pay stubs come every paycheck, not once a year.",
+   "The W-4 is filled out when you start a job.",
+   "Correct! You use your W-2 to file your tax return.",
+   "That reports interest income from a bank."
+  ]
+ },
+ {
+  "id": "m093",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is a tariff?",
+  "options": [
+   "A limit on the number of imports",
+   "A ban on all trade",
+   "A government payment to businesses",
+   "A tax on imported goods"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a quota.",
+   "That's an embargo.",
+   "That's a subsidy.",
+   "Correct! Tariffs make imports more expensive."
+  ]
+ },
+ {
+  "id": "m094",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "In a market economy, who mainly decides what to produce?",
+  "options": [
+   "A lottery",
+   "The government alone",
+   "Consumers and businesses through supply and demand",
+   "Tradition and customs alone"
+  ],
+  "answer": 2,
+  "why": [
+   "Economies don't decide by lottery.",
+   "That describes a command economy.",
+   "Correct! Buying choices guide what businesses make.",
+   "That describes a traditional economy."
+  ]
+ },
+ {
+  "id": "m095",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is the unemployment rate?",
+  "options": [
+   "The percent of all people who don't work, including children",
+   "The percent of people in the labor force who are looking for work but don't have a job",
+   "The interest rate on loans",
+   "The number of businesses that closed"
+  ],
+  "answer": 1,
+  "why": [
+   "Children and retirees aren't counted in the labor force.",
+   "Correct! It's a key measure of economic health.",
+   "That's unrelated.",
+   "That's not unemployment."
+  ]
+ },
+ {
+  "id": "m096",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is 'supply'?",
+  "options": [
+   "The amount consumers want to buy",
+   "The amount of a product producers are willing to sell at various prices",
+   "A store's office supplies",
+   "The price of a product"
+  ],
+  "answer": 1,
+  "why": [
+   "That's demand.",
+   "Correct! Generally, higher prices encourage more supply.",
+   "Different meaning.",
+   "Price is set where supply meets demand."
+  ]
+ },
+ {
+  "id": "m097",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is 'equilibrium price'?",
+  "options": [
+   "A price set by the government",
+   "The price where quantity supplied equals quantity demanded",
+   "The cost to make the product",
+   "The highest price ever charged"
+  ],
+  "answer": 1,
+  "why": [
+   "That's a price control.",
+   "Correct! It's where the supply and demand curves cross.",
+   "That's production cost.",
+   "That's not equilibrium."
+  ]
+ },
+ {
+  "id": "m098",
+  "level": "medium",
+  "topic": "Economics",
+  "q": "What is a 'surplus' in a market?",
+  "options": [
+   "When demand is greater than supply",
+   "A store's best seller",
+   "Extra tax revenue",
+   "When supply is greater than demand at the current price"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a shortage.",
+   "That's not a surplus.",
+   "That's a budget surplus, a different meaning.",
+   "Correct! Surpluses often lead to sales and lower prices."
+  ]
+ },
+ {
+  "id": "m099",
+  "level": "medium",
+  "topic": "Management & Leadership",
+  "q": "A leader who makes decisions alone without input from the team uses which style?",
+  "options": [
+   "Servant",
+   "Autocratic",
+   "Democratic",
+   "Laissez-faire"
+  ],
+  "answer": 1,
+  "why": [
+   "Servant leaders focus on supporting the team.",
+   "Correct! Autocratic leaders keep decision-making to themselves.",
+   "Democratic leaders involve the team in decisions.",
+   "Laissez-faire leaders give the team lots of freedom."
+  ]
+ },
+ {
+  "id": "m100",
+  "level": "medium",
+  "topic": "Management & Leadership",
+  "q": "A leader who asks for the team's input before deciding uses which style?",
+  "options": [
+   "Absent",
+   "Autocratic",
+   "Democratic (participative)",
+   "Dictator"
+  ],
+  "answer": 2,
+  "why": [
+   "That's not a leadership style.",
+   "Autocratic leaders decide alone.",
+   "Correct! The team shares in decision-making.",
+   "That's the opposite of asking for input."
+  ]
+ },
+ {
+  "id": "m101",
+  "level": "medium",
+  "topic": "Management & Leadership",
+  "q": "What is delegation?",
+  "options": [
+   "Cancelling a project",
+   "Assigning tasks and authority to others",
+   "Doing every task yourself",
+   "Attending a conference as a delegate"
+  ],
+  "answer": 1,
+  "why": [
+   "That's not delegation.",
+   "Correct! Good leaders delegate to use everyone's strengths.",
+   "That's the opposite of delegating.",
+   "Similar word, but delegation means assigning work."
+  ]
+ },
+ {
+  "id": "m102",
+  "level": "medium",
+  "topic": "Management & Leadership",
+  "q": "What is a mission statement?",
+  "options": [
+   "A space launch plan",
+   "A list of yearly profits",
+   "A job advertisement",
+   "A short description of an organization's purpose"
+  ],
+  "answer": 3,
+  "why": [
+   "Different kind of mission!",
+   "That's in the financial statements.",
+   "That's a job posting.",
+   "Correct! It explains why the organization exists."
+  ]
+ },
+ {
+  "id": "m103",
+  "level": "medium",
+  "topic": "Business Law & Ethics",
+  "q": "What is a 'conflict of interest'?",
+  "options": [
+   "An argument between coworkers",
+   "Disagreeing in a meeting",
+   "When personal interests could unfairly influence a work decision",
+   "Two companies competing"
+  ],
+  "answer": 2,
+  "why": [
+   "That's a workplace conflict, not a conflict of interest.",
+   "That's normal debate.",
+   "Correct! For example, hiring a family member without a fair process.",
+   "That's competition."
+  ]
+ },
+ {
+  "id": "m104",
+  "level": "medium",
+  "topic": "Business Law & Ethics",
+  "q": "Which law protects creative works like songs, books and videos?",
+  "options": [
+   "Zoning",
+   "Patent",
+   "Copyright",
+   "Trademark"
+  ],
+  "answer": 2,
+  "why": [
+   "Zoning laws control land use.",
+   "Patents protect inventions.",
+   "Correct! Copyright protects original creative works.",
+   "Trademarks protect brand names and logos."
+  ]
+ },
+ {
+  "id": "m105",
+  "level": "medium",
+  "topic": "Business Law & Ethics",
+  "q": "What is 'social responsibility' for a business?",
+  "options": [
+   "Acting in ways that benefit society and the environment, not just profits",
+   "Ignoring customer complaints",
+   "Paying the lowest wages possible",
+   "Posting on social media every day"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Examples include recycling and supporting the community.",
+   "Responsible businesses listen to customers.",
+   "That isn't socially responsible.",
+   "That's social media marketing."
+  ]
+ },
+ {
+  "id": "m106",
+  "level": "medium",
+  "topic": "Careers & Communication",
+  "q": "What is a cover letter?",
+  "options": [
+   "A book cover design",
+   "A letter sent with a résumé explaining why you want the job and fit it",
+   "A letter of resignation",
+   "A thank-you note after an interview"
+  ],
+  "answer": 1,
+  "why": [
+   "Different meaning.",
+   "Correct! It introduces you and highlights your strengths.",
+   "That's for leaving a job.",
+   "That's sent after the interview."
+  ]
+ },
+ {
+  "id": "m107",
+  "level": "medium",
+  "topic": "Careers & Communication",
+  "q": "In the STAR method for answering interview questions, what does 'R' stand for?",
+  "options": [
+   "Résumé",
+   "Reason",
+   "Reference",
+   "Result"
+  ],
+  "answer": 3,
+  "why": [
+   "Your résumé isn't part of STAR.",
+   "Close, but it's Result.",
+   "References are people who vouch for you.",
+   "Correct! STAR = Situation, Task, Action, Result."
+  ]
+ },
+ {
+  "id": "m108",
+  "level": "medium",
+  "topic": "Careers & Communication",
+  "q": "What is a 'reference' on a job application?",
+  "options": [
+   "Your favorite website",
+   "Your desired salary",
+   "A book you cite in a report",
+   "A person who can speak about your skills and character"
+  ],
+  "answer": 3,
+  "why": [
+   "That's not a job reference.",
+   "That's salary expectation.",
+   "That's a citation.",
+   "Correct! Teachers, coaches or past supervisors make good references."
+  ]
+ },
+ {
+  "id": "m109",
+  "level": "medium",
+  "topic": "Careers & Communication",
+  "q": "Which is an example of active listening?",
+  "options": [
+   "Planning your reply while they talk",
+   "Checking your phone",
+   "Nodding and summarizing what the speaker said",
+   "Interrupting with your own story"
+  ],
+  "answer": 2,
+  "why": [
+   "That means you're not fully listening.",
+   "That signals you're not paying attention.",
+   "Correct! It shows you understand and care.",
+   "Interrupting is the opposite of active listening."
+  ]
+ },
+ {
+  "id": "m110",
+  "level": "medium",
+  "topic": "Technology & Digital Citizenship",
+  "q": "What is 'two-factor authentication'?",
+  "options": [
+   "Logging in twice",
+   "Using a second step, like a code sent to your phone, to log in",
+   "Having two passwords written on paper",
+   "Two people sharing one account"
+  ],
+  "answer": 1,
+  "why": [
+   "It's two different factors, not two logins.",
+   "Correct! It makes accounts much harder to hack.",
+   "Written passwords are risky.",
+   "Accounts shouldn't be shared."
+  ]
+ },
+ {
+  "id": "m111",
+  "level": "medium",
+  "topic": "Technology & Digital Citizenship",
+  "q": "What is the 'cloud' in computing?",
+  "options": [
+   "A weather forecast app",
+   "A type of keyboard",
+   "Storing and running data and apps on internet servers",
+   "A broken computer"
+  ],
+  "answer": 2,
+  "why": [
+   "Different meaning of cloud.",
+   "That's hardware.",
+   "Correct! Services like online storage use the cloud.",
+   "That's not the cloud."
+  ]
+ },
+ {
+  "id": "m112",
+  "level": "medium",
+  "topic": "Entrepreneurship",
+  "q": "Money invested to start or grow a business is called…",
+  "options": [
+   "Inventory",
+   "Payroll",
+   "Revenue",
+   "Capital"
+  ],
+  "answer": 3,
+  "why": [
+   "Inventory is goods held for sale.",
+   "Payroll is paying employees.",
+   "Revenue comes from sales after the business starts.",
+   "Correct! Capital can come from savings, loans or investors."
+  ]
+ },
+ {
+  "id": "m113",
+  "level": "medium",
+  "topic": "Entrepreneurship",
+  "q": "What is 'crowdfunding'?",
+  "options": [
+   "Counting a crowd at an event",
+   "Selling stock on the stock exchange",
+   "Raising small amounts of money from many people, often online",
+   "Borrowing from one big bank"
+  ],
+  "answer": 2,
+  "why": [
+   "That's not crowdfunding.",
+   "That's a public offering.",
+   "Correct! Platforms let entrepreneurs fund ideas this way.",
+   "That's a bank loan."
+  ]
+ },
+ {
+  "id": "m114",
+  "level": "medium",
+  "topic": "Entrepreneurship",
+  "q": "What is a 'prototype'?",
+  "options": [
+   "A business license",
+   "An early model of a product used for testing",
+   "A type of advertisement",
+   "The final product on store shelves"
+  ],
+  "answer": 1,
+  "why": [
+   "That's a legal permit.",
+   "Correct! Prototypes help find problems before full production.",
+   "That's promotion.",
+   "That's the finished product."
+  ]
+ },
+ {
+  "id": "h051",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "The FBLA idea was developed in 1937, but the first chapter wasn't chartered until 1942. How many years apart were these events?",
+  "options": [
+   "5 years",
+   "10 years",
+   "7 years",
+   "3 years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! 1942 − 1937 = 5 years.",
+   "That's double the actual gap.",
+   "That's too many; the gap is 5 years.",
+   "Check the math: 1942 − 1937 = 5."
+  ]
+ },
+ {
+  "id": "h052",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "Put these FBLA milestones in order from earliest to latest.",
+  "options": [
+   "College division formed, first chapter, middle school division formed, became independent",
+   "First chapter, college division formed, became independent, middle school division formed",
+   "First chapter, became independent, college division formed, middle school division formed",
+   "Middle school division formed, first chapter, college division formed, became independent"
+  ],
+  "answer": 1,
+  "why": [
+   "The first chapter (1942) came before the college division (1958).",
+   "Correct! 1942, 1958, 1969, 1994.",
+   "The college division (1958) came before independence (1969).",
+   "The middle school division came last, in 1994."
+  ]
+ },
+ {
+  "id": "h053",
+  "level": "hard",
+  "topic": "FBLA History & Traditions",
+  "q": "Which 2022 change happened to FBLA's division names?",
+  "options": [
+   "FBLA became DECA",
+   "All divisions were merged into one",
+   "Phi Beta Lambda became FBLA Collegiate and FBLA-Middle Level became FBLA Middle School",
+   "The high school division was renamed Phi Beta Lambda"
+  ],
+  "answer": 2,
+  "why": [
+   "DECA is a separate organization.",
+   "FBLA still has separate divisions.",
+   "Correct! The rebrand unified all divisions under the FBLA name.",
+   "It was the other way around: PBL took the FBLA name."
+  ]
+ },
+ {
+  "id": "h054",
+  "level": "hard",
+  "topic": "FBLA Organization & Officers",
+  "q": "Which body is responsible for governing FBLA at the national level?",
+  "options": [
+   "Each local chapter president, voting weekly",
+   "The U.S. Congress",
+   "A board of directors",
+   "The judges at NLC"
+  ],
+  "answer": 2,
+  "why": [
+   "Local presidents lead chapters, not the national organization.",
+   "Congress doesn't govern FBLA.",
+   "Correct! A board sets policy, while national staff run daily operations.",
+   "Judges score events but don't govern FBLA."
+  ]
+ },
+ {
+  "id": "h055",
+  "level": "hard",
+  "topic": "FBLA Organization & Officers",
+  "q": "Why does a chapter need a constitution and bylaws?",
+  "options": [
+   "To replace Robert's Rules completely",
+   "To decide competition winners",
+   "To set rules for membership, officers, elections and meetings",
+   "To list every member's grades"
+  ],
+  "answer": 2,
+  "why": [
+   "Bylaws work alongside the parliamentary authority, they don't replace it.",
+   "Judges use rating sheets for that.",
+   "Correct! They give the chapter structure and fairness.",
+   "Grades aren't part of bylaws."
+  ]
+ },
+ {
+  "id": "h056",
+  "level": "hard",
+  "topic": "Conferences, Events & Programs",
+  "q": "In most team competitive events, how many members can be on a team?",
+  "options": [
+   "Up to twenty",
+   "Up to three",
+   "Exactly ten",
+   "Unlimited"
+  ],
+  "answer": 1,
+  "why": [
+   "That's far more than most events allow.",
+   "Correct! Most team events allow one to three members; check each event's guidelines.",
+   "That's far more than most events allow.",
+   "Teams have a size limit."
+  ]
+ },
+ {
+  "id": "h057",
+  "level": "hard",
+  "topic": "Conferences, Events & Programs",
+  "q": "A member wants an event that tests reading and analyzing data, charts and statistics. Which event fits best?",
+  "options": [
+   "Impromptu Speaking",
+   "Graphic Design",
+   "Data Analysis",
+   "Public Speaking"
+  ],
+  "answer": 2,
+  "why": [
+   "That's an unprepared speech.",
+   "That's a visual design event.",
+   "Correct! It focuses on interpreting data to make business decisions.",
+   "That's a speech event."
+  ]
+ },
+ {
+  "id": "h058",
+  "level": "hard",
+  "topic": "Conferences, Events & Programs",
+  "q": "A member interested in protecting computer networks from attacks should consider which event?",
+  "options": [
+   "Cybersecurity",
+   "Business Law",
+   "Hospitality & Event Management",
+   "Sports & Entertainment Management"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It tests knowledge of security threats and defenses.",
+   "That's about legal concepts.",
+   "That's about events and travel.",
+   "That's about sports and entertainment businesses."
+  ]
+ },
+ {
+  "id": "h059",
+  "level": "hard",
+  "topic": "Conferences, Events & Programs",
+  "q": "In a role-play event, what is usually the best first step after receiving your scenario?",
+  "options": [
+   "Memorize a speech from a different event",
+   "Ask the judge to change the scenario",
+   "Start talking immediately without reading",
+   "Read it carefully, identify the problem and plan key points"
+  ],
+  "answer": 3,
+  "why": [
+   "You need to address the specific scenario.",
+   "Scenarios are fixed for fairness.",
+   "You'll likely miss key details.",
+   "Correct! A clear plan leads to a confident, organized solution."
+  ]
+ },
+ {
+  "id": "h060",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which list is in correct order of precedence, from highest to lowest?",
+  "options": [
+   "Adjourn, Recess, Lay on the Table, Previous Question, Amend, Main Motion",
+   "Main Motion, Amend, Previous Question, Lay on the Table, Recess, Adjourn",
+   "Amend, Adjourn, Main Motion, Recess, Previous Question, Lay on the Table",
+   "Recess, Main Motion, Adjourn, Amend, Previous Question, Lay on the Table"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Privileged motions rank above subsidiary motions, which rank above the main motion.",
+   "This is lowest to highest, the reverse order.",
+   "This mixes the ranks.",
+   "The main motion always ranks lowest."
+  ]
+ },
+ {
+  "id": "h061",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which of these motions requires a two-thirds vote?",
+  "options": [
+   "Amend",
+   "Main motion",
+   "Recess",
+   "Previous Question"
+  ],
+  "answer": 3,
+  "why": [
+   "Amendments need a majority.",
+   "Main motions need a majority.",
+   "Recess needs a majority.",
+   "Correct! Closing debate limits members' rights, so it needs two-thirds."
+  ]
+ },
+ {
+  "id": "h062",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which of these motions can NOT be amended?",
+  "options": [
+   "Previous Question",
+   "Postpone to a certain time",
+   "Refer to a committee",
+   "Main motion"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Previous Question can't be amended or debated.",
+   "You can amend the time.",
+   "You can amend details like which committee.",
+   "Main motions can be amended."
+  ]
+ },
+ {
+  "id": "h063",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion does NOT require a second?",
+  "options": [
+   "Amend",
+   "Main motion",
+   "Adjourn",
+   "Point of Order"
+  ],
+  "answer": 3,
+  "why": [
+   "Amendments need a second.",
+   "Main motions need a second.",
+   "Adjourn needs a second.",
+   "Correct! Points of order go straight to the chair for a ruling."
+  ]
+ },
+ {
+  "id": "h064",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "A motion that has been laid on the table can be brought back with which motion?",
+  "options": [
+   "Take from the Table",
+   "Reconsider",
+   "Adjourn",
+   "Rescind"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It resumes consideration of the tabled motion.",
+   "Reconsider applies to a motion already voted on.",
+   "Adjourn ends the meeting.",
+   "Rescind cancels a previously adopted motion."
+  ]
+ },
+ {
+  "id": "h065",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion cancels an action that was adopted at a previous meeting?",
+  "options": [
+   "Recess",
+   "Rescind",
+   "Refer",
+   "Division of the Assembly"
+  ],
+  "answer": 1,
+  "why": [
+   "Recess is a short break.",
+   "Correct! Rescind (or Amend Something Previously Adopted) changes past decisions.",
+   "Refer sends something to a committee.",
+   "That verifies a vote."
+  ]
+ },
+ {
+  "id": "h066",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "When the chair asks for a vote on the 'question', what does 'question' mean?",
+  "options": [
+   "Any question a member wants to ask",
+   "The motion currently being considered",
+   "A quiz for members",
+   "The meeting agenda"
+  ],
+  "answer": 1,
+  "why": [
+   "Members ask questions with a request for information.",
+   "Correct! 'The question' is the pending motion.",
+   "Not in this context.",
+   "That's the order of business."
+  ]
+ },
+ {
+  "id": "h067",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "Which motion is used to separate a motion with several parts so each part is voted on separately?",
+  "options": [
+   "Commit",
+   "Division of the Assembly",
+   "Division of a Question",
+   "Amend"
+  ],
+  "answer": 2,
+  "why": [
+   "Commit sends the motion to a committee.",
+   "That calls for a rising vote.",
+   "Correct! It splits a motion into parts.",
+   "Amend changes wording but doesn't split votes."
+  ]
+ },
+ {
+  "id": "h068",
+  "level": "hard",
+  "topic": "Parliamentary Procedure",
+  "q": "If a vote is taken by ballot, can the presiding officer vote?",
+  "options": [
+   "No, never",
+   "Only on motions to adjourn",
+   "Only if there is a tie",
+   "Yes, the chair votes along with everyone else"
+  ],
+  "answer": 3,
+  "why": [
+   "The chair keeps their vote on ballots.",
+   "There's no such rule.",
+   "On a ballot, the chair votes with everyone at the same time.",
+   "Correct! A ballot keeps everyone's vote secret, including the chair's."
+  ]
+ },
+ {
+  "id": "h069",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "A business has assets of $80,000 and liabilities of $30,000. What is owner's equity?",
+  "options": [
+   "$80,000",
+   "$50,000",
+   "$110,000",
+   "$30,000"
+  ],
+  "answer": 1,
+  "why": [
+   "That's total assets.",
+   "Correct! Equity = Assets − Liabilities = $80,000 − $30,000.",
+   "You subtract liabilities, not add them.",
+   "That's the liabilities amount."
+  ]
+ },
+ {
+  "id": "h070",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "Revenue is $50,000 and total expenses are $35,000. What is net income?",
+  "options": [
+   "$15,000",
+   "$85,000",
+   "−$15,000",
+   "$35,000"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! $50,000 − $35,000 = $15,000.",
+   "You subtract expenses from revenue.",
+   "Revenue is larger than expenses, so it's a profit, not a loss.",
+   "That's the expense total."
+  ]
+ },
+ {
+  "id": "h071",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "Which of these is a current asset?",
+  "options": [
+   "Owner's capital",
+   "A building",
+   "A 30-year mortgage",
+   "Inventory"
+  ],
+  "answer": 3,
+  "why": [
+   "That's equity.",
+   "Buildings are long-term (fixed) assets.",
+   "That's a long-term liability.",
+   "Correct! Inventory is expected to be sold within a year."
+  ]
+ },
+ {
+  "id": "h072",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "When a business pays $500 cash for supplies, what happens to total assets?",
+  "options": [
+   "They stay the same",
+   "They increase by $500",
+   "They double",
+   "They decrease by $500"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Cash goes down $500 and supplies go up $500.",
+   "One asset was swapped for another.",
+   "Nothing doubles in this transaction.",
+   "Supplies are also an asset."
+  ]
+ },
+ {
+  "id": "h073",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "What is the purpose of a trial balance?",
+  "options": [
+   "To check that total debits equal total credits",
+   "To calculate employee bonuses",
+   "To test a new product",
+   "To decide a court case"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It helps catch errors before preparing statements.",
+   "That's payroll.",
+   "That's a product trial.",
+   "That's a legal trial."
+  ]
+ },
+ {
+  "id": "h074",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "A store buys a shirt for $20 and sells it for $30. What is the markup as a percent of cost?",
+  "options": [
+   "10%",
+   "150%",
+   "50%",
+   "33%"
+  ],
+  "answer": 2,
+  "why": [
+   "$10 is the dollar markup, not the percent.",
+   "That's the selling price as a percent of cost.",
+   "Correct! ($30 − $20) ÷ $20 = 50%.",
+   "That's the margin as a percent of the selling price."
+  ]
+ },
+ {
+  "id": "h075",
+  "level": "hard",
+  "topic": "Accounting & Finance",
+  "q": "What is 'cash flow'?",
+  "options": [
+   "The total value of a company's stock",
+   "The movement of money into and out of a business",
+   "Money kept in a cash register",
+   "The company's yearly profit"
+  ],
+  "answer": 1,
+  "why": [
+   "That's market capitalization.",
+   "Correct! A profitable business can still fail if it runs out of cash.",
+   "That's just one part of cash.",
+   "Profit and cash flow are different."
+  ]
+ },
+ {
+  "id": "h076",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "You deposit $1,000 at 5% simple interest per year. How much interest do you earn in 3 years?",
+  "options": [
+   "$500",
+   "$150",
+   "$50",
+   "$157.63"
+  ],
+  "answer": 1,
+  "why": [
+   "That would be 50%, not 5% for 3 years.",
+   "Correct! $1,000 × 0.05 × 3 = $150.",
+   "That's just one year of interest.",
+   "That's compound interest, but the question says simple interest."
+  ]
+ },
+ {
+  "id": "h077",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "You deposit $1,000 at 10% interest compounded yearly. How much is in the account after 2 years?",
+  "options": [
+   "$2,000",
+   "$1,210",
+   "$1,200",
+   "$1,100"
+  ],
+  "answer": 1,
+  "why": [
+   "That would be 100% growth.",
+   "Correct! Year 1: $1,100. Year 2: $1,100 × 1.10 = $1,210.",
+   "That's simple interest; compounding adds interest on interest.",
+   "That's after just one year."
+  ]
+ },
+ {
+  "id": "h078",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "Which usually has the HIGHEST interest rate?",
+  "options": [
+   "A credit card balance",
+   "A home mortgage",
+   "A federal student loan",
+   "A car loan from a credit union"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Credit cards often charge 20% APR or more.",
+   "Mortgages are secured by the house, so rates are lower.",
+   "These usually have lower, fixed rates.",
+   "Car loans are secured and usually lower."
+  ]
+ },
+ {
+  "id": "h079",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What is the 50/30/20 budgeting rule?",
+  "options": [
+   "50% needs, 30% wants, 20% savings or debt payoff",
+   "50% wants, 30% needs, 20% gifts",
+   "50% savings, 30% taxes, 20% fun",
+   "Save 50 dollars, spend 30, give 20"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It's a simple way to divide take-home pay.",
+   "Needs come first in this rule.",
+   "That's not the rule.",
+   "It's percentages of income, not fixed dollars."
+  ]
+ },
+ {
+  "id": "h080",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "Which investment generally has the highest risk and highest potential return over the long term?",
+  "options": [
+   "Stocks",
+   "U.S. Treasury bills",
+   "Certificate of deposit (CD)",
+   "Savings account"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Stocks swing in value but have historically grown the most over long periods.",
+   "T-bills are among the safest investments.",
+   "CDs are low-risk with fixed returns.",
+   "Savings are very safe but earn little."
+  ]
+ },
+ {
+  "id": "h081",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What is a mutual fund?",
+  "options": [
+   "A single company's stock",
+   "A pool of money from many investors used to buy a mix of stocks or bonds",
+   "A government benefit program",
+   "A loan between two friends"
+  ],
+  "answer": 1,
+  "why": [
+   "A mutual fund holds many investments.",
+   "Correct! It makes diversification easy.",
+   "Mutual funds are investments.",
+   "That's a personal loan."
+  ]
+ },
+ {
+  "id": "h082",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "What does the FDIC do?",
+  "options": [
+   "Insures bank deposits up to a limit if a bank fails",
+   "Sets the price of stocks",
+   "Prints paper money",
+   "Collects income taxes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Deposits are insured up to $250,000 per depositor, per bank, per ownership category.",
+   "Markets set stock prices.",
+   "That's the Bureau of Engraving and Printing.",
+   "That's the IRS."
+  ]
+ },
+ {
+  "id": "h083",
+  "level": "hard",
+  "topic": "Personal Finance",
+  "q": "Which agency collects federal income taxes?",
+  "options": [
+   "Social Security Administration",
+   "Federal Reserve",
+   "FDIC",
+   "Internal Revenue Service (IRS)"
+  ],
+  "answer": 3,
+  "why": [
+   "It runs Social Security benefits.",
+   "The Fed handles monetary policy.",
+   "The FDIC insures bank deposits.",
+   "Correct! The IRS is part of the U.S. Treasury."
+  ]
+ },
+ {
+  "id": "h084",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "If the price of coffee rises sharply, what likely happens to demand for tea, a substitute?",
+  "options": [
+   "Tea stops being sold",
+   "It stays exactly the same",
+   "It increases",
+   "It decreases"
+  ],
+  "answer": 2,
+  "why": [
+   "Tea demand actually rises.",
+   "Substitute goods are affected by price changes.",
+   "Correct! People switch to substitutes when a product gets more expensive.",
+   "Substitutes become more attractive, not less."
+  ]
+ },
+ {
+  "id": "h085",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Peanut butter and jelly are complements. If peanut butter prices rise a lot, what happens to demand for jelly?",
+  "options": [
+   "It increases",
+   "It doesn't change",
+   "It doubles",
+   "It decreases"
+  ],
+  "answer": 3,
+  "why": [
+   "That's what happens with substitutes.",
+   "Complements are linked.",
+   "Demand for jelly would fall.",
+   "Correct! Complements are used together, so less peanut butter means less jelly."
+  ]
+ },
+ {
+  "id": "h086",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Which is an example of fiscal policy?",
+  "options": [
+   "The Federal Reserve changing interest rates",
+   "Congress cutting taxes to boost spending",
+   "A company raising its prices",
+   "A bank opening a new branch"
+  ],
+  "answer": 1,
+  "why": [
+   "That's monetary policy.",
+   "Correct! Fiscal policy uses government taxes and spending.",
+   "That's a business decision.",
+   "That's a business decision."
+  ]
+ },
+ {
+  "id": "h087",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "What is a 'market economy' with some government involvement called?",
+  "options": [
+   "A traditional economy",
+   "A mixed economy",
+   "A command economy",
+   "A barter economy"
+  ],
+  "answer": 1,
+  "why": [
+   "Traditional economies rely on customs.",
+   "Correct! The U.S. is a mixed economy.",
+   "In a command economy, the government makes most decisions.",
+   "Barter economies trade goods without money."
+  ]
+ },
+ {
+  "id": "h088",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "As a business produces more, its cost per unit falls. This is called…",
+  "options": [
+   "Economies of scale",
+   "Inflation",
+   "Diminishing returns",
+   "Opportunity cost"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Fixed costs are spread over more units.",
+   "Inflation is rising prices overall.",
+   "That's when extra inputs add less and less output.",
+   "That's the value of the next-best alternative."
+  ]
+ },
+ {
+  "id": "h089",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "Which market structure has a few large firms that dominate, like airlines or wireless carriers?",
+  "options": [
+   "Monopolistic competition",
+   "Monopoly",
+   "Oligopoly",
+   "Perfect competition"
+  ],
+  "answer": 2,
+  "why": [
+   "That has many sellers with slightly different products.",
+   "That has just one seller.",
+   "Correct! A few big firms control most of the market.",
+   "That has many small sellers."
+  ]
+ },
+ {
+  "id": "h090",
+  "level": "hard",
+  "topic": "Economics",
+  "q": "What does the Consumer Price Index (CPI) measure?",
+  "options": [
+   "Stock market performance",
+   "Total economic output",
+   "The number of consumers in a country",
+   "Changes in the prices of a typical basket of goods and services"
+  ],
+  "answer": 3,
+  "why": [
+   "That's measured by stock indexes.",
+   "That's GDP.",
+   "That's population data.",
+   "Correct! CPI is the main measure of inflation."
+  ]
+ },
+ {
+  "id": "h091",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "In the product life cycle, which stage has the highest sales and the most competitors?",
+  "options": [
+   "Maturity",
+   "Decline",
+   "Growth",
+   "Introduction"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Sales peak and competition is strongest.",
+   "Sales are falling.",
+   "Sales are rising quickly but haven't peaked.",
+   "Sales are just starting."
+  ]
+ },
+ {
+  "id": "h092",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "Pricing an item at $9.99 instead of $10.00 is called…",
+  "options": [
+   "Penetration pricing",
+   "Cost-plus pricing",
+   "Price skimming",
+   "Psychological pricing"
+  ],
+  "answer": 3,
+  "why": [
+   "That's a low launch price to gain market share.",
+   "That's cost plus a markup.",
+   "That's a high launch price.",
+   "Correct! $9.99 feels much cheaper than $10 to many shoppers."
+  ]
+ },
+ {
+  "id": "h093",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "A company tells customers why its product is different and better than competitors'. This is its…",
+  "options": [
+   "Supply chain",
+   "Tariff",
+   "Balance sheet",
+   "Unique selling proposition (USP)"
+  ],
+  "answer": 3,
+  "why": [
+   "That's how products move from maker to customer.",
+   "That's a tax on imports.",
+   "That's a financial statement.",
+   "Correct! A USP explains what makes you stand out."
+  ]
+ },
+ {
+  "id": "h094",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "Which channel of distribution is the shortest?",
+  "options": [
+   "Producer directly to consumer",
+   "Producer to wholesaler to retailer to consumer",
+   "Producer to agent to wholesaler to retailer to consumer",
+   "Producer to retailer to consumer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! No middlemen are involved.",
+   "That's a long channel.",
+   "That's even longer.",
+   "That includes a retailer as a middleman."
+  ]
+ },
+ {
+  "id": "h095",
+  "level": "hard",
+  "topic": "Marketing",
+  "q": "What is a 'loss leader'?",
+  "options": [
+   "A product sold below cost to attract customers who then buy other items",
+   "An employee who loses sales",
+   "The worst-selling product",
+   "A company's top manager"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Stores hope you'll buy other, profitable items too.",
+   "That's not the meaning.",
+   "That's just a poor seller.",
+   "That's a leader, not a loss leader."
+  ]
+ },
+ {
+  "id": "h096",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "Which step comes FIRST in the decision-making process?",
+  "options": [
+   "Evaluate the results",
+   "Choose the best option",
+   "Identify the problem",
+   "Take action"
+  ],
+  "answer": 2,
+  "why": [
+   "That's the last step.",
+   "You need options first.",
+   "Correct! You can't solve a problem until you define it.",
+   "Action comes after choosing a solution."
+  ]
+ },
+ {
+  "id": "h097",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "In management, 'controlling' means…",
+  "options": [
+   "Hiring new staff",
+   "Measuring performance and correcting course to meet goals",
+   "Yelling at employees",
+   "Writing the business plan"
+  ],
+  "answer": 1,
+  "why": [
+   "That's part of organizing or HR.",
+   "Correct! It's about checking progress, not bossing people around.",
+   "That's not management.",
+   "That's planning."
+  ]
+ },
+ {
+  "id": "h098",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "What is an organizational chart?",
+  "options": [
+   "A diagram showing roles and who reports to whom",
+   "A graph of sales",
+   "A list of products",
+   "A seating chart"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It shows the chain of command.",
+   "That's a sales chart.",
+   "That's a catalog.",
+   "That's not an org chart."
+  ]
+ },
+ {
+  "id": "h099",
+  "level": "hard",
+  "topic": "Management & Leadership",
+  "q": "Which of Maslow's needs does a steady paycheck and job security mostly meet?",
+  "options": [
+   "Safety",
+   "Esteem",
+   "Belonging",
+   "Self-actualization"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Safety needs include financial and job security.",
+   "Esteem is about recognition and respect.",
+   "Belonging is about relationships and acceptance.",
+   "That's reaching your full potential."
+  ]
+ },
+ {
+  "id": "h100",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "What does it mean if a contract is made with a minor?",
+  "options": [
+   "It becomes a government contract",
+   "It can never be cancelled",
+   "The parents automatically must pay",
+   "The minor can often cancel (void) it"
+  ],
+  "answer": 3,
+  "why": [
+   "That's not how it works.",
+   "Minors usually can cancel.",
+   "Parents aren't automatically responsible.",
+   "Correct! Minors generally have the right to cancel many contracts."
+  ]
+ },
+ {
+  "id": "h101",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "Which business type gives owners limited liability AND pass-through taxation, and is common for small businesses?",
+  "options": [
+   "Limited liability company (LLC)",
+   "General partnership",
+   "C corporation",
+   "Sole proprietorship"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! LLCs combine liability protection with flexible taxes.",
+   "General partners have unlimited liability.",
+   "C corps face double taxation.",
+   "Sole proprietors have unlimited personal liability."
+  ]
+ },
+ {
+  "id": "h102",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "What is 'unlimited liability'?",
+  "options": [
+   "A business can borrow unlimited money",
+   "Owners are personally responsible for all business debts",
+   "A type of insurance",
+   "Owners never pay business debts"
+  ],
+  "answer": 1,
+  "why": [
+   "That's not what it means.",
+   "Correct! Sole proprietors and general partners face this risk.",
+   "It's a legal risk, not insurance.",
+   "That's the opposite."
+  ]
+ },
+ {
+  "id": "h103",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "A company lies about a product in its ads. This is called…",
+  "options": [
+   "Psychological pricing",
+   "Branding",
+   "False advertising",
+   "Market research"
+  ],
+  "answer": 2,
+  "why": [
+   "That's a pricing tactic.",
+   "Branding builds identity honestly.",
+   "Correct! It's illegal and enforced by the Federal Trade Commission.",
+   "Research gathers information."
+  ]
+ },
+ {
+  "id": "h104",
+  "level": "hard",
+  "topic": "Business Law & Ethics",
+  "q": "Which federal agency protects consumers from unfair or deceptive business practices?",
+  "options": [
+   "Federal Reserve",
+   "Federal Trade Commission (FTC)",
+   "NASA",
+   "Department of Defense"
+  ],
+  "answer": 1,
+  "why": [
+   "The Fed manages monetary policy.",
+   "Correct! The FTC enforces consumer protection laws.",
+   "NASA handles space exploration.",
+   "That's the military."
+  ]
+ },
+ {
+  "id": "h105",
+  "level": "hard",
+  "topic": "Careers & Communication",
+  "q": "Which is the most professional way to respond to an email from a potential employer?",
+  "options": [
+   "Reply with emojis and slang",
+   "Don't reply at all",
+   "Reply within a day using a greeting, clear message and signature",
+   "Reply a week later in all caps"
+  ],
+  "answer": 2,
+  "why": [
+   "Keep it professional.",
+   "Ignoring employers loses opportunities.",
+   "Correct! Prompt, polished replies make a strong impression.",
+   "Slow replies and all caps look unprofessional."
+  ]
+ },
+ {
+  "id": "h106",
+  "level": "hard",
+  "topic": "Careers & Communication",
+  "q": "What is 'nonverbal communication'?",
+  "options": [
+   "Messages sent through body language, facial expressions and tone",
+   "Speaking in a foreign language",
+   "Only written emails",
+   "Phone calls"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Much of what we communicate is nonverbal.",
+   "That's still verbal.",
+   "Writing is verbal (it uses words).",
+   "Phone calls use words."
+  ]
+ },
+ {
+  "id": "h107",
+  "level": "hard",
+  "topic": "Careers & Communication",
+  "q": "What is the best way to organize a persuasive business presentation?",
+  "options": [
+   "Random facts in any order",
+   "Read the slides word for word",
+   "Opening hook, key points with evidence, clear call to action",
+   "Start with your conclusion only and stop"
+  ],
+  "answer": 2,
+  "why": [
+   "Organization makes presentations persuasive.",
+   "Slides should support you, not replace you.",
+   "Correct! This structure keeps the audience engaged and tells them what to do.",
+   "You need supporting points."
+  ]
+ },
+ {
+  "id": "h108",
+  "level": "hard",
+  "topic": "Technology & Digital Citizenship",
+  "q": "Which is the safest action when you get an email asking you to 'verify your account' with a link?",
+  "options": [
+   "Reply with your password",
+   "Go to the official website yourself instead of clicking the link",
+   "Click the link and enter your password",
+   "Forward it to all your friends"
+  ],
+  "answer": 1,
+  "why": [
+   "Never send passwords by email.",
+   "Correct! This avoids phishing links.",
+   "This is how phishing steals accounts.",
+   "That spreads the scam."
+  ]
+ },
+ {
+  "id": "h109",
+  "level": "hard",
+  "topic": "Technology & Digital Citizenship",
+  "q": "In a spreadsheet, which formula adds the values in cells A1 through A10?",
+  "options": [
+   "=COUNT(A1:A10)",
+   "=SUM(A1:A10)",
+   "=AVERAGE(A1:A10)",
+   "=MAX(A1:A10)"
+  ],
+  "answer": 1,
+  "why": [
+   "COUNT counts how many cells have numbers.",
+   "Correct! SUM adds a range of cells.",
+   "AVERAGE finds the mean, not the total.",
+   "MAX finds the largest value."
+  ]
+ },
+ {
+  "id": "h110",
+  "level": "hard",
+  "topic": "Entrepreneurship",
+  "q": "What is 'venture capital'?",
+  "options": [
+   "Money invested in young, high-growth companies in exchange for ownership",
+   "A company's yearly revenue",
+   "A bank savings account",
+   "A government tax"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Venture capitalists take big risks for big potential rewards.",
+   "That's sales.",
+   "That's a deposit account.",
+   "That's not venture capital."
+  ]
+ },
+ {
+  "id": "h111",
+  "level": "hard",
+  "topic": "Entrepreneurship",
+  "q": "What is a 'minimum viable product' (MVP)?",
+  "options": [
+   "The most valuable player on a team",
+   "The simplest version of a product that can be tested with real customers",
+   "The cheapest product a store sells",
+   "A finished product with every feature"
+  ],
+  "answer": 1,
+  "why": [
+   "That's a sports MVP.",
+   "Correct! It helps entrepreneurs learn quickly before investing more.",
+   "That's not an MVP.",
+   "An MVP has only the essential features."
+  ]
+ },
+ {
+  "id": "h112",
+  "level": "hard",
+  "topic": "Entrepreneurship",
+  "q": "Which section of a business plan explains who the customers are and who the competitors are?",
+  "options": [
+   "Financial plan",
+   "Executive summary",
+   "Market analysis",
+   "Appendix"
+  ],
+  "answer": 2,
+  "why": [
+   "That covers projections and funding.",
+   "That's a brief overview of the whole plan.",
+   "Correct! It shows the opportunity and the competition.",
+   "That holds supporting documents."
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "fbla-quest-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/functions": "^4.7.0"
+  }
+}

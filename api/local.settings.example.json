@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "",
+    "STORAGE_CONNECTION_STRING": "",
+    "AUTH_SECRET": "replace-with-a-long-random-string",
+    "ADMIN_USERNAME": "admin",
+    "ADMIN_PASSWORD": "replace-with-a-strong-password"
+  }
+}

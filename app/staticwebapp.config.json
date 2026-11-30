@@ -1,0 +1,10 @@
+{
+  "platform": { "apiRuntime": "node:20" },
+  "navigationFallback": { "rewrite": "/index.html", "exclude": ["/api/*", "*.{css,js,svg,png,ico,json}"] },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "routes": [{ "route": "/api/*", "headers": { "Cache-Control": "no-store" } }]
+}
