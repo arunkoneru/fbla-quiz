@@ -18,24 +18,27 @@ concurrency: deploy
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    if: ${{ hashFiles('.github/azure.json') != '' || github.event_name == 'workflow_dispatch' }}
     steps:
       - uses: actions/checkout@v4
       - name: Read Azure IDs
         run: |
-          test -f .github/azure.json || { echo "Run the Azure setup workflow first."; exit 1; }
+          if [ ! -f .github/azure.json ]; then echo "Azure setup hasn't run yet, skipping deploy."; exit 0; fi
+          echo "READY=true" >> "$GITHUB_ENV"
           for k in clientId tenantId subscriptionId resourceGroup appName; do echo "$k=$(jq -r .$k .github/azure.json)" >> "$GITHUB_ENV"; done
       - uses: azure/login@v2
+        if: env.READY == 'true'
         with:
           client-id: ${{ env.clientId }}
           tenant-id: ${{ env.tenantId }}
           subscription-id: ${{ env.subscriptionId }}
       - name: Get deployment token
+        if: env.READY == 'true'
         run: |
           TOKEN=$(az staticwebapp secrets list -n "$appName" -g "$resourceGroup" --query properties.apiKey -o tsv)
           echo "::add-mask::$TOKEN"
           echo "SWA_TOKEN=$TOKEN" >> "$GITHUB_ENV"
       - uses: Azure/static-web-apps-deploy@v1
+        if: env.READY == 'true'
         with:
           azure_static_web_apps_api_token: ${{ env.SWA_TOKEN }}
           action: upload
@@ -43,3 +46,16 @@ jobs:
           api_location: api
           output_location: ''
           skip_app_build: true
+      - name: Smoke test the live site
+        if: env.READY == 'true'
+        run: |
+          URL=$(jq -r .url .github/azure.json)
+          for i in $(seq 1 12); do
+            curl -fsS "$URL/" | grep -q "FBLA Quest" && \
+            curl -fsS "$URL/api/meta" | jq -e '.total > 300' > /dev/null && break
+            echo "Waiting for the site to come up ($i)..."; sleep 15
+          done
+          curl -fsS "$URL/api/meta" | jq -e '.total > 300' > /dev/null
+          # A sign-in for a user that doesn't exist must reach Table Storage and come back 401.
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{"username":"nobody-smoke-test","password":"x"}' "$URL/api/auth/login")
+          echo "login check: $CODE"; test "$CODE" = 401
