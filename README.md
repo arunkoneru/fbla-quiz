@@ -58,4 +58,6 @@ Questions live in `api/data/questions.json`. Each one looks like this:
 
 `answer` is the index (0 to 3) of the correct option, and `why` has one explanation per option in the same order. A new topic name automatically shows up in the topic picker. Give every question a unique `id`.
 
-See [DEPLOY.md](DEPLOY.md) for putting the app on Azure.
+**Live site:** https://green-sand-0a0483b0f.8.azurestaticapps.net
+
+Every push to `main` deploys automatically (see `.github/workflows/deploy.yml`). [DEPLOY.md](DEPLOY.md) explains the manual portal setup, if you ever need to rebuild it by hand.

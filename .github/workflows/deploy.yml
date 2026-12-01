@@ -19,7 +19,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Read Azure IDs
         run: |
           if [ ! -f .github/azure.json ]; then echo "Azure setup hasn't run yet, skipping deploy."; exit 0; fi
