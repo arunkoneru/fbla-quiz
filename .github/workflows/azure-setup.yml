@@ -1,0 +1,150 @@
+# One-time Azure setup. Signs in with a device code that the repo owner approves,
+# creates the Azure resources, configures settings, sets up passwordless (OIDC)
+# deploys for future pushes, and deploys the app.
+# Progress is written to .github/setup/status.md on the `azure-status` branch.
+name: Azure setup
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/azure-setup.yml']
+
+permissions:
+  contents: write
+
+concurrency: azure-setup
+
+env:
+  RG: fbla-quest-rg
+  LOCATION: eastus2
+  APP_NAME: fbla-quest
+  REPO: ${{ github.repository }}
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Status helper
+        run: |
+          cat > /tmp/status.sh <<'EOF'
+          #!/usr/bin/env bash
+          # usage: status.sh "markdown line"
+          set -e
+          echo "- $(date -u +%H:%M:%SZ) $1" >> /tmp/status.md
+          rm -rf /tmp/st && mkdir /tmp/st && cd /tmp/st
+          git init -q && git checkout -q -b azure-status
+          mkdir -p .github/setup && cp /tmp/status.md .github/setup/status.md
+          git add . && git -c user.name=fbla-setup -c user.email=actions@github.com commit -qm "status update"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" azure-status
+          EOF
+          chmod +x /tmp/status.sh
+          echo "# Azure setup run ${{ github.run_id }}" > /tmp/status.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Sign in to Azure (device code)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          az login --use-device-code --allow-no-subscriptions > /tmp/login.json 2> /tmp/login.err &
+          PID=$!
+          for i in $(seq 1 60); do grep -qE 'code [A-Z0-9]+' /tmp/login.err && break; sleep 2; done
+          CODE=$(grep -oE 'code [A-Z0-9]+' /tmp/login.err | head -1 | awk '{print $2}')
+          if [ -z "$CODE" ]; then cat /tmp/login.err; /tmp/status.sh "FAILED: could not get a device code"; exit 1; fi
+          /tmp/status.sh "DEVICE_CODE: $CODE (enter at https://microsoft.com/devicelogin, valid 15 minutes)"
+          if ! wait $PID; then cat /tmp/login.err; /tmp/status.sh "FAILED: sign-in was not completed"; exit 1; fi
+          /tmp/status.sh "Signed in to Azure"
+
+      - name: Create resources and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          trap '/tmp/status.sh "FAILED at line $LINENO (see the Actions log)"' ERR
+          SUBS=$(az account list --query "[?state=='Enabled' && !contains(name, 'tenant level')].{id:id,name:name}" -o tsv)
+          if [ -z "$SUBS" ]; then /tmp/status.sh "FAILED: no enabled Azure subscription found"; exit 1; fi
+          SUB_ID=$(echo "$SUBS" | head -1 | cut -f1); SUB_NAME=$(echo "$SUBS" | head -1 | cut -f2-)
+          az account set --subscription "$SUB_ID"
+          TENANT_ID=$(az account show --query tenantId -o tsv)
+          /tmp/status.sh "Using subscription: $SUB_NAME ($(echo "$SUBS" | wc -l) enabled)"
+
+          for ns in Microsoft.Web Microsoft.Storage; do az provider register --namespace $ns --wait -o none; done
+          az group create -n "$RG" -l "$LOCATION" -o none
+          /tmp/status.sh "Resource group $RG ready"
+
+          SA=$(az storage account list -g "$RG" --query "[0].name" -o tsv)
+          if [ -z "$SA" ]; then
+            SA="fblaquest$(openssl rand -hex 4)"
+            az storage account create -n "$SA" -g "$RG" -l "$LOCATION" --sku Standard_LRS --kind StorageV2 --min-tls-version TLS1_2 --allow-blob-public-access false -o none
+          fi
+          CONN=$(az storage account show-connection-string -n "$SA" -g "$RG" -o tsv)
+          echo "::add-mask::$CONN"
+          /tmp/status.sh "Storage account $SA ready"
+
+          if ! az staticwebapp show -n "$APP_NAME" -g "$RG" -o none 2>/dev/null; then
+            az staticwebapp create -n "$APP_NAME" -g "$RG" -l "$LOCATION" --sku Free -o none
+          fi
+          HOST=$(az staticwebapp show -n "$APP_NAME" -g "$RG" --query defaultHostname -o tsv)
+          /tmp/status.sh "Static Web App ready: https://$HOST"
+
+          # Keep existing secrets on re-runs; generate them the first time.
+          EXISTING=$(az staticwebapp appsettings list -n "$APP_NAME" -g "$RG" --query "properties" -o json 2>/dev/null || echo '{}')
+          AUTH_SECRET=$(echo "$EXISTING" | jq -r '.AUTH_SECRET // empty'); [ -n "$AUTH_SECRET" ] || AUTH_SECRET=$(openssl rand -hex 32)
+          ADMIN_PASSWORD=$(echo "$EXISTING" | jq -r '.ADMIN_PASSWORD // empty'); NEW_PW=0
+          if [ -z "$ADMIN_PASSWORD" ]; then ADMIN_PASSWORD="Fbla-$(openssl rand -base64 12 | tr -dc 'A-Za-z0-9' | head -c 12)"; NEW_PW=1; fi
+          echo "::add-mask::$AUTH_SECRET"; echo "::add-mask::$ADMIN_PASSWORD"
+          az staticwebapp appsettings set -n "$APP_NAME" -g "$RG" --setting-names \
+            "STORAGE_CONNECTION_STRING=$CONN" "AUTH_SECRET=$AUTH_SECRET" "ADMIN_USERNAME=admin" "ADMIN_PASSWORD=$ADMIN_PASSWORD" -o none
+          if [ "$NEW_PW" = 1 ]; then
+            ENC=$(printf '%s' "$ADMIN_PASSWORD" | openssl pkeyutl -encrypt -pubin -inkey .github/setup-pubkey.pem -pkeyopt rsa_padding_mode:oaep | base64 -w0)
+            /tmp/status.sh "ADMIN_PASSWORD_ENC: $ENC"
+          fi
+          /tmp/status.sh "App settings saved (admin username: admin)"
+
+          # Passwordless deploys for future pushes (GitHub OIDC -> Entra app with Contributor on the resource group).
+          APP_ID=$(az ad app list --display-name "fbla-quest-github-deploy" --query "[0].appId" -o tsv)
+          if [ -z "$APP_ID" ]; then APP_ID=$(az ad app create --display-name "fbla-quest-github-deploy" --query appId -o tsv); fi
+          az ad sp show --id "$APP_ID" -o none 2>/dev/null || az ad sp create --id "$APP_ID" -o none
+          if ! az ad app federated-credential list --id "$APP_ID" --query "[?name=='github-main']" -o tsv | grep -q .; then
+            az ad app federated-credential create --id "$APP_ID" --parameters "{\"name\":\"github-main\",\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"repo:${REPO}:ref:refs/heads/main\",\"audiences\":[\"api://AzureADTokenExchange\"]}" -o none
+          fi
+          RG_ID=$(az group show -n "$RG" --query id -o tsv)
+          for i in 1 2 3 4 5; do
+            az role assignment create --assignee "$APP_ID" --role Contributor --scope "$RG_ID" -o none 2>/tmp/ra.err && break
+            grep -qi "already exists" /tmp/ra.err && break
+            sleep 20
+          done
+          /tmp/status.sh "AZURE_IDS: client=$APP_ID tenant=$TENANT_ID subscription=$SUB_ID"
+
+          TOKEN=$(az staticwebapp secrets list -n "$APP_NAME" -g "$RG" --query properties.apiKey -o tsv)
+          echo "::add-mask::$TOKEN"
+          echo "SWA_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          echo "HOST=$HOST" >> "$GITHUB_ENV"
+
+      - name: Deploy app
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ env.SWA_TOKEN }}
+          action: upload
+          app_location: app
+          api_location: api
+          output_location: ''
+          skip_app_build: true
+
+      - name: Done
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          /tmp/status.sh "DONE: https://${HOST}"
+
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          /tmp/status.sh "FAILED (see the Actions log for run ${{ github.run_id }})" || true

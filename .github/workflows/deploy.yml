@@ -1,0 +1,45 @@
+# Deploys the app to Azure Static Web Apps on every push to main.
+# Uses passwordless GitHub OIDC sign-in; the IDs below are not secrets.
+# Runs only after the one-time "Azure setup" workflow has created .github/azure.json.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['.github/workflows/azure-setup.yml', '**.md']
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency: deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: ${{ hashFiles('.github/azure.json') != '' || github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read Azure IDs
+        run: |
+          test -f .github/azure.json || { echo "Run the Azure setup workflow first."; exit 1; }
+          for k in clientId tenantId subscriptionId resourceGroup appName; do echo "$k=$(jq -r .$k .github/azure.json)" >> "$GITHUB_ENV"; done
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ env.clientId }}
+          tenant-id: ${{ env.tenantId }}
+          subscription-id: ${{ env.subscriptionId }}
+      - name: Get deployment token
+        run: |
+          TOKEN=$(az staticwebapp secrets list -n "$appName" -g "$resourceGroup" --query properties.apiKey -o tsv)
+          echo "::add-mask::$TOKEN"
+          echo "SWA_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+      - uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ env.SWA_TOKEN }}
+          action: upload
+          app_location: app
+          api_location: api
+          output_location: ''
+          skip_app_build: true
