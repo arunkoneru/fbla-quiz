@@ -4,11 +4,9 @@
 # Progress is written to .github/setup/status.md on the `azure-status` branch.
 name: Azure setup
 
+# Run manually from the Actions tab if the Azure resources ever need to be recreated.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/azure-setup.yml']
 
 permissions:
   contents: write
