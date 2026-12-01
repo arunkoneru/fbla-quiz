@@ -274,6 +274,20 @@ async function adminResetPassword(req) {
   return ok({ ok: true });
 }
 
+async function adminDeleteStudent(req) {
+  const u = currentUser(req);
+  if (!u || u.r !== 'admin') return fail(403, 'Admins only.');
+  const username = cleanUsername(req.body?.username);
+  const row = await store.get('users', 'user', username);
+  if (!row) return fail(404, 'Student not found.');
+  const attempts = await store.list('attempts', username);
+  for (const a of attempts) await store.remove('attempts', username, a.rowKey);
+  await store.remove('users', 'user', username);
+  return ok({ ok: true, deletedAttempts: attempts.length });
+}
+
+// Note: Azure Functions reserves routes that start with "admin", so admin
+// endpoints live under "manage/".
 module.exports = {
   routes: {
     'POST auth/register': register,
@@ -285,7 +299,8 @@ module.exports = {
     'POST quiz/finish': finish,
     'GET attempts': myAttempts,
     'GET attempt': attemptDetail,
-    'GET admin/overview': adminOverview,
-    'POST admin/reset-password': adminResetPassword,
+    'GET manage/overview': adminOverview,
+    'POST manage/reset-password': adminResetPassword,
+    'POST manage/delete-student': adminDeleteStudent,
   },
 };

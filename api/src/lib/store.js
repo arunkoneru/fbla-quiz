@@ -61,6 +61,14 @@ function azureStore() {
       const c = await client(table);
       await c.upsertEntity(encodeEntity(entity), 'Replace');
     },
+    async remove(table, pk, rk) {
+      const c = await client(table);
+      try {
+        await c.deleteEntity(pk, rk);
+      } catch (err) {
+        if (err.statusCode !== 404) throw err;
+      }
+    },
     async list(table, pk) {
       const c = await client(table);
       const filter = pk ? `PartitionKey eq '${String(pk).replace(/'/g, "''")}'` : undefined;
@@ -93,6 +101,10 @@ function memoryStore() {
     },
     async upsert(table, entity) {
       db[table][key(entity)] = clone(entity);
+      save();
+    },
+    async remove(table, pk, rk) {
+      delete db[table][`${pk}|${rk}`];
       save();
     },
     async list(table, pk) {

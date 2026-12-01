@@ -418,7 +418,7 @@
     if (session.user.role !== 'admin') { location.hash = '#/home'; return; }
     view.innerHTML = `<div class="loading">Loading all students…</div>`;
     let data;
-    try { data = await api('admin/overview'); } catch (err) { view.innerHTML = `<div class="loading">${esc(err.message)}</div>`; return; }
+    try { data = await api('manage/overview'); } catch (err) { view.innerHTML = `<div class="loading">${esc(err.message)}</div>`; return; }
     const s = statsFor(data.attempts);
     const today = new Date().toDateString();
     const activeToday = new Set(data.attempts.filter((a) => new Date(a.startedAt).toDateString() === today).map((a) => a.username)).size;
@@ -443,15 +443,16 @@
       $('#stu-table').innerHTML = rows.length ? `<div class="table-wrap"><table><thead><tr><th>Student</th><th>Joined</th><th>Quizzes</th><th>Average</th><th>Best</th><th>Last active</th><th></th></tr></thead><tbody>
         ${rows.map((x) => `<tr class="click" data-u="${esc(x.username)}"><td><b>${esc(x.displayName)}</b><br><span class="muted">@${esc(x.username)}</span></td><td>${fmtDate(x.createdAt)}</td><td>${x.attempts}</td>
           <td>${x.avgScore == null ? '—' : `<span class="score-chip ${scoreClass(x.avgScore)}">${x.avgScore}%</span>`}</td><td>${x.bestScore == null ? '—' : x.bestScore + '%'}</td><td>${fmtDate(x.lastActive)}</td>
-          <td><button class="btn light sm" data-reset="${esc(x.username)}">Reset password</button></td></tr>`).join('')}</tbody></table></div>`
+          <td><div class="row" style="flex-wrap:nowrap;gap:6px"><button class="btn light sm" data-reset="${esc(x.username)}">Reset password</button><button class="btn light sm" style="color:var(--bad)" data-del="${esc(x.username)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`
         : `<div class="empty"><div class="emoji">👋</div><p class="muted">No students yet. Share the link so they can create accounts.</p></div>`;
       $('#stu-table').querySelectorAll('tr.click').forEach((tr) => tr.addEventListener('click', (e) => {
-        if (e.target.dataset.reset) return;
+        if (e.target.closest('button')) return;
         $('#f-student').value = tr.dataset.u;
         drawAttempts();
         $('#att-table').scrollIntoView({ behavior: 'smooth', block: 'center' });
       }));
       $('#stu-table').querySelectorAll('[data-reset]').forEach((b) => b.addEventListener('click', () => resetPassword(b.dataset.reset)));
+      $('#stu-table').querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => deleteStudent(b.dataset.del)));
     };
     const drawAttempts = () => {
       const fs = $('#f-student').value, fl = $('#f-level').value;
@@ -466,6 +467,20 @@
     drawAttempts();
   }
 
+  function deleteStudent(username) {
+    openModal(`<h2>Delete student?</h2><p>This permanently removes <b>@${esc(username)}</b> and all of their quiz attempts. This can't be undone.</p>
+      <p class="error" id="del-err"></p><div class="row"><button class="btn" style="--b:var(--bad)" id="del-yes">Delete student</button><button class="btn light" id="del-no">Cancel</button></div>`);
+    $('#del-no').addEventListener('click', () => ($('#modal').hidden = true));
+    $('#del-yes').addEventListener('click', async () => {
+      try {
+        await api('manage/delete-student', { username });
+        $('#modal').hidden = true;
+        toast(`Deleted @${username}`);
+        renderAdmin();
+      } catch (err) { $('#del-err').textContent = err.message; }
+    });
+  }
+
   function resetPassword(username) {
     openModal(`<h2>Reset password</h2><p class="muted">Set a new password for <b>@${esc(username)}</b>, then share it with the student.</p>
       <form id="rp"><label class="field" for="rp-pw">New password</label><input id="rp-pw" type="text" minlength="6" required autocomplete="off" />
@@ -473,7 +488,7 @@
     $('#rp').addEventListener('submit', async (e) => {
       e.preventDefault();
       try {
-        await api('admin/reset-password', { username, password: $('#rp-pw').value });
+        await api('manage/reset-password', { username, password: $('#rp-pw').value });
         $('#modal').hidden = true;
         toast(`Password updated for @${username}`);
       } catch (err) { $('#rp-err').textContent = err.message; }

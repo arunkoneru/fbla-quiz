@@ -59,3 +59,12 @@ jobs:
           # A sign-in for a user that doesn't exist must reach Table Storage and come back 401.
           CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{"username":"nobody-smoke-test","password":"x"}' "$URL/api/auth/login")
           echo "login check: $CODE"; test "$CODE" = 401
+      - name: End-to-end check (temporary student, quiz, admin dashboard)
+        if: env.READY == 'true'
+        run: |
+          ADMIN_PASSWORD=$(az staticwebapp appsettings list -n "$appName" -g "$resourceGroup" --query properties.ADMIN_PASSWORD -o tsv)
+          ADMIN_USERNAME=$(az staticwebapp appsettings list -n "$appName" -g "$resourceGroup" --query properties.ADMIN_USERNAME -o tsv)
+          echo "::add-mask::$ADMIN_PASSWORD"
+          URL=$(jq -r .url .github/azure.json)
+          echo "old admin route status (for reference): $(curl -s -o /dev/null -w '%{http_code}' "$URL/api/admin/overview")"
+          BASE_URL="$URL" ADMIN_USERNAME="$ADMIN_USERNAME" ADMIN_PASSWORD="$ADMIN_PASSWORD" node scripts/live-check.js
