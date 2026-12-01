@@ -28,9 +28,7 @@ function expect(cond, msg) {
   expect(admin.status === 200 && admin.json.user.role === 'admin', 'admin can sign in');
   const A = admin.json.token;
   try {
-    const noAgree = await call('auth/register', { username: user, password: 'check-123' });
-    expect(noAgree.status === 400, 'sign-up requires agreeing to the Terms and Privacy Policy');
-    const reg = await call('auth/register', { username: user, password: 'check-123', agree: true });
+    const reg = await call('auth/register', { username: user, password: 'check-123' });
     expect(reg.status === 200, 'temporary student can register');
     const S = reg.json.token;
     const quiz = await call('quiz/start', { level: 'easy', count: 3 }, S);

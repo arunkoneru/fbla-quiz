@@ -11,16 +11,16 @@ Business event prep for FBLA students: a fun, modern multiple-choice quiz app fo
 - **Student dashboard**: their own attempts, scores, progress chart and a full review of each quiz.
 - **Admin dashboard**: every student's attempts and scores, filters, and password resets.
 - Username and password sign-in, with one admin account set by environment variables.
-- **Privacy by design**: students sign up with a username only (no real names or emails), must accept the [Terms of Use](app/terms.html) and [Privacy Policy](app/privacy.html), and can delete their own account and history from **My scores**.
+- **Privacy by design**: students sign up with a username only (no real names or emails) and can delete their own account and history from **My scores**.
 
 ## Student data we store
 
 | Table | What's in it |
 | --- | --- |
-| `QuizUsers` | username, salted password hash, created date, which policy version was accepted and when |
+| `QuizUsers` | username, salted password hash, created date |
 | `QuizAttempts` | username, level, topic, question ids and answer order, answers chosen, score, start and finish times |
 
-Nothing else. Accounts created before the username-only rule had a free-text "Your name" field; that value is erased the next time the student signs in. If you change what is collected, update `app/privacy.html` and bump `POLICY_VERSION` in `api/src/lib/handlers.js`.
+Nothing else. Accounts created before the username-only rule had a free-text "Your name" field; that value is erased the next time the student signs in. A Privacy Policy and Terms of Use are drafted but parked until later in the roadmap.
 
 ## How it's built
 

@@ -134,8 +134,6 @@
           <p class="hint" id="username-hint" hidden>A username is all we ask for. Don't use your full name, email or phone number.</p>
           <label class="field" for="password">Password</label>
           <input id="password" type="password" autocomplete="current-password" required placeholder="At least 6 characters" />
-          <label class="agree" id="agree-field" hidden><input type="checkbox" id="agree" />
-            <span>I agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms of Use</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. If I'm under 13, my parent, guardian or teacher has said I can use Boardroom Quest.</span></label>
           <p class="error" id="auth-error"></p>
           <button class="btn gold big" style="width:100%" id="auth-submit">Sign in</button>
         </form>
@@ -145,7 +143,6 @@
       mode = b.dataset.mode;
       form.querySelectorAll('[data-mode]').forEach((x) => x.classList.toggle('on', x === b));
       $('#username-hint').hidden = mode !== 'register';
-      $('#agree-field').hidden = mode !== 'register';
       $('#auth-submit').textContent = mode === 'register' ? 'Create account' : 'Sign in';
       $('#password').autocomplete = mode === 'register' ? 'new-password' : 'current-password';
       $('#auth-error').textContent = '';
@@ -157,10 +154,6 @@
       $('#auth-error').textContent = '';
       try {
         const body = { username: $('#username').value, password: $('#password').value };
-        if (mode === 'register') {
-          if (!$('#agree').checked) throw new Error('Please agree to the Terms of Use and Privacy Policy first.');
-          body.agree = true;
-        }
         session = await api(mode === 'register' ? 'auth/register' : 'auth/login', body);
         store.set('fq.session', session);
         location.hash = session.user.role === 'admin' ? '#/admin' : '#/home';
@@ -413,7 +406,7 @@
       </div>
       <div class="card chart-wrap"><div class="row" style="margin-bottom:10px"><h3 style="margin:0">Progress</h3><span class="spacer"></span>${levelBest}</div>${lineChart(chron.map((a) => ({ score: a.score, label: fmtDate(a.startedAt) })))}</div>
       <div class="card"><h3>All attempts</h3><p class="muted" style="margin-top:0">Tap a row to review the questions and explanations.</p>${attemptsTable(list)}</div>
-      <div class="card account-card"><h3>Your account</h3><p class="muted" style="margin-top:0">We only store your username, a scrambled copy of your password and your quiz results. You can delete all of it at any time. <a href="/privacy.html">Privacy Policy</a></p>
+      <div class="card account-card"><h3>Your account</h3><p class="muted" style="margin-top:0">We only store your username, a scrambled copy of your password and your quiz results. You can delete all of it at any time.</p>
         <button class="btn light sm" style="color:var(--bad)" id="delete-me">Delete my account</button></div>`;
     view.querySelectorAll('tr.click').forEach((tr) => tr.addEventListener('click', () => showReview(tr.dataset.id)));
     $('#delete-me').addEventListener('click', deleteMyAccount);

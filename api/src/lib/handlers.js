@@ -36,9 +36,6 @@ function newRowKey() {
 
 const cleanUsername = (u) => String(u || '').trim().toLowerCase();
 
-// Bump when the Terms of Use or Privacy Policy change in a way users must re-accept.
-const POLICY_VERSION = '2026-12-01';
-
 // Data minimization: we only keep a username (no real names, no emails). Accounts
 // created before this rule may still carry a free-text displayName; strip it.
 async function scrubLegacyName(username, row) {
@@ -81,7 +78,6 @@ async function register(req) {
     return fail(400, 'Username must be 3 to 24 characters: letters, numbers, dots, dashes or underscores.');
   }
   if (password.length < 6) return fail(400, 'Password must be at least 6 characters.');
-  if (req.body?.agree !== true) return fail(400, 'Please agree to the Terms of Use and Privacy Policy to create an account.');
   if (username === auth.adminCredentials().username) return fail(409, 'That username is taken.');
   const { salt, hash } = auth.hashPassword(password);
   try {
@@ -91,8 +87,6 @@ async function register(req) {
       salt,
       hash,
       createdAt: new Date().toISOString(),
-      policyVersion: POLICY_VERSION,
-      policyAcceptedAt: new Date().toISOString(),
     });
   } catch (err) {
     if (err.statusCode === 409) return fail(409, 'That username is taken.');
