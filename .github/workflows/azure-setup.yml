@@ -144,7 +144,7 @@ jobs:
             curl -fsS "https://$HOST/api/meta" | jq -e '.total > 300' > /dev/null && break
             echo "Waiting for the site ($i)..."; sleep 15
           done
-          curl -fsS "https://$HOST/" | grep -q "FBLA Quest"
+          curl -fsS "https://$HOST/" | grep -q "Boardroom Quest"
           curl -fsS "https://$HOST/api/meta" | jq -e '.total > 300' > /dev/null
           CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{"username":"nobody-smoke-test","password":"x"}' "https://$HOST/api/auth/login")
           echo "login check: $CODE"; test "$CODE" = 401

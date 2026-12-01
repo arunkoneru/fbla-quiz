@@ -36,11 +36,29 @@ function newRowKey() {
 
 const cleanUsername = (u) => String(u || '').trim().toLowerCase();
 
+// Bump when the Terms of Use or Privacy Policy change in a way users must re-accept.
+const POLICY_VERSION = '2026-12-01';
+
+// Data minimization: we only keep a username (no real names, no emails). Accounts
+// created before this rule may still carry a free-text displayName; strip it.
+async function scrubLegacyName(username, row) {
+  if (row && 'displayName' in row) {
+    delete row.displayName;
+    await store.upsert('users', row);
+  }
+  for (const a of await store.list('attempts', username)) {
+    if ('displayName' in a) {
+      delete a.displayName;
+      await store.upsert('attempts', a);
+    }
+  }
+}
+
 function summarize(a) {
   return {
     id: a.rowKey,
     username: a.partitionKey,
-    displayName: a.displayName,
+    displayName: a.partitionKey,
     level: a.level,
     topic: a.topic,
     total: a.questions.length,
@@ -58,21 +76,23 @@ function summarize(a) {
 async function register(req) {
   const username = cleanUsername(req.body?.username);
   const password = String(req.body?.password || '');
-  const displayName = String(req.body?.displayName || '').trim().slice(0, 40) || username;
+  const displayName = username;
   if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
     return fail(400, 'Username must be 3 to 24 characters: letters, numbers, dots, dashes or underscores.');
   }
   if (password.length < 6) return fail(400, 'Password must be at least 6 characters.');
+  if (req.body?.agree !== true) return fail(400, 'Please agree to the Terms of Use and Privacy Policy to create an account.');
   if (username === auth.adminCredentials().username) return fail(409, 'That username is taken.');
   const { salt, hash } = auth.hashPassword(password);
   try {
     await store.insert('users', {
       partitionKey: 'user',
       rowKey: username,
-      displayName,
       salt,
       hash,
       createdAt: new Date().toISOString(),
+      policyVersion: POLICY_VERSION,
+      policyAcceptedAt: new Date().toISOString(),
     });
   } catch (err) {
     if (err.statusCode === 409) return fail(409, 'That username is taken.');
@@ -95,14 +115,15 @@ async function login(req) {
   }
   const row = await store.get('users', 'user', username);
   if (!row || !auth.verifyPassword(password, row.salt, row.hash)) return fail(401, 'Wrong username or password.');
-  const user = { username, displayName: row.displayName, role: 'student' };
-  return ok({ token: auth.sign({ u: username, n: row.displayName, r: 'student' }), user });
+  await scrubLegacyName(username, row);
+  const user = { username, displayName: username, role: 'student' };
+  return ok({ token: auth.sign({ u: username, n: username, r: 'student' }), user });
 }
 
 async function me(req) {
   const u = currentUser(req);
   if (!u) return fail(401, 'Please sign in.');
-  return ok({ user: { username: u.u, displayName: u.n, role: u.r } });
+  return ok({ user: { username: u.u, displayName: u.r === 'admin' ? u.n : u.u, role: u.r } });
 }
 
 // ---------- quiz ----------
@@ -145,7 +166,6 @@ async function startQuiz(req) {
   const attempt = {
     partitionKey: u.u,
     rowKey: newRowKey(),
-    displayName: u.n,
     level,
     topic: topic || 'All topics',
     questions,
@@ -250,7 +270,7 @@ async function adminOverview(req) {
     const scores = mine.map((a) => a.score);
     return {
       username: s.rowKey,
-      displayName: s.displayName,
+      displayName: s.rowKey,
       createdAt: s.createdAt,
       attempts: mine.length,
       avgScore: scores.length ? Math.round(scores.reduce((p, c) => p + c, 0) / scores.length) : null,
@@ -274,16 +294,31 @@ async function adminResetPassword(req) {
   return ok({ ok: true });
 }
 
+async function deleteEverything(username) {
+  const attempts = await store.list('attempts', username);
+  for (const a of attempts) await store.remove('attempts', username, a.rowKey);
+  await store.remove('users', 'user', username);
+  return attempts.length;
+}
+
 async function adminDeleteStudent(req) {
   const u = currentUser(req);
   if (!u || u.r !== 'admin') return fail(403, 'Admins only.');
   const username = cleanUsername(req.body?.username);
   const row = await store.get('users', 'user', username);
   if (!row) return fail(404, 'Student not found.');
-  const attempts = await store.list('attempts', username);
-  for (const a of attempts) await store.remove('attempts', username, a.rowKey);
-  await store.remove('users', 'user', username);
-  return ok({ ok: true, deletedAttempts: attempts.length });
+  return ok({ ok: true, deletedAttempts: await deleteEverything(username) });
+}
+
+// Students can permanently delete their own account and all quiz history.
+async function deleteMyAccount(req) {
+  const u = currentUser(req);
+  if (!u) return fail(401, 'Please sign in.');
+  if (u.r === 'admin') return fail(400, 'The admin account cannot be deleted here.');
+  const row = await store.get('users', 'user', u.u);
+  if (!row) return fail(404, 'Account not found.');
+  if (!auth.verifyPassword(String(req.body?.password || ''), row.salt, row.hash)) return fail(403, 'Wrong password.');
+  return ok({ ok: true, deletedAttempts: await deleteEverything(u.u) });
 }
 
 // Note: Azure Functions reserves routes that start with "admin", so admin
@@ -293,6 +328,7 @@ module.exports = {
     'POST auth/register': register,
     'POST auth/login': login,
     'GET me': me,
+    'POST account/delete': deleteMyAccount,
     'GET meta': meta,
     'POST quiz/start': startQuiz,
     'POST quiz/answer': answer,

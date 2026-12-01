@@ -1,4 +1,4 @@
-/* FBLA Quest front end: a small hash-routed single-page app. */
+/* Boardroom Quest front end: a small hash-routed single-page app. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const view = $('#view');
@@ -121,22 +121,21 @@
     view.innerHTML = `
       <section class="auth">
         <div class="hero">
-          <img src="icon.svg" alt="FBLA Quest logo" />
-          <h1>Level up your <span>FBLA</span> game.</h1>
-          <p>Quick, fun quizzes on FBLA history, competitive events, parliamentary procedure and real-world business. Every answer comes with an explanation, so you learn as you play.</p>
+          <img src="icon.svg" alt="Boardroom Quest logo" />
+          <h1>Level up for <span>competition day.</span></h1>
+          <p>Quick, fun business event prep for FBLA students: competitive event topics, parliamentary procedure, organization history and real-world business. Every answer comes with an explanation, so you learn as you play.</p>
           <div class="chips"><span>🌱 Easy</span><span>🚀 Medium</span><span>🔥 Hard</span><span>📈 Track your progress</span></div>
-          <button class="btn light install-btn" style="margin-top:22px" hidden>📲 Install FBLA Quest on this device</button>
+          <button class="btn light install-btn" style="margin-top:22px" hidden>📲 Install Boardroom Quest on this device</button>
         </div>
         <form class="card" id="auth-form" novalidate>
           <div class="tabs" role="tablist"><button type="button" class="on" data-mode="login">Sign in</button><button type="button" data-mode="register">Create account</button></div>
-          <div id="name-field" hidden>
-            <label class="field" for="displayName">Your name</label>
-            <input id="displayName" autocomplete="name" maxlength="40" placeholder="e.g. Jordan Lee" />
-          </div>
           <label class="field" for="username">Username</label>
-          <input id="username" autocomplete="username" autocapitalize="none" required placeholder="e.g. jordan.lee" />
+          <input id="username" autocomplete="username" autocapitalize="none" required placeholder="e.g. quizwhiz27" />
+          <p class="hint" id="username-hint" hidden>A username is all we ask for. Don't use your full name, email or phone number.</p>
           <label class="field" for="password">Password</label>
           <input id="password" type="password" autocomplete="current-password" required placeholder="At least 6 characters" />
+          <label class="agree" id="agree-field" hidden><input type="checkbox" id="agree" />
+            <span>I agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms of Use</a> and <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. If I'm under 13, my parent, guardian or teacher has said I can use Boardroom Quest.</span></label>
           <p class="error" id="auth-error"></p>
           <button class="btn gold big" style="width:100%" id="auth-submit">Sign in</button>
         </form>
@@ -145,7 +144,8 @@
     form.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => {
       mode = b.dataset.mode;
       form.querySelectorAll('[data-mode]').forEach((x) => x.classList.toggle('on', x === b));
-      $('#name-field').hidden = mode !== 'register';
+      $('#username-hint').hidden = mode !== 'register';
+      $('#agree-field').hidden = mode !== 'register';
       $('#auth-submit').textContent = mode === 'register' ? 'Create account' : 'Sign in';
       $('#password').autocomplete = mode === 'register' ? 'new-password' : 'current-password';
       $('#auth-error').textContent = '';
@@ -157,7 +157,10 @@
       $('#auth-error').textContent = '';
       try {
         const body = { username: $('#username').value, password: $('#password').value };
-        if (mode === 'register') body.displayName = $('#displayName').value;
+        if (mode === 'register') {
+          if (!$('#agree').checked) throw new Error('Please agree to the Terms of Use and Privacy Policy first.');
+          body.agree = true;
+        }
         session = await api(mode === 'register' ? 'auth/register' : 'auth/login', body);
         store.set('fq.session', session);
         location.hash = session.user.role === 'admin' ? '#/admin' : '#/home';
@@ -178,7 +181,7 @@
     let mine = [];
     try { mine = (await api('attempts')).attempts.filter((a) => a.status === 'finished'); } catch {}
     const best = mine.length ? Math.max(...mine.map((a) => a.score)) : null;
-    const first = esc(session.user.displayName.split(' ')[0]);
+    const first = esc(session.user.username);
     const topics = Object.keys(meta.topics).sort();
     view.innerHTML = `
       <div class="greet"><h1>Hey ${first}! Ready to quest? 🏆</h1><p>Pick a level and how many questions you want. Questions and answer order change every time.</p></div>
@@ -341,7 +344,7 @@
       const a = d.attempt;
       $('#modal .modal-body').innerHTML = `
         <h2>Quiz review</h2>
-        <p class="muted">${esc(a.displayName)} · ${levelPill(a.level)} · ${esc(a.topic)} · ${fmtDate(a.startedAt)} · ${scoreChip(a)} (${a.correct}/${a.total})</p>
+        <p class="muted">@${esc(a.username)} · ${levelPill(a.level)} · ${esc(a.topic)} · ${fmtDate(a.startedAt)} · ${scoreChip(a)} (${a.correct}/${a.total})</p>
         ${d.questions.map((q, i) => `
           <div class="review-q"><span class="pill">${i + 1} · ${esc(q.topic)}</span><h4>${esc(q.q)}</h4>
             ${q.options.map((o, k) => `
@@ -384,7 +387,7 @@
   function attemptsTable(list, { showStudent } = {}) {
     if (!list.length) return `<div class="empty"><div class="emoji">🎯</div><p class="muted">No quizzes yet.</p></div>`;
     return `<div class="table-wrap"><table><thead><tr>${showStudent ? '<th>Student</th>' : ''}<th>Date</th><th>Level</th><th>Topic</th><th>Questions</th><th>Correct</th><th>Score</th><th>Time</th></tr></thead><tbody>
-      ${list.map((a) => `<tr class="click" data-id="${esc(a.id)}" data-user="${esc(a.username)}">${showStudent ? `<td><b>${esc(a.displayName)}</b><br><span class="muted">@${esc(a.username)}</span></td>` : ''}
+      ${list.map((a) => `<tr class="click" data-id="${esc(a.id)}" data-user="${esc(a.username)}">${showStudent ? `<td><b>@${esc(a.username)}</b></td>` : ''}
         <td>${fmtDate(a.startedAt)}</td><td>${levelPill(a.level)}</td><td>${esc(a.topic)}</td><td>${a.total}</td><td>${a.correct}/${a.answered}</td><td>${scoreChip(a)}</td><td>${fmtDur(a.durationSec)}</td></tr>`).join('')}
       </tbody></table></div>`;
   }
@@ -409,8 +412,11 @@
         <div class="stat"><div class="l">Questions answered</div><div class="n">${s.answered}</div><div class="s">${s.correct} correct</div></div>
       </div>
       <div class="card chart-wrap"><div class="row" style="margin-bottom:10px"><h3 style="margin:0">Progress</h3><span class="spacer"></span>${levelBest}</div>${lineChart(chron.map((a) => ({ score: a.score, label: fmtDate(a.startedAt) })))}</div>
-      <div class="card"><h3>All attempts</h3><p class="muted" style="margin-top:0">Tap a row to review the questions and explanations.</p>${attemptsTable(list)}</div>`;
+      <div class="card"><h3>All attempts</h3><p class="muted" style="margin-top:0">Tap a row to review the questions and explanations.</p>${attemptsTable(list)}</div>
+      <div class="card account-card"><h3>Your account</h3><p class="muted" style="margin-top:0">We only store your username, a scrambled copy of your password and your quiz results. You can delete all of it at any time. <a href="/privacy.html">Privacy Policy</a></p>
+        <button class="btn light sm" style="color:var(--bad)" id="delete-me">Delete my account</button></div>`;
     view.querySelectorAll('tr.click').forEach((tr) => tr.addEventListener('click', () => showReview(tr.dataset.id)));
+    $('#delete-me').addEventListener('click', deleteMyAccount);
   }
 
   // ---------- admin ----------
@@ -433,15 +439,15 @@
       <div class="admin-grid">
         <div class="card"><div class="toolbar"><h3 style="margin:0">Students</h3><span class="spacer"></span><input id="stu-search" placeholder="Search students…" /></div><div id="stu-table"></div></div>
         <div class="card"><div class="toolbar"><h3 style="margin:0">All attempts</h3><span class="spacer"></span>
-          <select id="f-student"><option value="">All students</option>${data.students.map((x) => `<option value="${esc(x.username)}">${esc(x.displayName)} (@${esc(x.username)})</option>`).join('')}</select>
+          <select id="f-student"><option value="">All students</option>${data.students.map((x) => `<option value="${esc(x.username)}">@${esc(x.username)}</option>`).join('')}</select>
           <select id="f-level"><option value="">All levels</option>${Object.entries(LEVELS).map(([k, l]) => `<option value="${k}">${l.name}</option>`).join('')}</select></div>
           <div id="att-table"></div></div>
       </div>`;
     const drawStudents = () => {
       const qy = $('#stu-search').value.trim().toLowerCase();
-      const rows = data.students.filter((x) => !qy || x.username.includes(qy) || x.displayName.toLowerCase().includes(qy)).sort((a, b) => (b.lastActive || '').localeCompare(a.lastActive || ''));
+      const rows = data.students.filter((x) => !qy || x.username.includes(qy)).sort((a, b) => (b.lastActive || '').localeCompare(a.lastActive || ''));
       $('#stu-table').innerHTML = rows.length ? `<div class="table-wrap"><table><thead><tr><th>Student</th><th>Joined</th><th>Quizzes</th><th>Average</th><th>Best</th><th>Last active</th><th></th></tr></thead><tbody>
-        ${rows.map((x) => `<tr class="click" data-u="${esc(x.username)}"><td><b>${esc(x.displayName)}</b><br><span class="muted">@${esc(x.username)}</span></td><td>${fmtDate(x.createdAt)}</td><td>${x.attempts}</td>
+        ${rows.map((x) => `<tr class="click" data-u="${esc(x.username)}"><td><b>@${esc(x.username)}</b></td><td>${fmtDate(x.createdAt)}</td><td>${x.attempts}</td>
           <td>${x.avgScore == null ? '—' : `<span class="score-chip ${scoreClass(x.avgScore)}">${x.avgScore}%</span>`}</td><td>${x.bestScore == null ? '—' : x.bestScore + '%'}</td><td>${fmtDate(x.lastActive)}</td>
           <td><div class="row" style="flex-wrap:nowrap;gap:6px"><button class="btn light sm" data-reset="${esc(x.username)}">Reset password</button><button class="btn light sm" style="color:var(--bad)" data-del="${esc(x.username)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`
         : `<div class="empty"><div class="emoji">👋</div><p class="muted">No students yet. Share the link so they can create accounts.</p></div>`;
@@ -481,6 +487,22 @@
     });
   }
 
+  function deleteMyAccount() {
+    openModal(`<h2>Delete your account?</h2><p>This permanently deletes <b>@${esc(session.user.username)}</b> and all of your quiz history. This can't be undone.</p>
+      <form id="dm"><label class="field" for="dm-pw">Type your password to confirm</label><input id="dm-pw" type="password" required autocomplete="current-password" />
+      <p class="error" id="dm-err"></p><div class="row"><button class="btn" style="--b:var(--bad)">Delete everything</button><button type="button" class="btn light" id="dm-no">Cancel</button></div></form>`);
+    $('#dm-no').addEventListener('click', () => ($('#modal').hidden = true));
+    $('#dm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        await api('account/delete', { password: $('#dm-pw').value });
+        $('#modal').hidden = true;
+        toast('Your account and quiz history were deleted.');
+        signOut();
+      } catch (err) { $('#dm-err').textContent = err.message; }
+    });
+  }
+
   function resetPassword(username) {
     openModal(`<h2>Reset password</h2><p class="muted">Set a new password for <b>@${esc(username)}</b>, then share it with the student.</p>
       <form id="rp"><label class="field" for="rp-pw">New password</label><input id="rp-pw" type="text" minlength="6" required autocomplete="off" />
@@ -505,7 +527,7 @@
     document.querySelectorAll('.install-btn').forEach((b) => (b.hidden = !show));
   }
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; refreshInstallButtons(); });
-  addEventListener('appinstalled', () => { installPrompt = null; refreshInstallButtons(); toast('🎉 FBLA Quest is installed!'); });
+  addEventListener('appinstalled', () => { installPrompt = null; refreshInstallButtons(); toast('🎉 Boardroom Quest is installed!'); });
   document.addEventListener('click', async (e) => {
     if (!e.target.closest('.install-btn')) return;
     if (installPrompt) {
@@ -514,11 +536,11 @@
       installPrompt = null;
       refreshInstallButtons();
     } else if (isIOS) {
-      openModal(`<h2>Add FBLA Quest to your Home Screen</h2>
+      openModal(`<h2>Add Boardroom Quest to your Home Screen</h2>
         <ol style="line-height:1.9;font-size:1.05rem">
           <li>Tap the <b>Share</b> button <span aria-hidden="true">(the square with an arrow ⬆️)</span> in Safari.</li>
           <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
-          <li>Tap <b>Add</b>. The FBLA Quest icon appears on your Home Screen.</li>
+          <li>Tap <b>Add</b>. The Boardroom Quest icon appears on your Home Screen.</li>
         </ol>`);
     }
   });

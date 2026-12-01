@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FBLA Quest</title>
-  <meta name="description" content="Practice everything FBLA with a fun, fast quiz: history, events, parliamentary procedure and business basics." />
+  <title>Boardroom Quest · Business event prep for FBLA students</title>
+  <meta name="description" content="Fun, fast business event prep for FBLA students: competitive event topics, parliamentary procedure and business basics. Not affiliated with FBLA, Inc." />
   <meta name="theme-color" content="#0b1f5c" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png" />
@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="FBLA Quest" />
+  <meta name="apple-mobile-web-app-title" content="Boardroom Quest" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
 <body>
   <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <header class="topbar" id="topbar" hidden>
-    <a class="brand" href="#/home"><img src="icon.svg" alt="" width="36" height="36" /><span>FBLA <b>Quest</b></span></a>
+    <a class="brand" href="#/home"><img src="icon.svg" alt="" width="36" height="36" /><span>Boardroom <b>Quest</b></span></a>
     <nav>
       <a href="#/home" data-nav="home">Play</a>
       <a href="#/dashboard" data-nav="dashboard">My scores</a>
@@ -31,6 +31,10 @@
     <div class="who"><button class="btn gold sm install-btn" hidden>📲 Install app</button><span id="who-name"></span><button class="btn ghost sm" id="logout">Sign out</button></div>
   </header>
   <main id="view" tabindex="-1"></main>
+  <footer class="site-footer">
+    <nav><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></nav>
+    <p>Boardroom Quest is an independent study tool for FBLA students. It is not affiliated with, endorsed by or sponsored by Future Business Leaders of America, Inc. (FBLA). "FBLA" is used only to describe who the app is for.</p>
+  </footer>
   <div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true"><button class="close" aria-label="Close">×</button><div class="modal-body"></div></div></div>
   <canvas id="confetti" aria-hidden="true"></canvas>
   <div id="toast" class="toast" role="status" hidden></div>
