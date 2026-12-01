@@ -109,9 +109,14 @@ jobs:
           APP_ID=$(az ad app list --display-name "fbla-quest-github-deploy" --query "[0].appId" -o tsv)
           if [ -z "$APP_ID" ]; then APP_ID=$(az ad app create --display-name "fbla-quest-github-deploy" --query appId -o tsv); fi
           az ad sp show --id "$APP_ID" -o none 2>/dev/null || az ad sp create --id "$APP_ID" -o none
-          if ! az ad app federated-credential list --id "$APP_ID" --query "[?name=='github-main']" -o tsv | grep -q .; then
-            az ad app federated-credential create --id "$APP_ID" --parameters "{\"name\":\"github-main\",\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"repo:${REPO}:ref:refs/heads/main\",\"audiences\":[\"api://AzureADTokenExchange\"]}" -o none
-          fi
+          # GitHub may present either the classic subject or the ID-qualified one; trust both.
+          for pair in "github-main|repo:${REPO}:ref:refs/heads/main" \
+                      "github-main-ids|repo:${{ github.repository_owner }}@${{ github.repository_owner_id }}/${{ github.event.repository.name }}@${{ github.repository_id }}:ref:refs/heads/main"; do
+            NAME=${pair%%|*}; SUBJECT=${pair#*|}
+            if ! az ad app federated-credential list --id "$APP_ID" --query "[?name=='$NAME']" -o tsv | grep -q .; then
+              az ad app federated-credential create --id "$APP_ID" --parameters "{\"name\":\"$NAME\",\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"$SUBJECT\",\"audiences\":[\"api://AzureADTokenExchange\"]}" -o none
+            fi
+          done
           RG_ID=$(az group show -n "$RG" --query id -o tsv)
           for i in 1 2 3 4 5; do
             az role assignment create --assignee "$APP_ID" --role Contributor --scope "$RG_ID" -o none 2>/tmp/ra.err && break
@@ -134,6 +139,17 @@ jobs:
           api_location: api
           output_location: ''
           skip_app_build: true
+
+      - name: Smoke test the live site
+        run: |
+          for i in $(seq 1 12); do
+            curl -fsS "https://$HOST/api/meta" | jq -e '.total > 300' > /dev/null && break
+            echo "Waiting for the site ($i)..."; sleep 15
+          done
+          curl -fsS "https://$HOST/" | grep -q "FBLA Quest"
+          curl -fsS "https://$HOST/api/meta" | jq -e '.total > 300' > /dev/null
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{"username":"nobody-smoke-test","password":"x"}' "https://$HOST/api/auth/login")
+          echo "login check: $CODE"; test "$CODE" = 401
 
       - name: Done
         if: success()
