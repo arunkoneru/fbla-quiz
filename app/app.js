@@ -112,6 +112,7 @@
     window.scrollTo(0, 0);
     const pages = { login: renderLogin, home: renderHome, quiz: renderQuiz, results: renderResults, dashboard: renderDashboard, admin: renderAdmin };
     (pages[page] || renderHome)();
+    if (typeof refreshInstallButtons === 'function') refreshInstallButtons();
   }
 
   // ---------- login ----------
@@ -124,6 +125,7 @@
           <h1>Level up your <span>FBLA</span> game.</h1>
           <p>Quick, fun quizzes on FBLA history, competitive events, parliamentary procedure and real-world business. Every answer comes with an explanation, so you learn as you play.</p>
           <div class="chips"><span>🌱 Easy</span><span>🚀 Medium</span><span>🔥 Hard</span><span>📈 Track your progress</span></div>
+          <button class="btn light install-btn" style="margin-top:22px" hidden>📲 Install FBLA Quest on this device</button>
         </div>
         <form class="card" id="auth-form" novalidate>
           <div class="tabs" role="tablist"><button type="button" class="on" data-mode="login">Sign in</button><button type="button" data-mode="register">Create account</button></div>
@@ -478,5 +480,35 @@
     });
   }
 
+
+  // ---------- install as an app ----------
+  let installPrompt = null;
+  const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function refreshInstallButtons() {
+    const show = !standalone() && (installPrompt || isIOS);
+    document.querySelectorAll('.install-btn').forEach((b) => (b.hidden = !show));
+  }
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; refreshInstallButtons(); });
+  addEventListener('appinstalled', () => { installPrompt = null; refreshInstallButtons(); toast('🎉 FBLA Quest is installed!'); });
+  document.addEventListener('click', async (e) => {
+    if (!e.target.closest('.install-btn')) return;
+    if (installPrompt) {
+      installPrompt.prompt();
+      await installPrompt.userChoice;
+      installPrompt = null;
+      refreshInstallButtons();
+    } else if (isIOS) {
+      openModal(`<h2>Add FBLA Quest to your Home Screen</h2>
+        <ol style="line-height:1.9;font-size:1.05rem">
+          <li>Tap the <b>Share</b> button <span aria-hidden="true">(the square with an arrow ⬆️)</span> in Safari.</li>
+          <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+          <li>Tap <b>Add</b>. The FBLA Quest icon appears on your Home Screen.</li>
+        </ol>`);
+    }
+  });
+  if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+
   render();
+  refreshInstallButtons();
 })();
