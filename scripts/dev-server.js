@@ -31,7 +31,7 @@ http.createServer(async (req, res) => {
   if (!file.startsWith(APP) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) file = path.join(APP, 'index.html');
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(PORT, () => console.log(`FBLA Quest running at http://localhost:${PORT}`));
+}).listen(PORT, () => console.log(`Boardroom Quest running at http://localhost:${PORT}`));
 
 function send(res, status, body) {
   res.writeHead(status, { 'Content-Type': 'application/json' });

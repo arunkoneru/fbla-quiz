@@ -1,4 +1,4 @@
-// End-to-end check against a running FBLA Quest site.
+// End-to-end check against a running Boardroom Quest site.
 // Usage: BASE_URL=https://... ADMIN_PASSWORD=... [ADMIN_USERNAME=admin] node scripts/live-check.js
 // Creates a temporary student, plays a short quiz, confirms the admin dashboard
 // shows it, then deletes the temporary student.
@@ -28,7 +28,7 @@ function expect(cond, msg) {
   expect(admin.status === 200 && admin.json.user.role === 'admin', 'admin can sign in');
   const A = admin.json.token;
   try {
-    const reg = await call('auth/register', { username: user, password: 'check-123', displayName: 'Automated check' });
+    const reg = await call('auth/register', { username: user, password: 'check-123' });
     expect(reg.status === 200, 'temporary student can register');
     const S = reg.json.token;
     const quiz = await call('quiz/start', { level: 'easy', count: 3 }, S);
@@ -50,9 +50,15 @@ function expect(cond, msg) {
     expect(att && att.status === 'finished' && typeof att.score === 'number', `admin sees the student's score (${att && att.score}%)`);
     const detail = await call(`attempt?id=${encodeURIComponent(att.id)}&user=${user}`, null, A);
     expect(detail.status === 200 && detail.json.questions.length === 3, 'admin can open the attempt review');
+    const wrongPw = await call('account/delete', { password: 'nope' }, S);
+    expect(wrongPw.status === 403, 'self-delete needs the right password');
+    const selfDel = await call('account/delete', { password: 'check-123' }, S);
+    expect(selfDel.status === 200 && selfDel.json.deletedAttempts === 1, 'student can delete their own account and history');
+    const gone = await call('auth/login', { username: user, password: 'check-123' });
+    expect(gone.status === 401, 'deleted account can no longer sign in');
   } finally {
     const del = await call('manage/delete-student', { username: user }, A);
-    expect(del.status === 200, 'temporary student deleted');
+    expect(del.status === 200 || del.status === 404, 'temporary student cleaned up');
   }
   console.log('All checks passed.');
 })().catch((e) => { console.error(e); process.exit(1); });

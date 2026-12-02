@@ -51,7 +51,7 @@ jobs:
         run: |
           URL=$(jq -r .url .github/azure.json)
           for i in $(seq 1 12); do
-            curl -fsS "$URL/" | grep -q "FBLA Quest" && \
+            curl -fsS "$URL/" | grep -q "Boardroom Quest" && \
             curl -fsS "$URL/api/meta" | jq -e '.total > 300' > /dev/null && break
             echo "Waiting for the site to come up ($i)..."; sleep 15
           done

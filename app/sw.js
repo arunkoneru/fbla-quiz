@@ -1,7 +1,7 @@
-// FBLA Quest service worker: makes the app installable and keeps the app shell
+// Boardroom Quest service worker: makes the app installable and keeps the app shell
 // available. Always tries the network first so updates show up right away.
 // API calls are never cached.
-const CACHE = 'fbla-quest-v1';
+const CACHE = 'boardroom-quest-v2';
 const SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/icon.svg', '/manifest.json', '/icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

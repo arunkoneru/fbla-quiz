@@ -1,6 +1,8 @@
-# FBLA Quest
+# Boardroom Quest
 
-A fun, modern multiple-choice quiz app for FBLA middle school and high school students.
+Business event prep for FBLA students: a fun, modern multiple-choice quiz app for middle school and high school students.
+
+> Boardroom Quest is an independent study tool. It is not affiliated with, endorsed by or sponsored by Future Business Leaders of America, Inc. "FBLA" is used only to describe who the app is for. Don't use FBLA's name, logo, emblem or colors as part of the app's own branding.
 
 - **333 questions** across Easy, Medium and Hard, covering FBLA history and traditions, organization and officers, conferences and competitive events, parliamentary procedure, accounting, personal finance, economics, marketing, management, entrepreneurship, business law and ethics, careers and technology.
 - Students pick a **level** (or Mixed), the **number of questions** (5 to 50) and an optional **topic**.
@@ -9,6 +11,16 @@ A fun, modern multiple-choice quiz app for FBLA middle school and high school st
 - **Student dashboard**: their own attempts, scores, progress chart and a full review of each quiz.
 - **Admin dashboard**: every student's attempts and scores, filters, and password resets.
 - Username and password sign-in, with one admin account set by environment variables.
+- **Privacy by design**: students sign up with a username only (no real names or emails) and can delete their own account and history from **My scores**.
+
+## Student data we store
+
+| Table | What's in it |
+| --- | --- |
+| `QuizUsers` | username, salted password hash, created date |
+| `QuizAttempts` | username, level, topic, question ids and answer order, answers chosen, score, start and finish times |
+
+Nothing else. Accounts created before the username-only rule had a free-text "Your name" field; that value is erased the next time the student signs in. A Privacy Policy and Terms of Use are drafted but parked until later in the roadmap.
 
 ## How it's built
 

@@ -1,7 +1,7 @@
 {
-  "name": "FBLA Quest",
-  "short_name": "FBLA Quest",
-  "description": "Fun FBLA practice quizzes with instant explanations and score tracking.",
+  "name": "Boardroom Quest",
+  "short_name": "Boardroom Quest",
+  "description": "Business event prep for FBLA students: fun practice quizzes with instant explanations and score tracking. Not affiliated with FBLA, Inc.",
   "id": "/",
   "start_url": "/?source=app",
   "scope": "/",

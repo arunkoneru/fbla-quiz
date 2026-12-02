@@ -1,4 +1,4 @@
-# Deploying FBLA Quest to Azure
+# Deploying Boardroom Quest to Azure
 
 This takes about 15 minutes in the Azure portal. Everything fits in free or near-free tiers: Static Web Apps Free plan, plus a Storage account that costs pennies a month at school scale.
 
