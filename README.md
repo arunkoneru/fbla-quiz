@@ -2,8 +2,11 @@
 
 A fun, modern multiple-choice quiz app for FBLA middle school and high school students.
 
-- **333 questions** across Easy, Medium and Hard, covering FBLA history and traditions, organization and officers, conferences and competitive events, parliamentary procedure, accounting, personal finance, economics, marketing, management, entrepreneurship, business law and ethics, careers and technology.
-- Students pick a **level** (or Mixed), the **number of questions** (5 to 50) and an optional **topic**.
+- **600 questions** across Easy, Medium and Hard in two sections:
+  - **Introduction to FBLA** (352 questions), grouped into the 11 knowledge areas in FBLA's 2026-27 event guidelines: history, structure, corporate and division bylaws, dress code, programs, publications, pledge/mission/goals/creed, deadlines, high school competitive events, website and communications, and partners.
+  - **Business topics** (248 questions): parliamentary procedure, accounting, personal finance, economics, marketing, management, entrepreneurship, business law and ethics, careers and technology.
+- Students pick a **section**, a **level** (or Mixed), the **number of questions** (up to 100) and an optional **topic**.
+- **Mock test** for Introduction to FBLA: 100 questions in 50 minutes like the real event, spread across all 11 knowledge areas, with no feedback until the end, a question map, flag-for-review, auto-submit when time runs out, and a score breakdown by knowledge area.
 - Every option has its own **explanation**, shown right after the student answers.
 - **Questions rotate**: each quiz favors questions the student hasn't seen yet, and answer order is shuffled every time.
 - **Student dashboard**: their own attempts, scores, progress chart and a full review of each quiz.
@@ -56,7 +59,7 @@ Questions live in `api/data/questions.json`. Each one looks like this:
 }
 ```
 
-`answer` is the index (0 to 3) of the correct option, and `why` has one explanation per option in the same order. A new topic name automatically shows up in the topic picker. Give every question a unique `id`.
+`answer` is the index (0 to 3) of the correct option, and `why` has one explanation per option in the same order. Every question also has a `section` (`intro` or `business`). A new topic name automatically shows up in the topic picker, and Introduction to FBLA mock tests draw from every topic in that section. Give every question a unique `id`.
 
 **Live site:** https://green-sand-0a0483b0f.8.azurestaticapps.net
 

@@ -42,7 +42,7 @@
  {
   "id": "e03",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "What is FBLA's motto?",
   "options": [
    "Learning to Do, Doing to Learn",
@@ -62,7 +62,7 @@
  {
   "id": "e04",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "q": "What type of organization is FBLA?",
   "options": [
    "A government agency",
@@ -142,7 +142,7 @@
  {
   "id": "e08",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Programs",
   "q": "What is FBLA's biggest national conference called?",
   "options": [
    "The National Business Summit",
@@ -162,7 +162,7 @@
  {
   "id": "e09",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "q": "Where is FBLA's national headquarters?",
   "options": [
    "Reston, Virginia",
@@ -182,7 +182,7 @@
  {
   "id": "e10",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which FBLA division is for college and university students?",
   "options": [
    "FBLA Middle School",
@@ -202,7 +202,7 @@
  {
   "id": "e11",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Who usually leads (presides over) a local chapter meeting?",
   "options": [
    "The chapter treasurer",
@@ -222,7 +222,7 @@
  {
   "id": "e12",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which chapter officer takes the minutes (the written record) of a meeting?",
   "options": [
    "Treasurer",
@@ -242,7 +242,7 @@
  {
   "id": "e13",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which chapter officer is in charge of the chapter's money?",
   "options": [
    "Treasurer",
@@ -262,7 +262,7 @@
  {
   "id": "e14",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which officer helps make sure meetings follow parliamentary procedure?",
   "options": [
    "Historian",
@@ -282,7 +282,7 @@
  {
   "id": "e15",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which officer shares chapter news with the school and local media?",
   "options": [
    "Parliamentarian",
@@ -302,7 +302,7 @@
  {
   "id": "e16",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which officer keeps a scrapbook or record of the chapter's activities for the year?",
   "options": [
    "President",
@@ -322,7 +322,7 @@
  {
   "id": "e17",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Who is the adult that guides and supervises a local FBLA chapter?",
   "options": [
    "The chapter adviser",
@@ -382,7 +382,7 @@
  {
   "id": "e20",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Dress Code",
   "q": "What should members wear at FBLA conferences?",
   "options": [
    "Pajamas",
@@ -402,7 +402,7 @@
  {
   "id": "e21",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which of these is an FBLA competitive event?",
   "options": [
    "Public Speaking",
@@ -602,7 +602,7 @@
  {
   "id": "e31",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "FBLA's mission focuses on inspiring and preparing students to become what?",
   "options": [
    "Professional athletes",
@@ -622,7 +622,7 @@
  {
   "id": "e32",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which FBLA division is designed for middle school students?",
   "options": [
    "FBLA Collegiate",
@@ -642,7 +642,7 @@
  {
   "id": "e33",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "At what level do members usually compete before going to the National Leadership Conference?",
   "options": [
    "State Leadership Conference",
@@ -662,7 +662,7 @@
  {
   "id": "e34",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "Why do FBLA chapters do community service projects?",
   "options": [
    "Only to earn money for members",
@@ -682,7 +682,7 @@
  {
   "id": "e35",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "q": "What does CTSO stand for?",
   "options": [
    "Certified Teacher Support Office",
@@ -962,7 +962,7 @@
  {
   "id": "e49",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which groups of students can join FBLA?",
   "options": [
    "Middle school, high school and college students",
@@ -1142,7 +1142,7 @@
  {
   "id": "m08",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "In 2022, what was Phi Beta Lambda renamed?",
   "options": [
    "FBLA Professional",
@@ -1162,7 +1162,7 @@
  {
   "id": "m09",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "How does the FBLA Creed begin?",
   "options": [
    "\"I believe education is the right of every person.\"",
@@ -1182,7 +1182,7 @@
  {
   "id": "m10",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Programs",
   "q": "During which season is the National Leadership Conference usually held?",
   "options": [
    "Winter",
@@ -1202,7 +1202,7 @@
  {
   "id": "m11",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "In which type of FBLA event do competitors act out a business scenario in front of judges?",
   "options": [
    "Objective test",
@@ -1222,7 +1222,7 @@
  {
   "id": "m12",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "What do FBLA objective test events mainly measure?",
   "options": [
    "Public speaking skills",
@@ -1382,7 +1382,7 @@
  {
   "id": "m20",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "If the chapter president is absent, who normally presides over the meeting?",
   "options": [
    "The secretary",
@@ -1402,7 +1402,7 @@
  {
   "id": "m21",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "q": "Which month is Career and Technical Education (CTE) Month, which FBLA chapters celebrate?",
   "options": [
    "February",
@@ -1422,7 +1422,7 @@
  {
   "id": "m22",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "q": "What are the four levels of FBLA's Business Achievement Awards (BAA)?",
   "options": [
    "Contributor, Leader, Advocate, Capstone",
@@ -1442,7 +1442,7 @@
  {
   "id": "m23",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "q": "What does FBLA's Community Service Awards program recognize?",
   "options": [
    "The best fundraiser",
@@ -1462,7 +1462,7 @@
  {
   "id": "m24",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Who is the FBLA Network (formerly the Professional Division) for?",
   "options": [
    "Middle school students",
@@ -1762,7 +1762,7 @@
  {
   "id": "m39",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "q": "What are a chapter's bylaws?",
   "options": [
    "The chapter's social media posts",
@@ -1922,7 +1922,7 @@
  {
   "id": "m47",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "How do members usually earn a spot to compete at the National Leadership Conference?",
   "options": [
    "By paying an extra fee",
@@ -1942,7 +1942,7 @@
  {
   "id": "m48",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which FBLA event asks competitors to write a plan for a new business and present it?",
   "options": [
    "Accounting",
@@ -1982,7 +1982,7 @@
  {
   "id": "m50",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "Which phrase best describes FBLA's vision?",
   "options": [
    "To be the largest sports club",
@@ -2042,7 +2042,7 @@
  {
   "id": "h03",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "Complete this line from the FBLA Creed: \"I believe every person should prepare for a useful ___.\"",
   "options": [
    "career path",
@@ -2062,7 +2062,7 @@
  {
   "id": "h04",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "Which of these is one of FBLA's official goals?",
   "options": [
    "Guarantee every member a job",
@@ -2082,7 +2082,7 @@
  {
   "id": "h05",
   "level": "hard",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Partners",
   "q": "Which nonprofit was FBLA's long-time national service partner, supported through decades of chapter fundraising?",
   "options": [
    "March of Dimes",
@@ -3002,7 +3002,7 @@
  {
   "id": "e051",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "What are the three levels of FBLA, from smallest to largest?",
   "options": [
    "Class, grade, school",
@@ -3022,7 +3022,7 @@
  {
   "id": "e052",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which FBLA division is for students in grades 9 through 12?",
   "options": [
    "FBLA Elementary",
@@ -3042,7 +3042,7 @@
  {
   "id": "e053",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which officer helps the president and takes over when the president is absent?",
   "options": [
    "Reporter",
@@ -3062,7 +3062,7 @@
  {
   "id": "e054",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "How are chapter officers usually chosen?",
   "options": [
    "The principal picks them at random",
@@ -3082,7 +3082,7 @@
  {
   "id": "e055",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "q": "Which word is NOT part of FBLA's motto 'Service, Education, Progress'?",
   "options": [
    "Service",
@@ -3142,7 +3142,7 @@
  {
   "id": "e058",
   "level": "easy",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "q": "What do FBLA members do at conferences besides competing?",
   "options": [
    "Take final exams for school",
@@ -3162,7 +3162,7 @@
  {
   "id": "e059",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which FBLA event asks you to answer an interviewer's questions about a job?",
   "options": [
    "Job Interview",
@@ -3182,7 +3182,7 @@
  {
   "id": "e060",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which FBLA event involves building a website?",
   "options": [
    "Business Law",
@@ -3202,7 +3202,7 @@
  {
   "id": "e061",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which FBLA event involves writing computer programs?",
   "options": [
    "Banking & Financial Systems",
@@ -3222,7 +3222,7 @@
  {
   "id": "e062",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "In Impromptu Speaking, how much preparation time do you get?",
   "options": [
    "You read a speech someone else wrote",
@@ -4182,7 +4182,7 @@
  {
   "id": "m053",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "q": "Which group elects FBLA's national officers?",
   "options": [
    "Only the national CEO",
@@ -4202,7 +4202,7 @@
  {
   "id": "m054",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "q": "Who represents a chapter and casts its votes during national business sessions?",
   "options": [
    "Every member who attends",
@@ -4222,7 +4222,7 @@
  {
   "id": "m055",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "What should a chapter treasurer prepare for each meeting?",
   "options": [
    "A ruling on parliamentary procedure",
@@ -4242,7 +4242,7 @@
  {
   "id": "m056",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "Which officer is responsible for letters and official chapter correspondence?",
   "options": [
    "Historian",
@@ -4262,7 +4262,7 @@
  {
   "id": "m057",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "q": "What is a chapter committee?",
   "options": [
    "A small group of members assigned to plan or study a specific task",
@@ -4282,7 +4282,7 @@
  {
   "id": "m058",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "How are most FBLA competitive event performances scored?",
   "options": [
    "By a coin toss",
@@ -4302,7 +4302,7 @@
  {
   "id": "m059",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Where can members find the official rules for each competitive event?",
   "options": [
    "The school cafeteria menu",
@@ -4322,7 +4322,7 @@
  {
   "id": "m060",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which event lets members demonstrate how to run a meeting using proper procedure?",
   "options": [
    "Graphic Design",
@@ -4342,7 +4342,7 @@
  {
   "id": "m061",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which event is designed for younger members to test their knowledge of FBLA itself?",
   "options": [
    "Website Design",
@@ -4362,7 +4362,7 @@
  {
   "id": "m062",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "Which event involves creating an app for phones or tablets?",
   "options": [
    "Mobile Application Development",
@@ -4382,7 +4382,7 @@
  {
   "id": "m063",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "What happens if a competitor goes far over the time limit in a presentation event?",
   "options": [
    "They get bonus points for effort",
@@ -5482,7 +5482,7 @@
  {
   "id": "h054",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "q": "Which body is responsible for governing FBLA at the national level?",
   "options": [
    "Each local chapter president, voting weekly",
@@ -5502,7 +5502,7 @@
  {
   "id": "h055",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "q": "Why does a chapter need a constitution and bylaws?",
   "options": [
    "To replace Robert's Rules completely",
@@ -5522,7 +5522,7 @@
  {
   "id": "h056",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "In most team competitive events, how many members can be on a team?",
   "options": [
    "Up to twenty",
@@ -5542,7 +5542,7 @@
  {
   "id": "h057",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "A member wants an event that tests reading and analyzing data, charts and statistics. Which event fits best?",
   "options": [
    "Impromptu Speaking",
@@ -5562,7 +5562,7 @@
  {
   "id": "h058",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "A member interested in protecting computer networks from attacks should consider which event?",
   "options": [
    "Cybersecurity",
@@ -5582,7 +5582,7 @@
  {
   "id": "h059",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "q": "In a role-play event, what is usually the best first step after receiving your scenario?",
   "options": [
    "Memorize a speech from a different event",
@@ -6664,7 +6664,7 @@
   "level": "easy",
   "topic": "FBLA History",
   "section": "intro",
-  "q": "In which decade was FBLA founded?",
+  "q": "In which decade was the first FBLA chapter chartered?",
   "options": [
    "The 1940s",
    "The 1920s",
@@ -6682,7 +6682,7 @@
  {
   "id": "ie02",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which state is home to FBLA's National Center?",
   "options": [
@@ -6702,7 +6702,7 @@
  {
   "id": "ie03",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "About how many members does FBLA have today?",
   "options": [
@@ -6722,7 +6722,7 @@
  {
   "id": "ie04",
   "level": "easy",
-  "topic": "FBLA History",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "FBLA describes itself as the largest business career and technical student organization in the ___.",
   "options": [
@@ -6762,7 +6762,7 @@
  {
   "id": "ie06",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which grades does FBLA Middle School serve?",
   "options": [
@@ -6782,7 +6782,7 @@
  {
   "id": "ie07",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which FBLA group is for alumni and business professionals who support the organization?",
   "options": [
@@ -6802,7 +6802,7 @@
  {
   "id": "ie08",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "What are the three student divisions of FBLA?",
   "options": [
@@ -6822,7 +6822,7 @@
  {
   "id": "ie09",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Who is the top elected student officer of the FBLA High School division?",
   "options": [
@@ -6842,7 +6842,7 @@
  {
   "id": "ie10",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which adult staff leader runs FBLA's day-to-day operations at the national level?",
   "options": [
@@ -6862,7 +6862,7 @@
  {
   "id": "ie11",
   "level": "easy",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Every local FBLA chapter must have which of the following?",
   "options": [
@@ -6882,7 +6882,7 @@
  {
   "id": "ie12",
   "level": "easy",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What are FBLA's official colors, as named in the bylaws?",
   "options": [
@@ -6902,7 +6902,7 @@
  {
   "id": "ie13",
   "level": "easy",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which book is FBLA's official parliamentary authority?",
   "options": [
@@ -6922,7 +6922,7 @@
  {
   "id": "ie14",
   "level": "easy",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What are bylaws?",
   "options": [
@@ -6942,7 +6942,7 @@
  {
   "id": "ie15",
   "level": "easy",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "How long is the term of a national FBLA officer?",
   "options": [
@@ -6962,7 +6962,7 @@
  {
   "id": "ie16",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which grades can compete in \"Introduction to FBLA\"?",
   "options": [
@@ -6982,7 +6982,7 @@
  {
   "id": "ie17",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "What type of competitive event is \"Introduction to FBLA\"?",
   "options": [
@@ -7002,7 +7002,7 @@
  {
   "id": "ie18",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "How many questions are on the Introduction to FBLA test?",
   "options": [
@@ -7022,7 +7022,7 @@
  {
   "id": "ie19",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "How much time do competitors have for the Introduction to FBLA test?",
   "options": [
@@ -7042,7 +7042,7 @@
  {
   "id": "ie20",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "What does FBLA call its biggest yearly conference, where national champions are named?",
   "options": [
@@ -7062,7 +7062,7 @@
  {
   "id": "ie21",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "Where will the 2027 National Leadership Conference be held?",
   "options": [
@@ -7082,7 +7082,7 @@
  {
   "id": "ie22",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which of these is a 9th and 10th grade only objective test event?",
   "options": [
@@ -7102,7 +7102,7 @@
  {
   "id": "ie23",
   "level": "easy",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which competitive event category has competitors respond to a business scenario in front of judges?",
   "options": [
@@ -7122,7 +7122,7 @@
  {
   "id": "ie24",
   "level": "easy",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Publications",
   "section": "intro",
   "q": "What is the name of FBLA's national magazine?",
   "options": [
@@ -7142,7 +7142,7 @@
  {
   "id": "ie25",
   "level": "easy",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "What do FBLA's Business Achievement Awards (BAA) recognize?",
   "options": [
@@ -7162,7 +7162,7 @@
  {
   "id": "ie26",
   "level": "easy",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "In which month does FBLA celebrate FBLA Week?",
   "options": [
@@ -7182,7 +7182,7 @@
  {
   "id": "ie27",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete FBLA's mission: \"FBLA inspires and prepares students to become ___ business leaders in a global society.\"",
   "options": [
@@ -7202,7 +7202,7 @@
  {
   "id": "ie28",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "How many lines start with \"I believe\" in the FBLA Creed?",
   "options": [
@@ -7222,7 +7222,7 @@
  {
   "id": "ie29",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which FBLA statement begins \"I solemnly promise...\"?",
   "options": [
@@ -7242,7 +7242,7 @@
  {
   "id": "ie30",
   "level": "easy",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "How many official goals does FBLA have?",
   "options": [
@@ -7462,7 +7462,7 @@
  {
   "id": "im11",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "How many regions does the FBLA High School division have after the 2025 regional realignment?",
   "options": [
@@ -7482,7 +7482,7 @@
  {
   "id": "im12",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which of these is one of FBLA High School's current regions?",
   "options": [
@@ -7502,7 +7502,7 @@
  {
   "id": "im13",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the realigned regions, which region is Texas in?",
   "options": [
@@ -7522,7 +7522,7 @@
  {
   "id": "im14",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the realigned regions, which region is Florida in?",
   "options": [
@@ -7542,7 +7542,7 @@
  {
   "id": "im15",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the realigned regions, which region is California in?",
   "options": [
@@ -7562,7 +7562,7 @@
  {
   "id": "im16",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which national officers does each region elect for itself?",
   "options": [
@@ -7582,7 +7582,7 @@
  {
   "id": "im17",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which group is FBLA's policymaking body?",
   "options": [
@@ -7602,7 +7602,7 @@
  {
   "id": "im18",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Who sits on the National Executive Council?",
   "options": [
@@ -7622,7 +7622,7 @@
  {
   "id": "im19",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "What are FBLA's three levels of organization, from largest to smallest?",
   "options": [
@@ -7642,7 +7642,7 @@
  {
   "id": "im20",
   "level": "medium",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which officer is responsible for keeping meetings orderly according to the bylaws and parliamentary rules?",
   "options": [
@@ -7662,7 +7662,7 @@
  {
   "id": "im21",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What vote is needed to adopt an amendment to the FBLA High School bylaws?",
   "options": [
@@ -7682,7 +7682,7 @@
  {
   "id": "im22",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Who votes to elect the national president, secretary and treasurer?",
   "options": [
@@ -7702,7 +7702,7 @@
  {
   "id": "im23",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Who votes to elect a regional vice president?",
   "options": [
@@ -7722,7 +7722,7 @@
  {
   "id": "im24",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "How many voting delegates does each state chapter send to vote at the NLC?",
   "options": [
@@ -7742,7 +7742,7 @@
  {
   "id": "im25",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "How many voting delegates can a local chapter have at the NLC?",
   "options": [
@@ -7762,7 +7762,7 @@
  {
   "id": "im26",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What voting method is used to elect national officers?",
   "options": [
@@ -7782,7 +7782,7 @@
  {
   "id": "im27",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Who can be an \"active\" member of the FBLA High School division?",
   "options": [
@@ -7802,7 +7802,7 @@
  {
   "id": "im28",
   "level": "medium",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which type of member pays no dues and is elected to honor service to FBLA?",
   "options": [
@@ -7822,7 +7822,7 @@
  {
   "id": "im29",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which of these is a chapter event at the 2026-27 NLC?",
   "options": [
@@ -7842,7 +7842,7 @@
  {
   "id": "im30",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which event is the only production event for high school in 2026-27?",
   "options": [
@@ -7862,7 +7862,7 @@
  {
   "id": "im31",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Deadlines",
   "section": "intro",
   "q": "To compete at the NLC, national dues must be paid by which date?",
   "options": [
@@ -7882,7 +7882,7 @@
  {
   "id": "im32",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "At the NLC, how many events may a competitor enter?",
   "options": [
@@ -7902,7 +7902,7 @@
  {
   "id": "im33",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Can competitors bring their own calculators to an FBLA objective test?",
   "options": [
@@ -7922,7 +7922,7 @@
  {
   "id": "im34",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "How are FBLA objective tests taken at the NLC?",
   "options": [
@@ -7942,7 +7942,7 @@
  {
   "id": "im35",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Up to how many entries can each state send to the NLC per event?",
   "options": [
@@ -7962,7 +7962,7 @@
  {
   "id": "im36",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "How many total competitive events did FBLA High School offer in 2026-27?",
   "options": [
@@ -7982,7 +7982,7 @@
  {
   "id": "im37",
   "level": "medium",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "How many 9th and 10th grade only objective tests (the \"Introduction to...\" tests) are there?",
   "options": [
@@ -8002,7 +8002,7 @@
  {
   "id": "im38",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "Which Business Achievement Award level asks members to design and complete a project that solves a real-world problem?",
   "options": [
@@ -8022,7 +8022,7 @@
  {
   "id": "im39",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "Which Business Achievement Award level is the first one, introducing members to FBLA?",
   "options": [
@@ -8042,7 +8042,7 @@
  {
   "id": "im40",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Publications",
   "section": "intro",
   "q": "About how many times a year is Tomorrow's Business Leader published?",
   "options": [
@@ -8062,7 +8062,7 @@
  {
   "id": "im41",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Publications",
   "section": "intro",
   "q": "In what format is Tomorrow's Business Leader mainly published today?",
   "options": [
@@ -8082,7 +8082,7 @@
  {
   "id": "im42",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Partners",
   "section": "intro",
   "q": "Which nonprofit was FBLA's national service partner for decades?",
   "options": [
@@ -8102,7 +8102,7 @@
  {
   "id": "im43",
   "level": "medium",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "What is the National Fall Leadership Conference (NFLC)?",
   "options": [
@@ -8122,7 +8122,7 @@
  {
   "id": "im44",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the Creed: \"I believe every person has the right to earn a living at a ___ occupation.\"",
   "options": [
@@ -8142,7 +8142,7 @@
  {
   "id": "im45",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the last Creed line: \"I believe I have the responsibility to work efficiently and to ___.\"",
   "options": [
@@ -8162,7 +8162,7 @@
  {
   "id": "im46",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which is one of FBLA's nine goals?",
   "options": [
@@ -8182,7 +8182,7 @@
  {
   "id": "im47",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which is one of FBLA's nine goals?",
   "options": [
@@ -8202,7 +8202,7 @@
  {
   "id": "im48",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "The FBLA Pledge says members will abide by FBLA's Code of Ethics and what other code?",
   "options": [
@@ -8222,7 +8222,7 @@
  {
   "id": "im49",
   "level": "medium",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which is part of the FBLA Code of Ethics?",
   "options": [
@@ -8362,7 +8362,7 @@
  {
   "id": "ih07",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the 2025 regional realignment, which region now includes Ohio and Virginia?",
   "options": [
@@ -8382,7 +8382,7 @@
  {
   "id": "ih08",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the 2025 regional realignment, which region includes Canada and Guam?",
   "options": [
@@ -8402,7 +8402,7 @@
  {
   "id": "ih09",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Under the 2025 regional realignment, which region includes Puerto Rico and the U.S. Virgin Islands?",
   "options": [
@@ -8422,7 +8422,7 @@
  {
   "id": "ih10",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which of these states is in the Central region after the 2025 realignment?",
   "options": [
@@ -8442,7 +8442,7 @@
  {
   "id": "ih11",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "According to the bylaws, at least how many local chapters are needed before a state chapter can be chartered?",
   "options": [
@@ -8462,7 +8462,7 @@
  {
   "id": "ih12",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Who appoints committees at the national level and serves as a non-voting member of all committees?",
   "options": [
@@ -8482,7 +8482,7 @@
  {
   "id": "ih13",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which national officer's duties include presenting an annual financial report at the National Leadership Conference?",
   "options": [
@@ -8502,7 +8502,7 @@
  {
   "id": "ih14",
   "level": "hard",
-  "topic": "FBLA Organization",
+  "topic": "FBLA Structure",
   "section": "intro",
   "q": "Which national officer keeps the records and minutes of business meetings and executive council meetings?",
   "options": [
@@ -8522,7 +8522,7 @@
  {
   "id": "ih15",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "According to the bylaws, what is FBLA's fiscal year?",
   "options": [
@@ -8542,18 +8542,18 @@
  {
   "id": "ih16",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Who sets the amount of national dues?",
   "options": [
-   "State voting delegates, by majority vote at the NLC",
+   "The national board of directors, by majority vote",
    "Each local chapter on its own",
    "The national president alone",
    "The U.S. Department of Education"
   ],
   "answer": 0,
   "why": [
-   "Correct! National dues are set by a majority vote of state voting delegates at the NLC.",
+   "Correct! The bylaws say national dues are set by a majority vote of the national board of directors, based on fiscal reports from the national center.",
    "Local chapters can set local dues, but not national dues.",
    "One officer cannot set dues.",
    "The government does not set FBLA dues."
@@ -8562,7 +8562,7 @@
  {
   "id": "ih17",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Is proxy voting allowed for voting delegates at the National Leadership Conference?",
   "options": [
@@ -8582,7 +8582,7 @@
  {
   "id": "ih18",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What is the quorum for business at the National Leadership Conference?",
   "options": [
@@ -8602,7 +8602,7 @@
  {
   "id": "ih19",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "What vote does the National Executive Council need to adopt operating policies?",
   "options": [
@@ -8622,7 +8622,7 @@
  {
   "id": "ih20",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which rule applies to the home states of national officers?",
   "options": [
@@ -8642,7 +8642,7 @@
  {
   "id": "ih21",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which is a requirement to run for national office?",
   "options": [
@@ -8662,7 +8662,7 @@
  {
   "id": "ih22",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Why can't a graduating senior usually run for national office?",
   "options": [
@@ -8682,7 +8682,7 @@
  {
   "id": "ih23",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "When does a national officer's term begin?",
   "options": [
@@ -8702,7 +8702,7 @@
  {
   "id": "ih24",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Under the bylaws, who can use the FBLA name?",
   "options": [
@@ -8722,7 +8722,7 @@
  {
   "id": "ih25",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which law protects the FBLA emblem, according to the bylaws?",
   "options": [
@@ -8742,7 +8742,7 @@
  {
   "id": "ih26",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Which type of FBLA member is NOT allowed to vote or hold office, even though they pay dues?",
   "options": [
@@ -8762,7 +8762,7 @@
  {
   "id": "ih27",
   "level": "hard",
-  "topic": "FBLA Bylaws",
+  "topic": "FBLA Corporate & Division Bylaws",
   "section": "intro",
   "q": "Under the bylaws, which members can be voting delegates and hold national office?",
   "options": [
@@ -8782,7 +8782,7 @@
  {
   "id": "ih28",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "At the NLC, how many competitors per event are recognized on stage?",
   "options": [
@@ -8802,7 +8802,7 @@
  {
   "id": "ih29",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "If a member placed in the top 10 of an event at a past NLC, can they compete in that same event again at NLC?",
   "options": [
@@ -8822,7 +8822,7 @@
  {
   "id": "ih30",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA Dress Code",
   "section": "intro",
   "q": "What is the dress code penalty at the NLC for a competitor who is not in proper attire?",
   "options": [
@@ -8842,7 +8842,7 @@
  {
   "id": "ih31",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "At the NLC, how are ties broken on an objective test?",
   "options": [
@@ -8862,7 +8862,7 @@
  {
   "id": "ih32",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which list contains only 9th and 10th grade only events?",
   "options": [
@@ -8882,7 +8882,7 @@
  {
   "id": "ih33",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which of these is a 9th and 10th grade only presentation event (not a test)?",
   "options": [
@@ -8902,27 +8902,27 @@
  {
   "id": "ih34",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
-  "q": "The Introduction to FBLA test covers five areas. Which list matches them?",
+  "q": "The 2026-27 Introduction to FBLA guidelines list 11 knowledge areas. Which of these is one of them?",
   "options": [
-   "Organization; Bylaws; Competitive Events; National Publications; Mission, Pledge, Creed and Goals",
-   "Accounting; Marketing; Economics; Law; Finance",
-   "Public Speaking; Interviewing; Writing; Ethics; Teamwork",
-   "History; Geography; Math; Science; English"
+   "FBLA Dress Code",
+   "Accounting",
+   "Business Law",
+   "Personal Finance"
   ],
   "answer": 0,
   "why": [
-   "Correct! Those are the five competency areas listed in the event guidelines.",
-   "Those are general business subjects, not this test's areas.",
-   "Those are communication skills, not this test's areas.",
-   "Those are school subjects."
+   "Correct! The 11 areas are History, Structure, Corporate & Division Bylaws, Dress Code, Programs, Publications, Pledge/Mission/Goals/Creed, Deadlines, High School Competitive Events, Website & Communications, and Partners.",
+   "Accounting is its own competitive event, not an Introduction to FBLA knowledge area.",
+   "Business Law is its own competitive event, not an Introduction to FBLA knowledge area.",
+   "Personal Finance is its own competitive event, not an Introduction to FBLA knowledge area."
   ]
  },
  {
   "id": "ih35",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "You have 50 minutes for 100 questions. About how long can you spend per question on average?",
   "options": [
@@ -8942,7 +8942,7 @@
  {
   "id": "ih36",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which event is a team role play in 2026-27 where members demonstrate how to run a meeting?",
   "options": [
@@ -8962,7 +8962,7 @@
  {
   "id": "ih37",
   "level": "hard",
-  "topic": "FBLA Competitive Events",
+  "topic": "FBLA High School Competitive Events",
   "section": "intro",
   "q": "Which of these is NOT an FBLA competitive event category?",
   "options": [
@@ -8982,7 +8982,7 @@
  {
   "id": "ih38",
   "level": "hard",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "About how many hours does the Capstone Award (BAA Level 4) take?",
   "options": [
@@ -9002,7 +9002,7 @@
  {
   "id": "ih39",
   "level": "hard",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "Which Business Achievement Award level focuses on studying business concepts tied to a member's career goals?",
   "options": [
@@ -9022,7 +9022,7 @@
  {
   "id": "ih40",
   "level": "hard",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "What extra opportunity do members who finish the Capstone Award have?",
   "options": [
@@ -9042,7 +9042,7 @@
  {
   "id": "ih41",
   "level": "hard",
-  "topic": "FBLA Publications & Programs",
+  "topic": "FBLA Programs",
   "section": "intro",
   "q": "What does a local chapter submit in the \"Local Chapter Annual Business Report\" event?",
   "options": [
@@ -9062,7 +9062,7 @@
  {
   "id": "ih42",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the Creed: \"I believe the future depends on mutual understanding and ___ among business, labor, religious, family, and educational institutions...\"",
   "options": [
@@ -9082,7 +9082,7 @@
  {
   "id": "ih43",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the Creed: \"...carry on that occupation in a manner that brings the greatest good to the greatest ___.\"",
   "options": [
@@ -9102,7 +9102,7 @@
  {
   "id": "ih44",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the Creed: \"I believe every person should actively work toward improving social, political, community, and ___ life.\"",
   "options": [
@@ -9122,7 +9122,7 @@
  {
   "id": "ih45",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Complete the Creed: \"I believe every person should take responsibility for carrying out assigned tasks in a manner that brings credit to self, associates, school, and ___.\"",
   "options": [
@@ -9142,7 +9142,7 @@
  {
   "id": "ih46",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which statement ends with \"I promise to use my abilities to make the world a better place for everyone\"?",
   "options": [
@@ -9162,7 +9162,7 @@
  {
   "id": "ih47",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which of these is NOT one of FBLA's nine goals?",
   "options": [
@@ -9182,7 +9182,7 @@
  {
   "id": "ih48",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which FBLA goal is about individual projects?",
   "options": [
@@ -9202,7 +9202,7 @@
  {
   "id": "ih49",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "How many commitments are in the FBLA Code of Ethics?",
   "options": [
@@ -9222,7 +9222,7 @@
  {
   "id": "ih50",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "Which is the correct match?",
   "options": [
@@ -9242,7 +9242,7 @@
  {
   "id": "ih51",
   "level": "hard",
-  "topic": "Mission, Pledge, Creed & Goals",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
   "section": "intro",
   "q": "The FBLA Pledge asks members to develop the qualities needed to become what?",
   "options": [
@@ -9258,5 +9258,2745 @@
    "Not every member is expected to be a national officer.",
    "FBLA is a business organization."
   ]
+ },
+ {
+  "id": "i006",
+  "level": "easy",
+  "topic": "FBLA History",
+  "q": "In what year did Future Business Leaders of America-Phi Beta Lambda rebrand to simply Future Business Leaders of America?",
+  "options": [
+   "2022",
+   "2016",
+   "2019",
+   "2025"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The 2022 rebrand replaced the 90s-era logo and united all divisions under the FBLA name.",
+   "2016 is when FBLA celebrated 75 years.",
+   "2019 is when Alexander T. Graham became president and CEO.",
+   "2025 is when Jennifer Woods was appointed president and CEO."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i007",
+  "level": "easy",
+  "topic": "FBLA History",
+  "q": "What was FBLA Collegiate called before the 2022 rebrand?",
+  "options": [
+   "Phi Beta Lambda",
+   "Delta Epsilon Chi",
+   "Phi Delta Kappa",
+   "Alpha Beta Gamma"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Phi Beta Lambda (PBL) became FBLA Collegiate in 2022.",
+   "Delta Epsilon Chi was DECA's college division, not FBLA's.",
+   "Phi Delta Kappa is an education honor society, not part of FBLA.",
+   "Alpha Beta Gamma is a business honor society, not FBLA's college division."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i010",
+  "level": "medium",
+  "topic": "FBLA History",
+  "q": "Where was the second FBLA chapter started, two days after the first?",
+  "options": [
+   "St. Albans, West Virginia",
+   "Johnson City, Tennessee",
+   "Cedar Falls, Iowa",
+   "Reston, Virginia"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. A second chapter started in St. Albans, West Virginia two days after the first.",
+   "Johnson City was the first chapter, not the second.",
+   "The University of Northern Iowa (Cedar Falls) had the first collegiate chapter.",
+   "Reston is the headquarters, not an early chapter."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i012",
+  "level": "medium",
+  "topic": "FBLA History",
+  "q": "The National Council for Business Education, FBLA's 1940 sponsor, is known today as what?",
+  "options": [
+   "The National Business Education Association",
+   "The National Education Association",
+   "The Association for Career and Technical Education",
+   "Junior Achievement"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The National Council for Business Education is now the NBEA.",
+   "The NEA Center in Washington, D.C. housed FBLA's 1946 headquarters, but the NEA is a different group.",
+   "ACTE is a different organization.",
+   "Junior Achievement is a separate youth business program."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i016",
+  "level": "medium",
+  "topic": "FBLA History",
+  "q": "Which university chartered the first FBLA collegiate chapter?",
+  "options": [
+   "University of Northern Iowa",
+   "Columbia University",
+   "Iowa State University",
+   "University of Tennessee"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It was chartered on February 10, 1942, and in 1958 the first Phi Beta Lambda chapter was chartered there too.",
+   "Columbia is where Forkner developed the idea.",
+   "Iowa State is a current partner, not the first collegiate chapter.",
+   "The first high school chapter was in Tennessee, but not the first collegiate one."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i026",
+  "level": "hard",
+  "topic": "FBLA History",
+  "q": "In 1981, which foundation purchased land in Reston, Virginia as the site for a future FBLA National Center?",
+  "options": [
+   "The Conrad N. Hilton Foundation",
+   "The Bill & Melinda Gates Foundation",
+   "The Ford Foundation",
+   "The National Education Association"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It bought 1.6 acres in the Center for Educational Associations.",
+   "The Gates Foundation had no role in the National Center.",
+   "The Ford Foundation was not involved.",
+   "The NEA housed FBLA's 1946 office in Washington, D.C."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i028",
+  "level": "hard",
+  "topic": "FBLA History",
+  "q": "What happened to the FBLA National Center building at 1912 Association Drive in 2023?",
+  "options": [
+   "It was sold, and operations moved to office space also in Reston",
+   "It was expanded to twice its size",
+   "Headquarters moved to Washington, D.C.",
+   "Its mortgage was retired"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA's headquarters remains in Reston, Virginia.",
+   "It was sold, not expanded.",
+   "Headquarters stayed in Reston, Virginia.",
+   "The mortgage was retired in 2001."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i029",
+  "level": "hard",
+  "topic": "FBLA History",
+  "q": "During the COVID-19 pandemic, about how many attendees joined FBLA's first virtual National Leadership Conference in 2020?",
+  "options": [
+   "More than 10,000",
+   "About 1,000",
+   "About 230,000",
+   "It was canceled"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. More than 10,000 attendees joined in 2020, and more than 12,000 students joined online in 2021.",
+   "The virtual NLC was much larger than that.",
+   "230,000 is roughly FBLA's total yearly membership.",
+   "It was not canceled. FBLA was one of only a few CTSOs to hold it virtually."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i031",
+  "level": "hard",
+  "topic": "FBLA History",
+  "q": "By the end of 1942, how many chapters had been added after the first chapters were chartered?",
+  "options": [
+   "39",
+   "10",
+   "3",
+   "200"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. By the end of 1942, 39 chapters were added.",
+   "Ten is the number of state chapters within three years after 1947.",
+   "More than three chapters were added in 1942.",
+   "That is far more than were added in the first year."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i033",
+  "level": "easy",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "What is FBLA's mission?",
+  "options": [
+   "FBLA inspires and prepares students to become community-minded business leaders in a global society through relevant career preparation and leadership experiences.",
+   "FBLA helps students get jobs right after high school.",
+   "FBLA trains students to become accountants and bankers.",
+   "FBLA organizes business competitions for high school students."
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is FBLA's official mission statement.",
+   "Career preparation is part of the mission, but this is not the mission statement.",
+   "FBLA covers all of business, not only accounting and banking.",
+   "Competitions are one program, but the mission is broader and covers middle school and college too."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i039",
+  "level": "easy",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Complete the first FBLA goal: \"Develop competent, aggressive business ___.\"",
+  "options": [
+   "leadership",
+   "careers",
+   "skills",
+   "owners"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. \"Develop competent, aggressive business leadership.\"",
+   "The goal says leadership, not careers.",
+   "The goal says leadership, not skills.",
+   "The goal says leadership, not owners."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i042",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Complete this FBLA goal: \"Strengthen the confidence of students in themselves and their ___.\"",
+  "options": [
+   "work",
+   "schools",
+   "future",
+   "community"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. \"Strengthen the confidence of students in themselves and their work.\"",
+   "The goal says work.",
+   "The goal says work.",
+   "The goal says work."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i043",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Complete this FBLA goal: \"Create more interest in and understanding of American business ___.\"",
+  "options": [
+   "enterprise",
+   "leaders",
+   "education",
+   "history"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. \"Create more interest in and understanding of American business enterprise.\"",
+   "The goal says enterprise.",
+   "The goal says enterprise.",
+   "The goal says enterprise."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i045",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Complete this FBLA goal: \"Facilitate the transition from school to ___.\"",
+  "options": [
+   "work",
+   "college",
+   "adulthood",
+   "business"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. \"Facilitate the transition from school to work.\"",
+   "The goal says work.",
+   "The goal says work.",
+   "The goal says work."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i046",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Complete this FBLA goal: \"Develop character, prepare for useful citizenship, and foster ___.\"",
+  "options": [
+   "patriotism",
+   "teamwork",
+   "leadership",
+   "competition"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. \"Develop character, prepare for useful citizenship, and foster patriotism.\"",
+   "The goal says patriotism.",
+   "The goal says patriotism.",
+   "The goal says patriotism."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i047",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Which FBLA goal is about career planning?",
+  "options": [
+   "Assist students in the establishment of occupational goals",
+   "Encourage and practice efficient money management",
+   "Encourage scholarship and promote school loyalty",
+   "Develop character, prepare for useful citizenship, and foster patriotism"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This goal helps students set career goals.",
+   "This goal is about money, not careers.",
+   "This goal is about academics and school.",
+   "This goal is about citizenship."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i051",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Which line is part of the FBLA Creed?",
+  "options": [
+   "I believe every person has the right to earn a living at a useful occupation.",
+   "I solemnly promise to support the mission of FBLA.",
+   "I commit to establishing and nurturing relationships based on trust.",
+   "Encourage members in the development of individual projects."
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is one of the Creed's statements.",
+   "That is from the Pledge.",
+   "That is from the Code of Ethics.",
+   "That is one of the goals."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i052",
+  "level": "medium",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Which document begins with the words \"I commit to\"?",
+  "options": [
+   "The Code of Ethics",
+   "The Creed",
+   "The Pledge",
+   "The Honor Code"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Code of Ethics lists eight commitments.",
+   "The Creed begins \"I believe.\"",
+   "The Pledge begins \"I solemnly promise.\"",
+   "The Honor Code is a set of competition rules, not \"I commit to\" statements."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i055",
+  "level": "hard",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "According to the Creed, the future depends on mutual understanding and cooperation among which groups?",
+  "options": [
+   "Business, industry, labor, religious, family, and educational institutions, and people around the world",
+   "Students, teachers, and parents only",
+   "Local, state, and national chapters",
+   "Government and big business only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Creed lists all of these groups.",
+   "The Creed names a much wider list of groups.",
+   "Those are FBLA's chapter levels, not the groups in the Creed.",
+   "The Creed names many more groups."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i058",
+  "level": "hard",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "Which goal encourages members to complete projects that improve home, business, and community?",
+  "options": [
+   "Encourage members in the development of individual projects that contribute to the improvement of home, business, and community",
+   "Develop competent, aggressive business leadership",
+   "Create more interest in and understanding of American business enterprise",
+   "Assist students in the establishment of occupational goals"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is the fourth goal.",
+   "This goal is about leadership.",
+   "This goal is about understanding business.",
+   "This goal is about careers."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i060",
+  "level": "hard",
+  "topic": "FBLA Pledge, Mission, Goals, Creed",
+  "q": "According to the Code of Ethics, members promote a culture of respect through which three things?",
+  "options": [
+   "Dress, behavior, and communication",
+   "Grades, attendance, and service",
+   "Competition, leadership, and service",
+   "Voting, dues, and elections"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Members positively represent themselves, their school, and their future profession.",
+   "The Code of Ethics says dress, behavior, and communication.",
+   "The Code of Ethics says dress, behavior, and communication.",
+   "The Code of Ethics says dress, behavior, and communication."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i069",
+  "level": "easy",
+  "topic": "FBLA Structure",
+  "q": "What type of tax-exempt organization is FBLA?",
+  "options": [
+   "A 501(c)(3) not-for-profit corporation",
+   "A for-profit company",
+   "A government agency",
+   "A political action committee"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA has been an independent 501(c)(3) since 1969.",
+   "FBLA is a nonprofit.",
+   "FBLA is an independent nonprofit, not a government agency.",
+   "FBLA is an educational nonprofit."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i071",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "How many national officer positions represent FBLA High School members?",
+  "options": [
+   "Eight",
+   "Five",
+   "Six",
+   "Ten"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. President, Secretary, Treasurer, Parliamentarian, and four Regional Vice Presidents.",
+   "There are eight national high school offices.",
+   "Six is the number of FBLA Collegiate national offices.",
+   "There are eight national high school offices."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i072",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Which four regions do FBLA High School's Regional Vice Presidents represent?",
+  "options": [
+   "Eastern, Central, Southern, and Western",
+   "Northern, Southern, Eastern, and Western",
+   "Atlantic, Pacific, Midwest, and Gulf",
+   "New England, Midwest, Southwest, and Northwest"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA lists these four regions for its high school national officers.",
+   "There is no Northern Region.",
+   "These are not FBLA's region names.",
+   "These are not FBLA's region names."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i073",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Which FBLA High School national officer is appointed rather than elected?",
+  "options": [
+   "National Parliamentarian",
+   "National President",
+   "National Secretary",
+   "National Treasurer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The bylaws make the National Parliamentarian an appointed office.",
+   "The National President is elected.",
+   "The National Secretary is elected.",
+   "The National Treasurer is elected."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i074",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "How many national officer positions represent FBLA Collegiate members?",
+  "options": [
+   "Six",
+   "Eight",
+   "Four",
+   "Nine"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. President, Executive Vice President, and VPs of Communication, Membership, Development, and Operations.",
+   "Eight is the number of high school national offices.",
+   "There are six collegiate national offices.",
+   "There are six collegiate national offices."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i075",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Which of these is an FBLA Collegiate national office?",
+  "options": [
+   "Vice President of Development",
+   "Southern Region Vice President",
+   "National Parliamentarian",
+   "National Historian"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Collegiate offices include VPs of Communication, Membership, Development, and Operations.",
+   "Regional vice presidents are high school offices.",
+   "The National Parliamentarian is a high school office.",
+   "There is no national historian office."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i077",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Which student officers sit on FBLA's Board of Directors as voting members?",
+  "options": [
+   "The High School and Collegiate division presidents",
+   "All eight high school national officers",
+   "The state presidents",
+   "No students serve on the board"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Both division presidents are voting board members for one-year terms.",
+   "Only the division presidents serve on the board.",
+   "State presidents do not serve on the national board.",
+   "The two division presidents are voting members."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i078",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "What is the largest number of voting members FBLA's Board of Directors can have?",
+  "options": [
+   "18",
+   "9",
+   "12",
+   "50"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The corporate bylaws allow no more than eighteen voting members.",
+   "The limit is 18.",
+   "The limit is 18.",
+   "The limit is 18."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i079",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Who leads a local FBLA chapter as its adult adviser?",
+  "options": [
+   "A faculty member who believes in the mission and goals of FBLA",
+   "The state chair",
+   "A parent volunteer",
+   "The national president"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The bylaws require each local chapter to have a faculty adviser.",
+   "The state chair leads the state chapter.",
+   "The bylaws require a faculty member.",
+   "The national president is a student officer."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i081",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "FBLA, Inc. is incorporated under the laws of which jurisdiction?",
+  "options": [
+   "The District of Columbia",
+   "Virginia",
+   "Tennessee",
+   "New York"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA's corporate seal reads \"Corporate Seal, Washington, DC.\"",
+   "FBLA is headquartered in Virginia but incorporated in D.C.",
+   "Tennessee had the first chapter.",
+   "New York is where the idea started."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i082",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Which group makes up the FBLA Executive Committee?",
+  "options": [
+   "The chair, chair-elect, immediate past chair, secretary, and treasurer, with the President & CEO as non-voting",
+   "The eight high school national officers",
+   "All state chairs",
+   "The division presidents only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It can act for FBLA between board meetings.",
+   "They form the National Executive Council, not the Executive Committee.",
+   "State chairs do not form the Executive Committee.",
+   "The division presidents sit on the board, not the Executive Committee."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i083",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "How long do at-large members of FBLA's Board of Directors serve?",
+  "options": [
+   "Three-year terms",
+   "One-year terms",
+   "Two-year terms",
+   "Lifetime appointments"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. At-large directors serve three years, up to two terms in a row.",
+   "Division presidents serve one-year terms, not at-large directors.",
+   "At-large directors serve three years.",
+   "Board terms are limited."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i084",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who chairs the FBLA High School National Executive Council?",
+  "options": [
+   "The National President",
+   "The President & CEO",
+   "The Chair of the Board",
+   "The National Parliamentarian"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The national president chairs the council and presides over its meetings.",
+   "The CEO is an ex-officio, non-voting member.",
+   "The board chair is an ex-officio, non-voting member.",
+   "The parliamentarian advises the president."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i085",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "If the office of High School National President becomes vacant, who becomes president?",
+  "options": [
+   "The vice president from the president's region",
+   "The National Secretary",
+   "The President & CEO appoints anyone",
+   "A new election is held right away"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. That regional vice president automatically becomes president.",
+   "The bylaws give the office to the vice president from the president's region.",
+   "The bylaws name the regional vice president.",
+   "The regional vice president takes over automatically."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i086",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "As of the 2026-2027 school year, who is the FBLA High School National President?",
+  "options": [
+   "Joe Lewis IV",
+   "Brianna Le",
+   "Jennifer Woods",
+   "Duke Di Stefano"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Joe Lewis IV of Winnfield Senior High School, Louisiana, also sits on the Board of Directors.",
+   "Brianna Le is the Collegiate National President.",
+   "Jennifer Woods is FBLA's President & CEO.",
+   "Duke Di Stefano chairs the Board of Directors."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i087",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "As of 2026-2027, who chairs the FBLA national Board of Directors?",
+  "options": [
+   "Duke Di Stefano",
+   "Jennifer Woods",
+   "Michael Hecht",
+   "Joe Lewis IV"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Michael Hecht is chair-elect and Jan Imhoff is past chair.",
+   "Jennifer Woods is President & CEO.",
+   "Michael Hecht is chair-elect.",
+   "Joe Lewis IV is High School National President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i088",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Which body adopts operating policies for the FBLA High School Division by a three-fourths vote, subject to board approval?",
+  "options": [
+   "The National Executive Council",
+   "The state committees",
+   "The officer screening committee",
+   "The voting delegates"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Its policies need a three-fourths vote and board approval.",
+   "State committees do not set division policy.",
+   "That committee approves officer candidates.",
+   "Delegates vote at the NLC but don't adopt operating policies."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i089",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Which committee reviews applicants and approves candidates for national office?",
+  "options": [
+   "The officer screening committee",
+   "The Governance Committee",
+   "The Executive Committee",
+   "The nominating delegates"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is made up of national officers and board members.",
+   "The Governance Committee reviews bylaw amendments.",
+   "The Executive Committee acts for the board between meetings.",
+   "There is no such committee."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i093",
+  "level": "easy",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "What is the official name of the high school division in the bylaws?",
+  "options": [
+   "Future Business Leaders of America High School Division",
+   "Future Business Leaders of America-Phi Beta Lambda",
+   "FBLA Secondary Division",
+   "FBLA-Middle Level"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It may also be called \"FBLA High School Division.\"",
+   "That was the old name of the whole organization.",
+   "This is not the bylaws name.",
+   "That was the old middle school division name."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i097",
+  "level": "medium",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "Which statement about Honorary Life Members is true?",
+  "options": [
+   "They do not vote, hold office, or pay dues",
+   "They pay double dues",
+   "They can serve as national officers",
+   "They must be current students"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They are honored for helping business education or giving outstanding service to FBLA.",
+   "They are not required to pay dues.",
+   "They cannot hold office.",
+   "They are usually adults who support FBLA."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i099",
+  "level": "medium",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "A local chapter has 75 members. How many local voting delegates may it send to the NLC?",
+  "options": [
+   "Three",
+   "Two",
+   "Four",
+   "One"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Chapters with 50 to 100 members get three voting delegates.",
+   "Two is for chapters under 50 members.",
+   "Four is for chapters over 100 members.",
+   "The minimum is two."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i105",
+  "level": "medium",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "Which duty belongs to the national regional vice presidents?",
+  "options": [
+   "Preside at regional meetings at the NLC",
+   "Keep the minutes of the NLC",
+   "Present the annual financial report",
+   "Appoint the national parliamentarian"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They also help plan regional leadership conferences.",
+   "That is the national secretary's job.",
+   "That is the national treasurer's job.",
+   "That is the national president's job."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i106",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "According to the bylaws, by what date must proposed amendments to the High School Division bylaws be submitted to the President & CEO?",
+  "options": [
+   "April 1",
+   "March 1",
+   "May 15",
+   "July 31"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They go to the Governance Committee by April 15 and approved amendments are sent to states by May 15.",
+   "March 1 is the membership dues deadline for NLC eligibility.",
+   "May 15 is when states are sent approved amendments.",
+   "July 31 is the end of FBLA's fiscal year."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i107",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "When were the FBLA High School Division bylaws first adopted?",
+  "options": [
+   "July 1, 1969",
+   "February 3, 1942",
+   "June 26, 2023",
+   "January 1, 1994"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They were adopted the year FBLA became independent and were last amended June 26, 2023.",
+   "That is when the first chapter was chartered.",
+   "That is the most recent amendment, not the adoption date.",
+   "1994 is when the middle school division formed."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i109",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "Who may use official FBLA emblems and insignia?",
+  "options": [
+   "Only members in good standing",
+   "Anyone who buys them",
+   "Only national officers",
+   "Only advisers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Emblems must be uniform across local and state chapters.",
+   "Only members in good standing may use them.",
+   "All members in good standing may use them.",
+   "All members in good standing may use them."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i110",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "What vote does the National Executive Council need to adopt business by email?",
+  "options": [
+   "Three-fourths of members eligible to vote",
+   "A simple majority",
+   "Two-thirds",
+   "Unanimous"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The action is recorded in the minutes of the next regular meeting.",
+   "Email actions of the council require three-fourths.",
+   "Email actions of the council require three-fourths.",
+   "Email actions of the council require three-fourths."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i111",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "How are FBLA's corporate bylaws amended?",
+  "options": [
+   "30 days' notice to the board and a two-thirds vote of the directors in office",
+   "A two-thirds vote of state delegates at the NLC",
+   "A majority vote of all members",
+   "The President & CEO alone"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is in Article XII of the corporate bylaws.",
+   "That is how the High School Division bylaws are amended.",
+   "The corporate bylaws are amended by the board.",
+   "The board must vote."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i112",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "How many consecutive terms may an at-large member of FBLA's Board of Directors serve?",
+  "options": [
+   "Two consecutive three-year terms",
+   "One term only",
+   "Three consecutive terms",
+   "Unlimited terms"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They then must wait three years before serving again.",
+   "At-large directors may serve two consecutive terms.",
+   "The limit is two consecutive terms.",
+   "Terms are limited to two in a row."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i113",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "Local voting delegates at the NLC vote on matters that come before which meetings?",
+  "options": [
+   "Regional meetings",
+   "The general session",
+   "Board of Directors meetings",
+   "Competitive events"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. State voting delegates vote on matters before the general session.",
+   "That is for state voting delegates.",
+   "Delegates do not vote at board meetings.",
+   "Delegates do not vote on competitions."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i114",
+  "level": "hard",
+  "topic": "FBLA Corporate & Division Bylaws",
+  "q": "By how many days before the NLC must voting delegate names be submitted to the national office?",
+  "options": [
+   "No later than 20 days before",
+   "5 days before",
+   "60 days before",
+   "On arrival at the conference"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Advisers must certify them and submit them at least 20 days prior.",
+   "The bylaws say 20 days.",
+   "The bylaws say 20 days.",
+   "The bylaws say 20 days before."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i115",
+  "level": "easy",
+  "topic": "FBLA Dress Code",
+  "q": "Why does FBLA have a dress code?",
+  "options": [
+   "To uphold the professional image of the association and prepare students for the business world",
+   "To make all members look the same",
+   "To sell FBLA merchandise",
+   "To keep students warm at conferences"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is the stated purpose of the dress code.",
+   "The purpose is professionalism, not uniformity.",
+   "The dress code does not require FBLA merchandise.",
+   "The purpose is a professional image."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i116",
+  "level": "easy",
+  "topic": "FBLA Dress Code",
+  "q": "Which item is NOT allowed in any FBLA conference area?",
+  "options": [
+   "Denim jeans",
+   "A blazer",
+   "Khakis",
+   "A tie"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Denim and flannel clothing are prohibited in all conference areas.",
+   "Blazers are part of business professional attire.",
+   "Khakis are allowed as dress pants.",
+   "Neckwear such as a tie or scarf is part of business professional attire."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i117",
+  "level": "easy",
+  "topic": "FBLA Dress Code",
+  "q": "Which footwear meets the FBLA dress code?",
+  "options": [
+   "Dress shoes or dress boots",
+   "Athletic shoes",
+   "Flip flops",
+   "Hiking boots"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Every acceptable outfit lists dress shoes or dress boots.",
+   "Athletic shoes are unacceptable.",
+   "Flip flops and casual sandals are unacceptable.",
+   "Hiking boots are unacceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i118",
+  "level": "easy",
+  "topic": "FBLA Dress Code",
+  "q": "The current FBLA dress code is described as what?",
+  "options": [
+   "Gender neutral",
+   "Separate for boys and girls",
+   "Optional",
+   "Only for competitors"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The dress code says it is gender neutral.",
+   "The dress code is gender neutral.",
+   "Professional attire is required at conference activities.",
+   "It applies to all attendees: students, advisers, and guests."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i119",
+  "level": "easy",
+  "topic": "FBLA Dress Code",
+  "q": "Which item is considered part of the dress code and must be worn at all conference functions?",
+  "options": [
+   "The conference name badge",
+   "An FBLA lapel pin",
+   "A blue and gold tie",
+   "A school sweatshirt"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Badges must be worn at conference functions but not outside the conference area.",
+   "The dress code names the conference badge.",
+   "Ties are optional neckwear; the badge is required.",
+   "Sweatshirts are not business attire."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i120",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "Which outfit is listed as \"Business Suit\" in the FBLA dress code?",
+  "options": [
+   "Suit pants and jacket, blouse or collared dress shirt, neckwear, and dress shoes or boots",
+   "Polo shirt, khakis, and dress shoes",
+   "A business dress and dress shoes",
+   "Suit jacket, jeans, and athletic shoes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is the Business Suit option.",
+   "That is business casual.",
+   "That is the Dress option.",
+   "Jeans and athletic shoes are unacceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i121",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "Which top is allowed with business casual but NOT listed for business professional?",
+  "options": [
+   "A polo shirt",
+   "A blouse",
+   "A collared dress shirt",
+   "A blazer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Polo shirts appear only under business casual.",
+   "Blouses are listed for both.",
+   "Collared dress shirts are listed for both.",
+   "Blazers are a business professional item."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i122",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "When is business casual attire allowed at FBLA conferences?",
+  "options": [
+   "Only during sessions specifically noted in conference materials",
+   "Any time after 5 p.m.",
+   "During all competitive events",
+   "Never"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Business professional is required unless materials say otherwise.",
+   "Business casual is only for specifically noted sessions.",
+   "Competitive events require business professional unless noted.",
+   "It is allowed when conference materials say so."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i123",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "How long may a skirt or dress be to meet the FBLA dress code?",
+  "options": [
+   "No more than 1 inch above the knee",
+   "No more than 4 inches above the knee",
+   "Any length",
+   "It must reach the ankle"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Mini or short skirts more than 1 inch above the knee are unacceptable.",
+   "The limit is 1 inch.",
+   "Short skirts and dresses are restricted.",
+   "Skirts may be up to 1 inch above the knee."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i124",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "Which of these is listed as unacceptable in the FBLA dress code?",
+  "options": [
+   "Leggings or graphically designed hosiery or tights",
+   "A business dress",
+   "A scarf",
+   "Dress boots"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. These are on the unacceptable list.",
+   "A business dress is acceptable.",
+   "Neckwear such as a scarf is acceptable.",
+   "Dress boots are acceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i125",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "What penalty can a competitor receive for not following the dress code at a competitive event?",
+  "options": [
+   "Five penalty points",
+   "Disqualification on the first offense",
+   "Ten penalty points",
+   "A warning only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. A five-point penalty is given for dress code violations or arriving late.",
+   "The penalty is five points.",
+   "The penalty is five points.",
+   "The penalty is five points."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i126",
+  "level": "medium",
+  "topic": "FBLA Dress Code",
+  "q": "Who should a member ask if they're unsure whether an outfit meets the dress code?",
+  "options": [
+   "Their local adviser, state leader, or conference staff",
+   "Another competitor",
+   "The hotel front desk",
+   "Nobody, just wear what you like"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The dress code tells members to ask these people.",
+   "The dress code names the adviser, state leader, or conference staff.",
+   "The dress code names the adviser, state leader, or conference staff.",
+   "Members should ask when unsure."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i127",
+  "level": "hard",
+  "topic": "FBLA Dress Code",
+  "q": "Under the \"Blazer\" option of business professional attire, which combination is acceptable?",
+  "options": [
+   "Dress pants, khakis, dress, or skirt with a blazer, blouse or collared shirt, neckwear, and dress shoes",
+   "Jeans with a blazer and dress shoes",
+   "A blazer over a graphic T-shirt",
+   "A blazer with shorts"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. That is the Blazer option.",
+   "Denim is unacceptable.",
+   "Graphically printed clothing is unacceptable.",
+   "Shorts are unacceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i128",
+  "level": "hard",
+  "topic": "FBLA Dress Code",
+  "q": "Which \"Other Professional\" outfit meets the dress code?",
+  "options": [
+   "Dress pants or skirt, blouse or collared dress shirt, neckwear, and dress shoes or boots",
+   "Dress pants and a polo shirt",
+   "A flannel shirt and dress pants",
+   "A tank top with a skirt"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. That is the Other Professional option, with no jacket required.",
+   "That is business casual.",
+   "Flannel is unacceptable.",
+   "Tank tops are unacceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i129",
+  "level": "hard",
+  "topic": "FBLA Dress Code",
+  "q": "How should an adviser request a dress code exception, such as for religious or medical reasons?",
+  "options": [
+   "Indicate it on the special accommodation part of the registration form",
+   "Tell the judge at the start of the event",
+   "No exceptions are ever allowed",
+   "Email the national president"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Requests after registration closes must be in writing.",
+   "Exceptions are requested through registration.",
+   "FBLA works with advisers case by case.",
+   "Exceptions are requested through registration."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i130",
+  "level": "hard",
+  "topic": "FBLA Dress Code",
+  "q": "Which of these is NOT on the dress code's list of unacceptable items?",
+  "options": [
+   "Khaki or chino-style pants",
+   "Hats",
+   "Industrial work shoes",
+   "Swimwear"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Khakis are acceptable in both business professional and business casual.",
+   "Hats are unacceptable.",
+   "Industrial work shoes are unacceptable.",
+   "Swimwear is unacceptable."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i133",
+  "level": "easy",
+  "topic": "FBLA Programs",
+  "q": "What is Lead4Change?",
+  "options": [
+   "A free leadership program for grades 6-12 that teaches leadership through team service projects",
+   "A paid summer camp",
+   "A competitive event at the NLC",
+   "FBLA's magazine"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Teams can win grant money for their projects.",
+   "Lead4Change is free and runs during the school year.",
+   "It is a partner program, not an official competitive event.",
+   "FBLA's magazine is Tomorrow's Business Leader."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i134",
+  "level": "easy",
+  "topic": "FBLA Programs",
+  "q": "What is the FBLA High School Champion Chapter program?",
+  "options": [
+   "Membership recruitment and engagement challenges that earn chapters national recognition",
+   "A competitive event for chapter presidents",
+   "A fundraiser for the national center",
+   "An award for the chapter with the most NLC winners"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Chapters earn ribbons, banners, and digital certificates based on points.",
+   "It is a chapter recognition program, not a competitive event.",
+   "It is about recruitment and engagement.",
+   "It is based on points for recruitment and engagement challenges."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i138",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "Which BAA level focuses on building foundational leadership skills and exploring personal leadership styles?",
+  "options": [
+   "Leader Award",
+   "Contributor Award",
+   "Advocate Award",
+   "Capstone Award"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Leader Award is Level 2, about 4-6 hours.",
+   "Contributor is about the basics of FBLA.",
+   "Advocate is about essential business concepts.",
+   "Capstone is a real-world project."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i140",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "What is the Stock Market Game?",
+  "options": [
+   "A partner program where students manage a simulated investment portfolio",
+   "FBLA's official accounting test",
+   "A board game sold at the NLC",
+   "A fundraiser where chapters buy real stocks"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is one of FBLA's partner programs.",
+   "Accounting is a separate competitive event.",
+   "It is an online simulation.",
+   "Students invest virtual money."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i141",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "What is the Industry Connect Webinar Series?",
+  "options": [
+   "Webinars where industry leaders share insights on career topics like leadership and personal branding",
+   "A competitive event for computer networking",
+   "FBLA's officer election process",
+   "A paid online course"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is one of FBLA's education programs.",
+   "Networking Infrastructures is the competitive event.",
+   "Elections follow board-approved policies.",
+   "It is a member webinar series."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i142",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "How does the LifeSmarts FBLA Challenge work?",
+  "options": [
+   "Teams of two FBLA members in grades 9-12 take online quizzes to qualify for the NLC",
+   "Teams of five compete at state conferences",
+   "Individuals write an essay about consumer rights",
+   "Only middle school students can compete"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The national champion is crowned at the NLC.",
+   "FBLA teams have two members and there are no state rounds.",
+   "It is a team quiz competition.",
+   "It is for dues-paying members in grades 9-12."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i143",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "Which organization runs LifeSmarts with FBLA?",
+  "options": [
+   "The National Consumers League",
+   "The Stock Market Game",
+   "The National Business Education Association",
+   "The U.S. Army"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. LifeSmarts is a program of the National Consumers League.",
+   "That is a different partner program.",
+   "NBEA was FBLA's early sponsor.",
+   "The Army is an FBLA partner but doesn't run LifeSmarts."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i144",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "What is Explore.Act.Tell., one of the programs listed by FBLA?",
+  "options": [
+   "A student-powered service program connected to the Nourishing Neighbors effort",
+   "A public speaking competitive event",
+   "FBLA's membership recruitment challenge",
+   "A test-prep app for objective tests"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Students explore a community need, act on it, and tell their story.",
+   "Public Speaking is a separate competitive event.",
+   "That is the Champion Chapter program.",
+   "It is a service program."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i145",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "Up to how much money can a Lead4Change student team earn for their school?",
+  "options": [
+   "Up to $10,000",
+   "Up to $100",
+   "Up to $1 million",
+   "Nothing, it is volunteer only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Lead4Change Challenge projects can win grants for schools.",
+   "The top award is much larger.",
+   "The top award is up to $10,000.",
+   "Teams can win grant money."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i146",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "What does the Hollis and Kitty Guy Gold Seal Chapter of Merit Award recognize?",
+  "options": [
+   "Outstanding local chapters active in projects and programs tied to FBLA's goals",
+   "The best individual competitor at the NLC",
+   "An adviser with 20 years of service",
+   "The largest chapter at NFLC"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Chapters must be nominated by the state leader and have paid dues by March 1.",
+   "It is a chapter award.",
+   "That is the Adviser Wall of Fame.",
+   "That is a separate award."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i147",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "How many years of service does the FBLA Adviser Wall of Fame require?",
+  "options": [
+   "At least 20 years",
+   "At least 5 years",
+   "At least 10 years",
+   "At least 50 years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Nominees must also show impact and service to FBLA and its members.",
+   "The minimum is 20 years.",
+   "The minimum is 20 years.",
+   "The minimum is 20 years."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i148",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "How many participants can each state enter for the Who's Who award at the NLC?",
+  "options": [
+   "One",
+   "Two",
+   "Five",
+   "Unlimited"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It honors members with outstanding contributions at local, state, and national levels.",
+   "Each state may enter one.",
+   "Each state may enter one.",
+   "Each state may enter one."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i149",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "Each state division can nominate one person for which award recognizing a businessperson at the NLC?",
+  "options": [
+   "Businessperson of the Year",
+   "Who's Who",
+   "Outstanding Local Adviser",
+   "Honorary Life Member"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Each division from each state can nominate one businessperson.",
+   "Who's Who honors members.",
+   "That honors an adviser.",
+   "That is a membership class, not this award."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i150",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "What is the Advocate Award in the BAA program?",
+  "options": [
+   "Level 3, about 8-10 hours, focused on essential business concepts for career goals",
+   "Level 1, about 1-2 hours, covering FBLA basics",
+   "Level 4, an 80+ hour project",
+   "An award for advisers who lobby Congress"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct.",
+   "That is the Contributor Award.",
+   "That is the Capstone Award.",
+   "Advocate is a member BAA level."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i153",
+  "level": "medium",
+  "topic": "FBLA Publications",
+  "q": "Which of these does Tomorrow's Business Leader typically include?",
+  "options": [
+   "Chapter highlights, an alumni spotlight, and articles from business leaders",
+   "Competitive event test answers",
+   "Members' grades",
+   "Only advertisements"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It also has updates on events and programs.",
+   "Test materials are confidential.",
+   "It doesn't publish grades.",
+   "It is full of news and features."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i154",
+  "level": "medium",
+  "topic": "FBLA Publications",
+  "q": "Which national high school officer is responsible for promoting quality articles for national publications?",
+  "options": [
+   "National Secretary",
+   "National Treasurer",
+   "National Parliamentarian",
+   "Regional Vice President"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The bylaws ask the secretary to work with state officers on articles for national publications.",
+   "The treasurer handles financial reporting.",
+   "The parliamentarian focuses on parliamentary knowledge.",
+   "Regional VPs help plan regional conferences."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i155",
+  "level": "medium",
+  "topic": "FBLA Publications",
+  "q": "Where can members find FBLA's official logos and brand guidelines?",
+  "options": [
+   "The Brand Center on fbla.org",
+   "The Honor Code",
+   "Tomorrow's Business Leader",
+   "The Code of Conduct"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Brand Center is listed under FBLA's media resources.",
+   "The Honor Code covers competition integrity.",
+   "The magazine shares news, not brand files.",
+   "The Code of Conduct covers behavior."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i156",
+  "level": "medium",
+  "topic": "FBLA Publications",
+  "q": "Where does FBLA post official news releases?",
+  "options": [
+   "The FBLA Newsroom",
+   "The Dress Code page",
+   "The bylaws",
+   "CONNECT test center"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Newsroom is listed with Tomorrow's Business Leader and the Brand Center under media.",
+   "That page covers attire.",
+   "Bylaws are rules, not news.",
+   "That is where sample tests live."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i157",
+  "level": "hard",
+  "topic": "FBLA Publications",
+  "q": "Which publication resource lets chapters share their NLC results with local media?",
+  "options": [
+   "A press release template from FBLA",
+   "The Honor Code",
+   "The corporate bylaws",
+   "The W-9 form"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA posts a press release template along with the national top ten list.",
+   "The Honor Code covers competition integrity.",
+   "The bylaws are governance rules.",
+   "The W-9 is a tax form."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i158",
+  "level": "hard",
+  "topic": "FBLA Publications",
+  "q": "Tomorrow's Business Leader often publishes special issues around which event?",
+  "options": [
+   "The National Leadership Conference",
+   "The Super Bowl",
+   "Tax Day",
+   "Election Day"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. There are NLC special and NLC wrap-up issues.",
+   "Issues focus on FBLA events.",
+   "Issues focus on FBLA events.",
+   "Issues focus on FBLA events."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i159",
+  "level": "easy",
+  "topic": "FBLA Deadlines",
+  "q": "By what date must FBLA national membership dues be paid for a member to be eligible to compete at the NLC?",
+  "options": [
+   "March 1",
+   "January 1",
+   "May 1",
+   "June 30"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Dues must be paid by 11:59 p.m. Eastern Time on March 1 of the current school year.",
+   "The deadline is March 1.",
+   "May 1 is the BAA completion deadline for NLC recognition.",
+   "The deadline is March 1."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i160",
+  "level": "easy",
+  "topic": "FBLA Deadlines",
+  "q": "When does FBLA's membership year begin?",
+  "options": [
+   "August 1",
+   "January 1",
+   "September 1",
+   "March 1"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The membership year runs August 1 through July 31.",
+   "The membership year starts August 1.",
+   "The membership year starts August 1.",
+   "March 1 is the NLC dues deadline."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i161",
+  "level": "medium",
+  "topic": "FBLA Deadlines",
+  "q": "At what time of day is the March 1 national dues deadline?",
+  "options": [
+   "11:59 p.m. Eastern Time",
+   "5:00 p.m. Pacific Time",
+   "12:00 noon Eastern Time",
+   "Midnight in the member's local time"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Dues must be paid to the division by 11:59 p.m. ET on March 1.",
+   "The deadline is 11:59 p.m. Eastern.",
+   "The deadline is 11:59 p.m. Eastern.",
+   "The deadline is 11:59 p.m. Eastern."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i162",
+  "level": "medium",
+  "topic": "FBLA Deadlines",
+  "q": "What is the deadline to complete BAAs for recognition at the 2027 National Leadership Conference?",
+  "options": [
+   "May 1, 2027",
+   "March 1, 2027",
+   "April 1, 2027",
+   "June 23, 2027"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. State recognition deadlines are set by each state leader.",
+   "March 1 is the dues deadline.",
+   "April 1 is the bylaws amendment deadline.",
+   "That is when the 2027 NLC begins."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i163",
+  "level": "medium",
+  "topic": "FBLA Deadlines",
+  "q": "For the Gold Seal Chapter of Merit Award and Who's Who, by what date must the chapter be on record as having paid dues?",
+  "options": [
+   "March 1 of the current program year",
+   "November 1",
+   "July 31",
+   "The day of the NLC"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Many national recognitions use the March 1 dues deadline.",
+   "The deadline is March 1.",
+   "The deadline is March 1.",
+   "The deadline is March 1."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i164",
+  "level": "medium",
+  "topic": "FBLA Deadlines",
+  "q": "When does FBLA's fiscal year end?",
+  "options": [
+   "July 31",
+   "December 31",
+   "June 30",
+   "March 1"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The fiscal year runs August 1 through July 31.",
+   "FBLA does not use the calendar year.",
+   "The fiscal year ends July 31.",
+   "March 1 is the dues deadline."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i165",
+  "level": "medium",
+  "topic": "FBLA Deadlines",
+  "q": "When is FBLA Week in 2027?",
+  "options": [
+   "February 7-13, 2027",
+   "November 5-7, 2027",
+   "June 23-26, 2027",
+   "May 1-7, 2027"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA Week is held during National Career and Technical Education Month in February.",
+   "November 5-7 were the dates of the 2026 National Fall Leadership Conference.",
+   "That is the 2027 NLC.",
+   "FBLA Week is in February."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i166",
+  "level": "hard",
+  "topic": "FBLA Deadlines",
+  "q": "When must accommodation requests under the Americans with Disabilities Act be submitted for competitive events?",
+  "options": [
+   "Through the conference registration system by the official registration deadline",
+   "On the day of the event, to the judge",
+   "Any time before results are announced",
+   "Accommodations are not available"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Additional documentation may be required.",
+   "Requests must be made during registration.",
+   "Requests must be made by the registration deadline.",
+   "FBLA provides reasonable accommodations."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i167",
+  "level": "hard",
+  "topic": "FBLA Deadlines",
+  "q": "When are scores and rating sheets from the NLC available to chapter advisers?",
+  "options": [
+   "By August 1, in Blue Panda",
+   "Immediately during the awards session",
+   "Never",
+   "December 31"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA posts them for advisers after the conference.",
+   "Results are announced, but rating sheets come later.",
+   "Advisers can access them.",
+   "They are available by August 1."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i168",
+  "level": "hard",
+  "topic": "FBLA Deadlines",
+  "q": "When does a new FBLA High School division president's term on the Board of Directors begin?",
+  "options": [
+   "August 1 following the election",
+   "Immediately at the end of the NLC",
+   "January 1",
+   "March 1"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The term ends July 31.",
+   "Their national officer term starts at the end of the NLC, but board service starts August 1.",
+   "Board service starts August 1.",
+   "Board service starts August 1."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i169",
+  "level": "hard",
+  "topic": "FBLA Deadlines",
+  "q": "Registration for the 2026 National Fall Leadership Conference closed on what date, or when capacity was reached?",
+  "options": [
+   "October 7",
+   "March 1",
+   "May 1",
+   "November 5"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Registration closed October 7 or at capacity, whichever came first.",
+   "March 1 is the dues deadline.",
+   "May 1 is the BAA deadline.",
+   "November 5 was the first day of the conference."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i170",
+  "level": "easy",
+  "topic": "FBLA High School Competitive Events",
+  "q": "What is another name FBLA uses for its competitive events program?",
+  "options": [
+   "The National Awards Program",
+   "The Business Achievement Awards",
+   "The Champion Chapter program",
+   "The Honor Code"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It recognizes and rewards excellence in business and career-related areas.",
+   "The BAA is a separate recognition program.",
+   "That is a membership program.",
+   "The Honor Code is a set of integrity rules."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i173",
+  "level": "easy",
+  "topic": "FBLA High School Competitive Events",
+  "q": "How many points are deducted for a wrong answer on an FBLA objective test?",
+  "options": [
+   "None",
+   "One point",
+   "Half a point",
+   "Two points"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Each correct answer is worth one point and no points are deducted for wrong answers, so never leave a question blank.",
+   "No points are deducted.",
+   "No points are deducted.",
+   "No points are deducted."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i180",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "If two competitors are still tied after both sets of pre-selected tiebreaker questions, who ranks higher?",
+  "options": [
+   "The one who completed the test in the shortest time",
+   "The older competitor",
+   "The one from the larger chapter",
+   "They share the place"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Speed is the final tiebreaker.",
+   "Age is not a tiebreaker.",
+   "Chapter size is not a tiebreaker.",
+   "The shortest time decides it."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i181",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "What must a competitor bring to an online objective test at the NLC?",
+  "options": [
+   "A sharpened pencil, a fully powered device, their conference nametag, and photo ID",
+   "A printed study guide",
+   "A personal calculator",
+   "Their phone, turned on"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They also must wear attire that meets the dress code.",
+   "Reference materials are not allowed.",
+   "Personal calculators are not allowed; an online calculator is provided.",
+   "Phones must be turned off and put away."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i182",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "What happens if a phone or smartwatch is visible during a competitive event without an approved accommodation?",
+  "options": [
+   "It is treated as a violation of the Honor Code",
+   "Nothing, as long as it's silent",
+   "The competitor gets extra time",
+   "It is allowed for checking the time"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Devices must be turned off and put away before the event.",
+   "A visible device is an Honor Code violation.",
+   "A visible device is an Honor Code violation.",
+   "A visible device is an Honor Code violation."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i183",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "How many penalty points are given for arriving late to a competitive event?",
+  "options": [
+   "Five",
+   "One",
+   "Ten",
+   "None"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Late arrivals receive five penalty points.",
+   "The penalty is five points.",
+   "The penalty is five points.",
+   "Late arrivals are penalized five points."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i185",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Which type of event is Parliamentary Procedure at the high school level?",
+  "options": [
+   "A team role play event",
+   "An individual objective test",
+   "A production event",
+   "A chapter event"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Introduction to Parliamentary Procedure is the objective test for 9th and 10th graders.",
+   "That describes Introduction to Parliamentary Procedure.",
+   "It is a team role play.",
+   "It is a team role play."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i186",
+  "level": "medium",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Where can members find official sample test items for objective tests?",
+  "options": [
+   "CONNECT",
+   "Tomorrow's Business Leader",
+   "The Brand Center",
+   "Any social media page"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Official sample items are in CONNECT.",
+   "Sample tests are in CONNECT.",
+   "Sample tests are in CONNECT.",
+   "Official samples are in CONNECT."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i187",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Where must competitors stay to be eligible to compete at the NLC?",
+  "options": [
+   "Within the official FBLA housing block",
+   "Anywhere in the host city",
+   "At home",
+   "At a hotel of their choice within 50 miles"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. This is an NLC eligibility requirement.",
+   "Competitors must stay in the official housing block.",
+   "Competitors must stay in the official housing block.",
+   "Competitors must stay in the official housing block."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i188",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Which forms of photo ID are accepted at competitive event check-in?",
+  "options": [
+   "A driver's license, passport, state-issued ID, or school ID, physical or digital",
+   "Only a passport",
+   "A library card",
+   "No ID is needed"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The name must match the conference badge.",
+   "Several forms of ID are accepted.",
+   "It must be a valid photo ID.",
+   "Photo ID is required."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i189",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Under the Honor Code, which of these is prohibited?",
+  "options": [
+   "Saving any FBLA test materials to a storage device or cloud storage",
+   "Studying the FBLA website before the test",
+   "Asking the proctor for scratch paper",
+   "Flagging questions for review"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Honor Code bans saving competitive event materials.",
+   "Studying is encouraged.",
+   "Scratch paper is provided.",
+   "Competitors may flag questions in the testing platform."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i190",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "Which group investigates alleged Honor Code violations at the national level?",
+  "options": [
+   "The National Competitive Events Operations Team",
+   "The National Executive Council",
+   "The local adviser",
+   "The voting delegates"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They may impose penalty points or disqualification.",
+   "Student officers don't investigate Honor Code cases.",
+   "Advisers don't handle national investigations.",
+   "Delegates don't investigate Honor Code cases."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i191",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "What does FBLA provide on-site to competitors taking an online objective test at the NLC?",
+  "options": [
+   "One piece of scratch paper, internet access, and test login information",
+   "A laptop for every competitor",
+   "A printed copy of the test",
+   "A personal calculator"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Competitors bring their own device, pencil, badge, and ID.",
+   "Competitors bring a fully powered device.",
+   "The test is online.",
+   "An online calculator is built into the testing platform."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i192",
+  "level": "hard",
+  "topic": "FBLA High School Competitive Events",
+  "q": "How many \"Introduction to\" events are open to 9th and 10th graders in 2026-2027?",
+  "options": [
+   "13",
+   "3",
+   "5",
+   "25"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Examples include Introduction to FBLA, Introduction to Business Communication, and Introduction to Programming.",
+   "There are 13 \"Introduction to\" events.",
+   "There are 13 \"Introduction to\" events.",
+   "There are 13 \"Introduction to\" events."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i194",
+  "level": "easy",
+  "topic": "FBLA Website & Communications",
+  "q": "What is FBLA's official website?",
+  "options": [
+   "fbla.org",
+   "fbla.com",
+   "futurebusinessleaders.gov",
+   "fblapbl.net"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The national website is www.fbla.org.",
+   "The official site is fbla.org.",
+   "The official site is fbla.org.",
+   "The official site is fbla.org."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i195",
+  "level": "easy",
+  "topic": "FBLA Website & Communications",
+  "q": "What is CONNECT?",
+  "options": [
+   "FBLA's member portal for resources like sample tests and programming guides",
+   "FBLA's magazine",
+   "A competitive event",
+   "FBLA's alumni group"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. CONNECT is at connect.fbla.org.",
+   "The magazine is Tomorrow's Business Leader.",
+   "CONNECT is an online portal.",
+   "Alumni join the FBLA Network."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i196",
+  "level": "medium",
+  "topic": "FBLA Website & Communications",
+  "q": "Where can members find answers to frequently asked questions and submit help tickets to the National Center staff?",
+  "options": [
+   "The FBLA Support Center",
+   "The Brand Center",
+   "Tomorrow's Business Leader",
+   "The Honor Code page"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is at support.fbla.org.",
+   "The Brand Center has logos and brand files.",
+   "The magazine shares news and features.",
+   "The Honor Code covers integrity rules."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i197",
+  "level": "medium",
+  "topic": "FBLA Website & Communications",
+  "q": "The Introduction to FBLA guidelines suggest what as the study guide for the event?",
+  "options": [
+   "Visiting www.fbla.org for information about the organization",
+   "Reading a business textbook",
+   "Watching the NLC livestream",
+   "There is no study guide"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The official study guide points members to fbla.org.",
+   "The guidelines point to fbla.org.",
+   "The guidelines point to fbla.org.",
+   "The guidelines point to fbla.org."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i198",
+  "level": "medium",
+  "topic": "FBLA Website & Communications",
+  "q": "Which FBLA document should competitors be familiar with, along with the Honor Code, Code of Conduct, and Dress Code?",
+  "options": [
+   "The Competitive Events Operations Manual",
+   "The W-9 form",
+   "The FBLA Week Toolkit",
+   "The Partner Discount Flyer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The event guidelines list these four documents.",
+   "The W-9 is a tax form.",
+   "That is for FBLA Week planning.",
+   "That is a member benefit flyer."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i199",
+  "level": "medium",
+  "topic": "FBLA Website & Communications",
+  "q": "On which platform can advisers access NLC scores and rating sheets?",
+  "options": [
+   "Blue Panda",
+   "CONNECT test center",
+   "The Brand Center",
+   "Tomorrow's Business Leader"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Scores and rating sheets are available to advisers in Blue Panda by August 1.",
+   "Advisers use Blue Panda for scores.",
+   "Advisers use Blue Panda for scores.",
+   "Advisers use Blue Panda for scores."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i200",
+  "level": "hard",
+  "topic": "FBLA Website & Communications",
+  "q": "What is the FBLA Week Toolkit?",
+  "options": [
+   "A resource FBLA provides to help chapters celebrate FBLA Week",
+   "A set of tools for the Computer Applications event",
+   "A fundraising catalog",
+   "A list of NLC hotel options"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA Week is held during CTE Month in February.",
+   "It is for celebrating FBLA Week.",
+   "It is for celebrating FBLA Week.",
+   "It is for celebrating FBLA Week."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i201",
+  "level": "hard",
+  "topic": "FBLA Website & Communications",
+  "q": "Which FBLA resources show how FBLA programs align with national standards like the National Career Clusters Framework?",
+  "options": [
+   "The Educational Alignments crosswalks",
+   "The corporate bylaws",
+   "The Dress Code",
+   "The Honor Code"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. They connect FBLA to standards like NACE, ISTE, and the Career Clusters framework.",
+   "The bylaws are governance rules.",
+   "The Dress Code covers attire.",
+   "The Honor Code covers integrity."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i202",
+  "level": "easy",
+  "topic": "FBLA Partners",
+  "q": "Why does FBLA work with partners?",
+  "options": [
+   "To create opportunities for students and advisers while advancing shared goals in education, workforce development, and career readiness",
+   "To replace teachers in the classroom",
+   "To sell members' personal data",
+   "To run state elections"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Partners include corporations, foundations, associations, and schools.",
+   "Partners support, not replace, teachers.",
+   "FBLA partnerships are about opportunities for students.",
+   "Partners do not run elections."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i203",
+  "level": "easy",
+  "topic": "FBLA Partners",
+  "q": "Where can FBLA members meet colleges, businesses, and partners in one place at a national conference?",
+  "options": [
+   "The conference exhibits, such as the Future Leaders Expo",
+   "The voting delegate session",
+   "The competitive event testing room",
+   "The hotel lobby"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Exhibits give partners direct access to members and advisers.",
+   "That session conducts business.",
+   "Testing rooms are quiet and proctored.",
+   "Exhibits are the official place to connect."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i204",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which of these is an FBLA partner program that offers a simulated stock market experience?",
+  "options": [
+   "The Stock Market Game",
+   "Lead4Change",
+   "LifeSmarts",
+   "Euro Challenge"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is listed among FBLA's partner programs.",
+   "Lead4Change is a leadership and service program.",
+   "LifeSmarts is a consumer knowledge competition.",
+   "Euro Challenge is an economics competition about the euro area."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i205",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which of these organizations is listed as an FBLA partner?",
+  "options": [
+   "National Retail Federation",
+   "The National Football League",
+   "NASA",
+   "The United Nations"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It is one of FBLA's participating partners.",
+   "The NFL is not a listed FBLA partner.",
+   "NASA is not a listed FBLA partner.",
+   "The UN is not a listed FBLA partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i206",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which federal agency is listed among FBLA's partners?",
+  "options": [
+   "U.S. Department of Labor",
+   "U.S. Department of Defense Education Activity",
+   "Internal Revenue Service",
+   "Federal Reserve"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Department of Labor is a participating partner.",
+   "It is not listed as a partner.",
+   "The IRS is not listed as a partner.",
+   "The Federal Reserve is not listed as a partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i207",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which accounting organization appears among FBLA's partners?",
+  "options": [
+   "AICPA",
+   "FIFA",
+   "AARP",
+   "NCAA"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The American Institute of CPAs is an FBLA partner.",
+   "FIFA is a soccer organization.",
+   "AARP is not an FBLA partner.",
+   "The NCAA is not an FBLA partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i208",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which business school accrediting organization is an FBLA partner?",
+  "options": [
+   "AACSB",
+   "ABA",
+   "LCME",
+   "NCAA"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. AACSB accredits business schools and partners with FBLA.",
+   "The American Bar Association accredits law schools.",
+   "LCME accredits medical schools.",
+   "The NCAA governs college athletics."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i209",
+  "level": "medium",
+  "topic": "FBLA Partners",
+  "q": "Which partner supplies FBLA merchandise through \"The Mascot Shop\"?",
+  "options": [
+   "Jostens",
+   "Men's Wearhouse",
+   "Intuit",
+   "College Board"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The Mascot Shop is by Jostens, which also powers FBLA's Work-Based Learning Toolkit.",
+   "Men's Wearhouse offers attire discounts.",
+   "Intuit offers job readiness programs.",
+   "College Board is an education partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i210",
+  "level": "hard",
+  "topic": "FBLA Partners",
+  "q": "Which honor society for business students is listed among FBLA's partners?",
+  "options": [
+   "Beta Gamma Sigma",
+   "Phi Beta Lambda",
+   "Delta Epsilon Chi",
+   "Phi Beta Kappa"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Beta Gamma Sigma is the international business honor society.",
+   "Phi Beta Lambda was FBLA's own college division.",
+   "That was DECA's college division.",
+   "Phi Beta Kappa is a liberal arts honor society not listed as a partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i211",
+  "level": "hard",
+  "topic": "FBLA Partners",
+  "q": "Which partner offers a business simulation curriculum through eDynamics?",
+  "options": [
+   "Knowledge Matters",
+   "Stukent",
+   "Wise",
+   "Hope Street"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Knowledge Matters (eDynamics) is an FBLA partner.",
+   "Stukent is a different digital curriculum partner.",
+   "Wise is a financial literacy partner.",
+   "Hope Street is a different partner."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i212",
+  "level": "hard",
+  "topic": "FBLA Partners",
+  "q": "Which of these is a military branch listed among FBLA's partners?",
+  "options": [
+   "U.S. Air Force",
+   "U.S. Marine Corps",
+   "U.S. Space Force",
+   "National Guard"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The U.S. Army, Air Force, and Coast Guard all appear among FBLA partners.",
+   "The Marine Corps is not listed.",
+   "The Space Force is not listed.",
+   "The National Guard is not listed."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i216",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "Where was the 2026 Middle School and High School National Leadership Conference held?",
+  "options": [
+   "San Antonio, Texas",
+   "Las Vegas, Nevada",
+   "Columbus, Ohio",
+   "Anaheim, California"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It ran June 29 to July 2, 2026.",
+   "Las Vegas hosted the 2026 Collegiate NLC.",
+   "Columbus hosts the 2027 NLC.",
+   "Anaheim is planned for 2028."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i217",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "What is special about the 2026 National Fall Leadership Conference in Washington, D.C.?",
+  "options": [
+   "It united Middle School, High School, and Collegiate members at one shared conference",
+   "It was the first NLC ever held",
+   "It was held online only",
+   "It was only for national officers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. FBLA described it as one community, one mission, one conference.",
+   "The NLC has been held for decades.",
+   "It was held in person in Washington, D.C.",
+   "It was open to members of all divisions."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i218",
+  "level": "medium",
+  "topic": "FBLA Programs",
+  "q": "According to the bylaws, how often must a National Leadership Conference be held?",
+  "options": [
+   "Each year",
+   "Every two years",
+   "Every four years",
+   "Only when the board calls one"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Its date and location are recommended by national staff and approved by the board.",
+   "The NLC is held each year.",
+   "The NLC is held each year.",
+   "The NLC is held each year."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i219",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "Which cities are planned to host the National Leadership Conference in 2028 and 2029?",
+  "options": [
+   "Anaheim, California (2028) and Indianapolis, Indiana (2029)",
+   "Columbus, Ohio (2028) and San Antonio, Texas (2029)",
+   "Las Vegas, Nevada (2028) and Orlando, Florida (2029)",
+   "Washington, D.C. (2028) and Atlanta, Georgia (2029)"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Columbus, Ohio hosts in 2027.",
+   "Columbus is 2027 and San Antonio was 2026.",
+   "These are not the planned NLC sites.",
+   "These are not the planned NLC sites."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i220",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "What was the registration fee per attendee for the 2026 National Fall Leadership Conference?",
+  "options": [
+   "$125",
+   "$25",
+   "$500",
+   "It was free"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. It covered all members, advisers, chaperones, and guests of all divisions.",
+   "The fee was $125.",
+   "The fee was $125.",
+   "The fee was $125."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "i221",
+  "level": "hard",
+  "topic": "FBLA Programs",
+  "q": "Which strategic plan does FBLA's Board of Directors reference as it seeks new board members?",
+  "options": [
+   "Vision 2029",
+   "Mission 2000",
+   "Goal 2050",
+   "Plan 1942"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The board is advancing Vision 2029.",
+   "That is not FBLA's current plan.",
+   "That is not FBLA's current plan.",
+   "1942 is when the first chapter was chartered."
+  ],
+  "section": "intro"
  }
 ]

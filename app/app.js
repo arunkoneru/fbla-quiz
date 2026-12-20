@@ -59,7 +59,9 @@
 
   function signOut() {
     session = null;
+    quiz = null;
     store.del('fq.session');
+    store.del('fq.quiz');
     if (location.hash === '#/login') render();
     else location.hash = '#/login';
   }
@@ -116,6 +118,7 @@
       document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === page));
     }
     window.scrollTo(0, 0);
+    if (page !== 'quiz') clearInterval(mockTimer);
     const pages = { login: renderLogin, home: renderHome, quiz: renderQuiz, results: renderResults, dashboard: renderDashboard, admin: renderAdmin };
     (pages[page] || renderHome)();
     if (typeof refreshInstallButtons === 'function') refreshInstallButtons();
@@ -187,77 +190,196 @@
     const first = esc(session.user.displayName.split(' ')[0]);
     const sectionTopics = (sec) => (sec && meta.sections?.[sec] ? meta.sections[sec].topics.slice() : Object.keys(meta.topics)).sort();
     const sectionCount = (sec) => (sec && meta.sections?.[sec] ? meta.sections[sec].total : meta.total);
-    const topicOptions = () => `<option value="">🌟 All ${prefs.section ? esc(SECTIONS[prefs.section].name) : ''} topics</option>${sectionTopics(prefs.section).map((t) => `<option ${prefs.topic === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}`;
-    const introTip = () => (prefs.section === 'intro' ? '<p class="muted section-tip">🏁 The real Introduction to FBLA event is 100 questions in 50 minutes. To practice a full-length test, pick Mixed and type 100 as a custom count.</p>' : '');
     if (prefs.section && !meta.sections?.[prefs.section]) prefs.section = '';
-    if (prefs.topic && !sectionTopics(prefs.section).includes(prefs.topic)) prefs.topic = '';
-    view.innerHTML = `
-      <div class="greet"><h1>Hey ${first}! Ready to quest? 🏆</h1><p>Pick a section, a level and how many questions you want. Questions and answer order change every time.</p></div>
-      <div class="setup-grid">
-        <div class="card">
-          <p class="step-title">1 · Choose a section</p>
-          <div class="levels sections">${Object.entries(SECTIONS).map(([k, sct]) => `
-            <button class="level ${prefs.section === k ? 'on' : ''}" data-section="${k}"><span class="emoji">${sct.emoji}</span><strong>${sct.name}</strong><small>${sct.blurb} · ${sectionCount(k)} questions</small></button>`).join('')}
-          </div>
-          <div id="section-tip">${introTip()}</div>
-          <p class="step-title">2 · Choose your level</p>
-          <div class="levels">${Object.entries(LEVELS).map(([k, l]) => `
-            <button class="level ${prefs.level === k ? 'on' : ''}" data-level="${k}"><span class="emoji">${l.emoji}</span><strong>${l.name}</strong><small>${l.blurb}</small></button>`).join('')}
-          </div>
-          <p class="step-title">3 · How many questions?</p>
-          <div class="counts">${[5, 10, 15, 20, 25].map((n) => `<button class="count ${prefs.count === n ? 'on' : ''}" data-count="${n}">${n}</button>`).join('')}
-            <input class="count-custom" id="custom-count" type="number" min="1" max="${meta.maxQuestions}" placeholder="Custom" value="${[5, 10, 15, 20, 25].includes(prefs.count) ? '' : prefs.count}" aria-label="Custom number of questions" />
-          </div>
-          <p class="step-title">4 · Topic (optional)</p>
-          <select id="topic" style="margin-bottom:26px">${topicOptions()}</select>
-          <p class="error" id="start-error"></p>
-          <button class="btn gold big" id="start">Start quiz →</button>
-        </div>
-        <aside class="side">
-          <div class="mini-stat"><div class="n">${meta.total}</div><div class="l">questions in the bank</div></div>
-          <div class="mini-stat"><div class="n">${mine.length}</div><div class="l">quizzes you've finished</div></div>
-          <div class="mini-stat"><div class="n">${best == null ? '—' : best + '%'}</div><div class="l">your best score</div></div>
-        </aside>
-      </div>`;
-    view.querySelectorAll('[data-section]').forEach((b) => b.addEventListener('click', () => {
-      prefs.section = b.dataset.section;
+    const draw = () => {
       if (prefs.topic && !sectionTopics(prefs.section).includes(prefs.topic)) prefs.topic = '';
-      view.querySelectorAll('[data-section]').forEach((x) => x.classList.toggle('on', x === b));
-      $('#topic').innerHTML = topicOptions();
-      $('#section-tip').innerHTML = introTip();
-    }));
-    view.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
-      prefs.level = b.dataset.level;
-      view.querySelectorAll('[data-level]').forEach((x) => x.classList.toggle('on', x === b));
-    }));
-    view.querySelectorAll('[data-count]').forEach((b) => b.addEventListener('click', () => {
-      prefs.count = +b.dataset.count;
-      $('#custom-count').value = '';
-      view.querySelectorAll('[data-count]').forEach((x) => x.classList.toggle('on', x === b));
-    }));
-    $('#custom-count').addEventListener('input', (e) => {
-      const n = parseInt(e.target.value, 10);
-      if (n > 0) { prefs.count = Math.min(n, meta.maxQuestions); view.querySelectorAll('[data-count]').forEach((x) => x.classList.remove('on')); }
-    });
-    $('#start').addEventListener('click', async () => {
-      prefs.topic = $('#topic').value;
-      store.set('fq.prefs', prefs);
-      $('#start').disabled = true;
-      try {
-        const data = await api('quiz/start', prefs);
-        quiz = { ...data, i: 0, results: [], streak: 0, bestStreak: 0 };
-        if (data.questions.length < prefs.count) toast(`Only ${data.questions.length} questions match that choice, so your quiz has ${data.questions.length}.`);
-        location.hash = '#/quiz';
-      } catch (err) {
-        $('#start-error').textContent = err.message;
-        $('#start').disabled = false;
+      const mock = meta.sections?.[prefs.section]?.mock || null;
+      const mode = mock && prefs.mode === 'mock' ? 'mock' : 'practice';
+      const mocks = mine.filter((a) => a.mode === 'mock' && a.section === prefs.section);
+      const bestMock = mocks.length ? Math.max(...mocks.map((a) => a.score)) : null;
+      const isIntro = prefs.section === 'intro';
+      let n = 1;
+      view.innerHTML = `
+        <div class="greet"><h1>Hey ${first}! Ready to quest? 🏆</h1><p>Pick a section, a level and how many questions you want. Questions and answer order change every time.</p></div>
+        <div class="setup-grid">
+          <div class="card">
+            <p class="step-title">${n++} · Choose a section</p>
+            <div class="levels sections">${Object.entries(SECTIONS).map(([k, sct]) => `
+              <button class="level ${prefs.section === k ? 'on' : ''}" data-section="${k}"><span class="emoji">${sct.emoji}</span><strong>${sct.name}</strong><small>${sct.blurb} · ${sectionCount(k)} questions</small></button>`).join('')}
+            </div>
+            ${mock ? `
+            <p class="step-title">${n++} · How do you want to practice?</p>
+            <div class="levels modes">
+              <button class="level ${mode === 'practice' ? 'on' : ''}" data-mode="practice"><span class="emoji">🎯</span><strong>Practice</strong><small>Pick a level and knowledge area. See the answer and why after every question.</small></button>
+              <button class="level ${mode === 'mock' ? 'on' : ''}" data-mode="mock"><span class="emoji">⏱️</span><strong>Mock test</strong><small>${mock.questions} questions in ${mock.minutes} minutes, just like competition day.</small></button>
+            </div>` : ''}
+            ${mode === 'mock' ? `
+            <div class="mock-info">
+              <h3>How the mock test works</h3>
+              <ul>
+                <li><b>${mock.questions} multiple-choice questions</b> from all ${sectionTopics(prefs.section).length} knowledge areas, with a <b>${mock.minutes}-minute</b> timer. That's about 30 seconds a question.</li>
+                <li>No feedback until you submit, just like the real test. Skip questions, come back, change answers and flag ones to review.</li>
+                <li>Wrong answers cost nothing, so answer every question. When time runs out, your test is submitted automatically.</li>
+                <li>Afterwards you get your score and a breakdown by knowledge area, so you know what to study next.</li>
+              </ul>
+            </div>
+            <p class="error" id="start-error"></p>
+            <button class="btn gold big" id="start">Start ${mock.minutes}-minute mock test →</button>` : `
+            <p class="step-title">${n++} · Choose your level</p>
+            <div class="levels">${Object.entries(LEVELS).map(([k, l]) => `
+              <button class="level ${prefs.level === k ? 'on' : ''}" data-level="${k}"><span class="emoji">${l.emoji}</span><strong>${l.name}</strong><small>${l.blurb}</small></button>`).join('')}
+            </div>
+            <p class="step-title">${n++} · How many questions?</p>
+            <div class="counts">${[5, 10, 15, 20, 25].map((c) => `<button class="count ${prefs.count === c ? 'on' : ''}" data-count="${c}">${c}</button>`).join('')}
+              <input class="count-custom" id="custom-count" type="number" min="1" max="${meta.maxQuestions}" placeholder="Custom" value="${[5, 10, 15, 20, 25].includes(prefs.count) ? '' : prefs.count}" aria-label="Custom number of questions" />
+            </div>
+            <p class="step-title">${n++} · ${isIntro ? 'Knowledge area' : 'Topic'} (optional)</p>
+            <select id="topic" style="margin-bottom:26px"><option value="">🌟 All ${prefs.section ? esc(SECTIONS[prefs.section].name) : ''} ${isIntro ? 'knowledge areas' : 'topics'}</option>${sectionTopics(prefs.section).map((t) => `<option ${prefs.topic === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+            <p class="error" id="start-error"></p>
+            <button class="btn gold big" id="start">Start quiz →</button>`}
+          </div>
+          <aside class="side">
+            <div class="mini-stat"><div class="n">${sectionCount(prefs.section)}</div><div class="l">questions in ${prefs.section ? esc(SECTIONS[prefs.section].name) : 'the bank'}</div></div>
+            <div class="mini-stat"><div class="n">${mine.length}</div><div class="l">quizzes you've finished</div></div>
+            <div class="mini-stat"><div class="n">${best == null ? '—' : best + '%'}</div><div class="l">your best score</div></div>
+            ${mock ? `<div class="mini-stat"><div class="n">${bestMock == null ? '—' : bestMock + '%'}</div><div class="l">your best mock test</div></div>` : ''}
+          </aside>
+        </div>`;
+      const remember = () => store.set('fq.prefs', prefs);
+      view.querySelectorAll('[data-section]').forEach((b) => b.addEventListener('click', () => { prefs.section = b.dataset.section; remember(); draw(); }));
+      view.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { prefs.mode = b.dataset.mode; remember(); draw(); }));
+      view.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
+        prefs.level = b.dataset.level;
+        view.querySelectorAll('[data-level]').forEach((x) => x.classList.toggle('on', x === b));
+      }));
+      view.querySelectorAll('[data-count]').forEach((b) => b.addEventListener('click', () => {
+        prefs.count = +b.dataset.count;
+        $('#custom-count').value = '';
+        view.querySelectorAll('[data-count]').forEach((x) => x.classList.toggle('on', x === b));
+      }));
+      $('#custom-count')?.addEventListener('input', (e) => {
+        const c = parseInt(e.target.value, 10);
+        if (c > 0) { prefs.count = Math.min(c, meta.maxQuestions); view.querySelectorAll('[data-count]').forEach((x) => x.classList.remove('on')); }
+      });
+      $('#topic')?.addEventListener('change', (e) => { prefs.topic = e.target.value; });
+      $('#start').addEventListener('click', async () => {
+        remember();
+        $('#start').disabled = true;
+        try {
+          const body = mode === 'mock'
+            ? { section: prefs.section, mode: 'mock' }
+            : { section: prefs.section, mode: 'practice', level: prefs.level, count: prefs.count, topic: prefs.topic };
+          const data = await api('quiz/start', body);
+          quiz = { ...data, i: 0, results: [], streak: 0, bestStreak: 0 };
+          if (mode === 'mock') Object.assign(quiz, { deadline: Date.now() + data.timeLimitSec * 1000, choices: data.questions.map(() => null), flags: data.questions.map(() => false) });
+          saveQuiz();
+          if (mode !== 'mock' && data.questions.length < prefs.count) toast(`Only ${data.questions.length} questions match that choice, so your quiz has ${data.questions.length}.`);
+          location.hash = '#/quiz';
+        } catch (err) {
+          $('#start-error').textContent = err.message;
+          $('#start').disabled = false;
+        }
+      });
+    };
+    draw();
+  }
+
+  // ---------- mock test ----------
+  let mockTimer = null;
+  const fmtClock = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+  function renderMock() {
+    clearInterval(mockTimer);
+    const n = quiz.questions.length;
+    const q = quiz.questions[quiz.i];
+    const answered = quiz.choices.filter((c) => c != null).length;
+    view.innerHTML = `
+      <section class="quiz mock">
+        <div class="quiz-head"><span class="pill mixed">⏱️ Mock test</span><span>${esc(quiz.sectionName || '')}</span><span class="spacer"></span>
+          <span class="streak">✍️ ${answered}/${n} answered</span><span class="timer" id="timer" role="timer" aria-live="off">${fmtClock(quiz.deadline - Date.now())}</span></div>
+        <div class="progress"><i style="width:${(answered / n) * 100}%"></i></div>
+        <div class="mock-grid">
+          <div class="card qcard">
+            <div class="row" style="margin-bottom:6px"><span class="pill">Question ${quiz.i + 1} of ${n}</span><span class="pill">${esc(q.topic)}</span><span class="spacer"></span>
+              <button class="btn light sm flag ${quiz.flags[quiz.i] ? 'on' : ''}" id="flag" aria-pressed="${quiz.flags[quiz.i]}">${quiz.flags[quiz.i] ? '🚩 Flagged' : '🏳️ Flag for review'}</button></div>
+            <div class="qtext">${esc(q.q)}</div>
+            <div class="options">${q.options.map((o, k) => `<button class="opt ${quiz.choices[quiz.i] === k ? 'picked' : ''}" data-k="${k}" aria-pressed="${quiz.choices[quiz.i] === k}"><span class="key">${KEYS[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+            <div class="quiz-foot"><button class="btn light" id="prev" ${quiz.i === 0 ? 'disabled' : ''}>← Back</button><span class="spacer"></span>
+              ${quiz.i + 1 < n ? '<button class="btn" id="next">Next →</button>' : '<button class="btn gold" id="submit-end">Submit test</button>'}</div>
+          </div>
+          <aside class="card navigator">
+            <h3 style="margin:0 0 4px">Questions</h3>
+            <p class="muted" style="margin:0 0 12px;font-size:.85rem">Tap a number to jump. <span class="nav-key ans"></span> answered <span class="nav-key flg"></span> flagged</p>
+            <div class="nav-grid">${quiz.questions.map((_, j) => `<button class="nav-q ${quiz.choices[j] != null ? 'ans' : ''} ${quiz.flags[j] ? 'flg' : ''} ${j === quiz.i ? 'cur' : ''}" data-j="${j}" aria-label="Question ${j + 1}">${j + 1}</button>`).join('')}</div>
+            <button class="btn gold" id="submit" style="width:100%;margin-top:16px">Submit test</button>
+          </aside>
+        </div>
+      </section>`;
+    const go = (j) => { if (j >= 0 && j < n) { quiz.i = j; saveQuiz(); renderMock(); } };
+    const choose = (k) => {
+      const i = quiz.i;
+      const prev = quiz.choices[i];
+      quiz.choices[i] = k;
+      saveQuiz();
+      view.querySelectorAll('.opt').forEach((b, j) => { b.classList.toggle('picked', j === k); b.setAttribute('aria-pressed', j === k); });
+      const navBtn = view.querySelector(`.nav-q[data-j="${i}"]`);
+      navBtn.classList.add('ans');
+      const done = quiz.choices.filter((c) => c != null).length;
+      view.querySelector('.streak').textContent = `✍️ ${done}/${n} answered`;
+      view.querySelector('.progress i').style.width = `${(done / n) * 100}%`;
+      const p = api('quiz/answer', { attemptId: quiz.attemptId, index: i, choice: k }).catch((err) => {
+        if (quiz && quiz.choices[i] === k) { quiz.choices[i] = prev; saveQuiz(); if (quiz.i === i) renderMock(); }
+        toast(err.message);
+      });
+      quiz.pending = (quiz.pending || []).concat(p);
+    };
+    view.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => choose(+b.dataset.k)));
+    view.querySelectorAll('.nav-q').forEach((b) => b.addEventListener('click', () => go(+b.dataset.j)));
+    $('#prev').addEventListener('click', () => go(quiz.i - 1));
+    $('#next')?.addEventListener('click', () => go(quiz.i + 1));
+    $('#flag').addEventListener('click', () => { quiz.flags[quiz.i] = !quiz.flags[quiz.i]; saveQuiz(); renderMock(); });
+    const confirmSubmit = () => {
+      const left = quiz.choices.filter((c) => c == null).length;
+      const flagged = quiz.flags.filter(Boolean).length;
+      openModal(`<h2>Submit your mock test?</h2>
+        <p>${left ? `You have <b>${left} unanswered</b> question${left > 1 ? 's' : ''}. Wrong answers cost nothing, so it's worth taking a guess.` : 'You answered every question. Nice!'}</p>
+        ${flagged ? `<p class="muted">You flagged ${flagged} question${flagged > 1 ? 's' : ''} to review.</p>` : ''}
+        <div class="row"><button class="btn gold" id="sub-yes">Submit and see my score</button><button class="btn light" id="sub-no">Keep working</button></div>`);
+      $('#sub-no').addEventListener('click', () => ($('#modal').hidden = true));
+      $('#sub-yes').addEventListener('click', () => { $('#modal').hidden = true; finishQuiz(); });
+    };
+    $('#submit').addEventListener('click', confirmSubmit);
+    $('#submit-end')?.addEventListener('click', confirmSubmit);
+    view.onkeydown = (e) => {
+      if (!$('#modal').hidden) return;
+      const k = KEYS.indexOf(e.key.toUpperCase());
+      if (k >= 0 && k < q.options.length) choose(k);
+      else if (e.key === 'ArrowRight') go(quiz.i + 1);
+      else if (e.key === 'ArrowLeft') go(quiz.i - 1);
+    };
+    const tickClock = () => {
+      const el = $('#timer');
+      if (!quiz || !el) { clearInterval(mockTimer); return; }
+      const left = quiz.deadline - Date.now();
+      el.textContent = fmtClock(left);
+      el.classList.toggle('low', left < 5 * 60 * 1000);
+      if (left <= 0) {
+        clearInterval(mockTimer);
+        $('#modal').hidden = true;
+        toast("⏰ Time's up! Submitting your test…");
+        finishQuiz();
       }
-    });
+    };
+    mockTimer = setInterval(tickClock, 500);
+    tickClock();
+    view.focus();
   }
 
   // ---------- quiz ----------
   function renderQuiz() {
+    // Pick up an unfinished quiz after a refresh, so a 50-minute mock test isn't lost.
+    if (!quiz) quiz = store.get('fq.quiz');
     if (!quiz) { location.hash = '#/home'; return; }
+    if (quiz.mode === 'mock') { renderMock(); return; }
     const q = quiz.questions[quiz.i];
     const n = quiz.questions.length;
     const correctSoFar = quiz.results.filter((r) => r.correct).length;
@@ -283,6 +405,7 @@
       try {
         const r = await api('quiz/answer', { attemptId: quiz.attemptId, index: quiz.i, choice: k });
         quiz.results[quiz.i] = r;
+        saveQuiz();
         quiz.streak = r.correct ? quiz.streak + 1 : 0;
         quiz.bestStreak = Math.max(quiz.bestStreak, quiz.streak);
         opts.forEach((b, j) => b.classList.add(j === r.answer ? 'right' : j === r.choice ? 'wrong' : 'dim'));
@@ -315,23 +438,35 @@
       if (k >= 0 && !locked) choose(k);
     };
     $('#next').addEventListener('click', async () => {
-      if (quiz.i + 1 < n) { quiz.i++; renderQuiz(); return; }
+      if (quiz.i + 1 < n) { quiz.i++; saveQuiz(); renderQuiz(); return; }
       await finishQuiz();
     });
     $('#quit').addEventListener('click', async () => {
-      if (!quiz.results.length) { quiz = null; location.hash = '#/home'; return; }
+      if (!quiz.results.length) { quiz = null; store.del('fq.quiz'); location.hash = '#/home'; return; }
       await finishQuiz();
     });
     view.focus();
   }
 
+  function saveQuiz() {
+    if (!quiz) return;
+    const { pending, ...rest } = quiz;
+    store.set('fq.quiz', rest);
+  }
+
+  let finishing = false;
   async function finishQuiz() {
+    if (finishing || !quiz) return;
+    finishing = true;
+    clearInterval(mockTimer);
     try {
+      await Promise.allSettled(quiz.pending || []); // let in-flight mock answers land first
       const { attempt } = await api('quiz/finish', { attemptId: quiz.attemptId });
       lastResult = { attempt, bestStreak: quiz.bestStreak };
       quiz = null;
+      store.del('fq.quiz');
       location.hash = '#/results';
-    } catch (err) { toast(err.message); }
+    } catch (err) { toast(err.message); } finally { finishing = false; }
   }
 
   // ---------- results ----------
@@ -349,12 +484,38 @@
           <circle id="arc" cx="100" cy="100" r="88" fill="none" stroke="url(#rg)" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s ease"/>
           <defs><linearGradient id="rg"><stop offset="0" stop-color="#ffb81c"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient></defs></svg>
           <div class="val"><div>${a.score}%<small>score</small></div></div></div>
-        <div class="res-stats"><div><b>${a.correct}/${a.total}</b>correct</div><div><b>🔥 ${bestStreak}</b>best streak</div><div><b>${fmtDur(a.durationSec)}</b>time</div></div>
-        <div class="row"><button class="btn light" id="review">Review answers</button><a class="btn gold" href="#/home">Play again</a><a class="btn" href="#/dashboard">My scores</a></div>
+        <div class="res-stats"><div><b>${a.correct}/${a.total}</b>correct</div>${a.mode === 'mock'
+          ? `<div><b>${a.answered}/${a.total}</b>answered</div><div><b>${fmtDur(a.durationSec)}</b>of ${fmtDur(a.timeLimitSec)}</div>`
+          : `<div><b>🔥 ${bestStreak}</b>best streak</div><div><b>${fmtDur(a.durationSec)}</b>time</div>`}</div>
+        <div id="areas"></div>
+        <div class="row"><button class="btn light" id="review">Review answers</button><a class="btn gold" href="#/home">${a.mode === 'mock' ? 'Back to practice' : 'Play again'}</a><a class="btn" href="#/dashboard">My scores</a></div>
       </section>`;
+    showAreaBreakdown(a);
     requestAnimationFrame(() => setTimeout(() => { const arc = $('#arc'); if (arc) arc.style.strokeDashoffset = C * (1 - a.score / 100); }, 60));
     if (a.score >= 60) setTimeout(() => confetti(a.score === 100 ? 220 : 140), 400);
     $('#review').addEventListener('click', () => showReview(a.id));
+  }
+
+  // Score by knowledge area (topic), weakest first, so students know what to study next.
+  async function showAreaBreakdown(a) {
+    let d;
+    try { d = await api(`attempt?id=${encodeURIComponent(a.id)}`); } catch { return; }
+    const areas = new Map();
+    for (const q of d.questions) {
+      const t = areas.get(q.topic) || { right: 0, total: 0 };
+      t.total++;
+      if (q.choice === q.answer) t.right++;
+      areas.set(q.topic, t);
+    }
+    if (areas.size < 2 || !$('#areas')) return;
+    const rows = [...areas].map(([topic, t]) => ({ topic, ...t, pct: Math.round((100 * t.right) / t.total) })).sort((x, y) => x.pct - y.pct || y.total - x.total);
+    const weak = rows.filter((r) => r.pct < 70).slice(0, 3);
+    $('#areas').innerHTML = `
+      <div class="areas">
+        <h3>Score by knowledge area</h3>
+        ${weak.length ? `<p class="muted">Study next: <b>${weak.map((r) => esc(r.topic.replace(/^FBLA /, ''))).join(', ')}</b>. Pick ${weak.length > 1 ? 'one' : 'it'} as the knowledge area in Practice mode.</p>` : '<p class="muted">70% or better in every area. Great balance!</p>'}
+        ${rows.map((r) => `<div class="area-row"><span class="area-name">${esc(r.topic)}</span><span class="area-bar"><i class="${scoreClass(r.pct)}" style="width:${r.pct}%"></i></span><span class="area-score">${r.right}/${r.total}</span></div>`).join('')}
+      </div>`;
   }
 
   async function showReview(id, user) {
