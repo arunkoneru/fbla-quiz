@@ -2,8 +2,8 @@
 
 A fun, modern multiple-choice quiz app for FBLA middle school and high school students.
 
-- **600 questions** across Easy, Medium and Hard in two sections:
-  - **Introduction to FBLA** (352 questions), grouped into the 11 knowledge areas in FBLA's 2026-27 event guidelines: history, structure, corporate and division bylaws, dress code, programs, publications, pledge/mission/goals/creed, deadlines, high school competitive events, website and communications, and partners.
+- **612 questions** across Easy, Medium and Hard in two sections:
+  - **Introduction to FBLA** (364 questions), grouped into the 11 knowledge areas in FBLA's 2026-27 event guidelines: history, structure, corporate and division bylaws, dress code, programs, publications, pledge/mission/goals/creed, deadlines, high school competitive events, website and communications, and partners.
   - **Business topics** (248 questions): parliamentary procedure, accounting, personal finance, economics, marketing, management, entrepreneurship, business law and ethics, careers and technology.
 - Students pick a **section**, a **level** (or Mixed), the **number of questions** (up to 100) and an optional **topic**.
 - **Mock test** for Introduction to FBLA: 100 questions in 50 minutes like the real event, spread across all 11 knowledge areas, with no feedback until the end, a question map, flag-for-review, auto-submit when time runs out, and a score breakdown by knowledge area.
