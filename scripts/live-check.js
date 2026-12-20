@@ -56,6 +56,15 @@ function expect(cond, msg) {
     const intro = await call('quiz/start', { level: 'mixed', count: 100, section: 'intro' }, S);
     expect(intro.status === 200 && intro.json.questions.length === 100, 'student can start a 100-question Introduction to FBLA practice test');
     expect(intro.json.questions.every((q) => introTopics.includes(q.topic)), 'every practice-test question comes from the Introduction to FBLA section');
+    const mock = await call('quiz/start', { section: 'intro', mode: 'mock' }, S);
+    expect(mock.status === 200 && mock.json.questions.length === 100 && mock.json.timeLimitSec === 3000, 'student can start a 100-question, 50-minute mock test');
+    expect(new Set(mock.json.questions.map((q) => q.topic)).size === introTopics.length, 'the mock test covers every knowledge area');
+    const mockAns = await call('quiz/answer', { attemptId: mock.json.attemptId, index: 0, choice: 1 }, S);
+    expect(mockAns.status === 200 && mockAns.json.saved && mockAns.json.why === undefined, 'mock test answers are saved without revealing the answer');
+    const peek = await call(`attempt?id=${encodeURIComponent(mock.json.attemptId)}`, null, S);
+    expect(peek.status === 409, 'the answer key stays hidden until the mock test is submitted');
+    const mockFin = await call('quiz/finish', { attemptId: mock.json.attemptId }, S);
+    expect(mockFin.status === 200 && mockFin.json.attempt.mode === 'mock', 'student can submit the mock test');
   } finally {
     const del = await call('manage/delete-student', { username: user }, A);
     expect(del.status === 200, 'temporary student deleted');
