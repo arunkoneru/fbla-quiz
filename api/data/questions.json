@@ -11998,5 +11998,245 @@
    "1942 is when the first chapter was chartered."
   ],
   "section": "intro"
+ },
+ {
+  "id": "io01",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School National Secretary?",
+  "options": [
+   "Charis Roussel",
+   "Gustavo Rivas",
+   "Ishika Pulimamidi",
+   "Tori Hunter"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Charis Roussel of Urbana High School, Maryland, is the 2026-27 National Secretary.",
+   "Gustavo Rivas is the 2026-27 National Treasurer.",
+   "Ishika Pulimamidi is the 2026-27 National Parliamentarian.",
+   "Tori Hunter is the 2026-27 Western Region Vice President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io02",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School National Treasurer?",
+  "options": [
+   "Gustavo Rivas",
+   "Charis Roussel",
+   "Avi Rao",
+   "Rylan Wendland"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Gustavo Rivas of Strake Jesuit in Texas is the 2026-27 National Treasurer.",
+   "Charis Roussel is the 2026-27 National Secretary.",
+   "Avi Rao is the 2026-27 Eastern Region Vice President.",
+   "Rylan Wendland is the 2026-27 Central Region Vice President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io03",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School National Parliamentarian?",
+  "options": [
+   "Ishika Pulimamidi",
+   "Gabriella Martinez Reyes",
+   "Joe Lewis IV",
+   "Gustavo Rivas"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Ishika Pulimamidi of Middleton FBLA in Wisconsin is the 2026-27 National Parliamentarian, an appointed office.",
+   "Gabriella Martinez Reyes is the 2026-27 Southern Region Vice President.",
+   "Joe Lewis IV is the 2026-27 High School National President.",
+   "Gustavo Rivas is the 2026-27 National Treasurer."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io04",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Which state is 2026-27 High School National President Joe Lewis IV from?",
+  "options": [
+   "Louisiana",
+   "Texas",
+   "Florida",
+   "Maryland"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. He attends Winnfield Senior High School in Louisiana.",
+   "Texas is home to National Treasurer Gustavo Rivas.",
+   "Florida is home to Southern Region VP Gabriella Martinez Reyes.",
+   "Maryland is home to National Secretary Charis Roussel."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io05",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA Collegiate National President?",
+  "options": [
+   "Brianna Le",
+   "Colin Williams",
+   "Joe Lewis IV",
+   "Charis Roussel"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Brianna Le of Susquehanna University in Pennsylvania leads FBLA Collegiate and sits on the Board of Directors.",
+   "Colin Williams is the 2026-27 Collegiate National Executive Vice President.",
+   "Joe Lewis IV is the High School National President.",
+   "Charis Roussel is the High School National Secretary."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io06",
+  "level": "medium",
+  "topic": "FBLA Structure",
+  "q": "In 2026-27, which two student national officers also serve as voting members of FBLA's Board of Directors?",
+  "options": [
+   "Joe Lewis IV and Brianna Le",
+   "Charis Roussel and Gustavo Rivas",
+   "Avi Rao and Tori Hunter",
+   "Jennifer Woods and Duke Di Stefano"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. The High School and Collegiate national presidents sit on the board.",
+   "They are the High School secretary and treasurer, who don't sit on the board.",
+   "They are regional vice presidents, who don't sit on the board.",
+   "They are the President & CEO and the board chair, not student officers."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io07",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School Eastern Region Vice President?",
+  "options": [
+   "Avi Rao",
+   "Rylan Wendland",
+   "Tori Hunter",
+   "Gabriella Martinez Reyes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Avi Rao attends Ranney School in New Jersey.",
+   "Rylan Wendland is the Central Region Vice President.",
+   "Tori Hunter is the Western Region Vice President.",
+   "Gabriella Martinez Reyes is the Southern Region Vice President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io08",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School Central Region Vice President?",
+  "options": [
+   "Rylan Wendland",
+   "Avi Rao",
+   "Gabriella Martinez Reyes",
+   "Ishika Pulimamidi"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Rylan Wendland is from Milbank FBLA in South Dakota.",
+   "Avi Rao is the Eastern Region Vice President.",
+   "Gabriella Martinez Reyes is the Southern Region Vice President.",
+   "Ishika Pulimamidi is the National Parliamentarian."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io09",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School Southern Region Vice President?",
+  "options": [
+   "Gabriella Martinez Reyes",
+   "Tori Hunter",
+   "Charis Roussel",
+   "Rylan Wendland"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. She attends Lakewood Ranch High School in Florida.",
+   "Tori Hunter is the Western Region Vice President.",
+   "Charis Roussel is the National Secretary.",
+   "Rylan Wendland is the Central Region Vice President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io10",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA High School Western Region Vice President?",
+  "options": [
+   "Tori Hunter",
+   "Avi Rao",
+   "Gustavo Rivas",
+   "Rylan Wendland"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Tori Hunter is from Cedarcrest in Washington.",
+   "Avi Rao is the Eastern Region Vice President.",
+   "Gustavo Rivas is the National Treasurer.",
+   "Rylan Wendland is the Central Region Vice President."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io11",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Which 2026-27 FBLA High School national officer is from Wisconsin?",
+  "options": [
+   "Ishika Pulimamidi, National Parliamentarian",
+   "Rylan Wendland, Central Region Vice President",
+   "Charis Roussel, National Secretary",
+   "Avi Rao, Eastern Region Vice President"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. She is from Middleton FBLA in Wisconsin.",
+   "Rylan Wendland is from South Dakota.",
+   "Charis Roussel is from Maryland.",
+   "Avi Rao is from New Jersey."
+  ],
+  "section": "intro"
+ },
+ {
+  "id": "io12",
+  "level": "hard",
+  "topic": "FBLA Structure",
+  "q": "Who is the 2026-27 FBLA Collegiate National Executive Vice President?",
+  "options": [
+   "Colin Williams",
+   "Jesse Pena",
+   "Kaddie Bailey",
+   "Yuxi Shao"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct. Colin Williams attends Rowan-Cabarrus Community College in North Carolina.",
+   "Jesse Pena is the Collegiate Vice President of Communications.",
+   "Kaddie Bailey is the Collegiate Vice President of Development.",
+   "Yuxi Shao is the Collegiate Vice President of Membership."
+  ],
+  "section": "intro"
  }
 ]
