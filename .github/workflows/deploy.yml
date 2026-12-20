@@ -6,7 +6,7 @@ name: Deploy
 on:
   push:
     branches: [main]
-    paths-ignore: ['.github/workflows/azure-setup.yml', '**.md']
+    paths-ignore: ['.github/workflows/azure-setup.yml', '.github/workflows/reset-admin-password.yml', '.github/reset-admin-password.txt', '**.md']
   workflow_dispatch:
 
 permissions:
