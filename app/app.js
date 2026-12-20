@@ -10,6 +10,11 @@
     mixed: { emoji: '🎲', name: 'Mixed', blurb: 'A bit of everything' },
   };
   const KEYS = ['A', 'B', 'C', 'D'];
+  const SECTIONS = {
+    intro: { emoji: '🏛️', name: 'Introduction to FBLA', blurb: 'History, bylaws, events, creed and more' },
+    business: { emoji: '💼', name: 'Business topics', blurb: 'Finance, marketing, law, parli pro…' },
+    '': { emoji: '🌟', name: 'Everything', blurb: 'Questions from the whole bank' },
+  };
 
   // ---------- state ----------
   const store = {
@@ -22,6 +27,7 @@
   let quiz = null; // active quiz
   let lastResult = null;
   const prefs = store.get('fq.prefs') || { level: 'easy', count: 10, topic: '' };
+  if (prefs.section === undefined) prefs.section = '';
 
   // ---------- api ----------
   async function api(path, body) {
@@ -179,21 +185,31 @@
     try { mine = (await api('attempts')).attempts.filter((a) => a.status === 'finished'); } catch {}
     const best = mine.length ? Math.max(...mine.map((a) => a.score)) : null;
     const first = esc(session.user.displayName.split(' ')[0]);
-    const topics = Object.keys(meta.topics).sort();
+    const sectionTopics = (sec) => (sec && meta.sections?.[sec] ? meta.sections[sec].topics.slice() : Object.keys(meta.topics)).sort();
+    const sectionCount = (sec) => (sec && meta.sections?.[sec] ? meta.sections[sec].total : meta.total);
+    const topicOptions = () => `<option value="">🌟 All ${prefs.section ? esc(SECTIONS[prefs.section].name) : ''} topics</option>${sectionTopics(prefs.section).map((t) => `<option ${prefs.topic === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}`;
+    const introTip = () => (prefs.section === 'intro' ? '<p class="muted section-tip">🏁 The real Introduction to FBLA event is 100 questions in 50 minutes. To practice a full-length test, pick Mixed and type 100 as a custom count.</p>' : '');
+    if (prefs.section && !meta.sections?.[prefs.section]) prefs.section = '';
+    if (prefs.topic && !sectionTopics(prefs.section).includes(prefs.topic)) prefs.topic = '';
     view.innerHTML = `
-      <div class="greet"><h1>Hey ${first}! Ready to quest? 🏆</h1><p>Pick a level and how many questions you want. Questions and answer order change every time.</p></div>
+      <div class="greet"><h1>Hey ${first}! Ready to quest? 🏆</h1><p>Pick a section, a level and how many questions you want. Questions and answer order change every time.</p></div>
       <div class="setup-grid">
         <div class="card">
-          <p class="step-title">1 · Choose your level</p>
+          <p class="step-title">1 · Choose a section</p>
+          <div class="levels sections">${Object.entries(SECTIONS).map(([k, sct]) => `
+            <button class="level ${prefs.section === k ? 'on' : ''}" data-section="${k}"><span class="emoji">${sct.emoji}</span><strong>${sct.name}</strong><small>${sct.blurb} · ${sectionCount(k)} questions</small></button>`).join('')}
+          </div>
+          <div id="section-tip">${introTip()}</div>
+          <p class="step-title">2 · Choose your level</p>
           <div class="levels">${Object.entries(LEVELS).map(([k, l]) => `
             <button class="level ${prefs.level === k ? 'on' : ''}" data-level="${k}"><span class="emoji">${l.emoji}</span><strong>${l.name}</strong><small>${l.blurb}</small></button>`).join('')}
           </div>
-          <p class="step-title">2 · How many questions?</p>
+          <p class="step-title">3 · How many questions?</p>
           <div class="counts">${[5, 10, 15, 20, 25].map((n) => `<button class="count ${prefs.count === n ? 'on' : ''}" data-count="${n}">${n}</button>`).join('')}
             <input class="count-custom" id="custom-count" type="number" min="1" max="${meta.maxQuestions}" placeholder="Custom" value="${[5, 10, 15, 20, 25].includes(prefs.count) ? '' : prefs.count}" aria-label="Custom number of questions" />
           </div>
-          <p class="step-title">3 · Topic (optional)</p>
-          <select id="topic" style="margin-bottom:26px"><option value="">🌟 All topics</option>${topics.map((t) => `<option ${prefs.topic === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+          <p class="step-title">4 · Topic (optional)</p>
+          <select id="topic" style="margin-bottom:26px">${topicOptions()}</select>
           <p class="error" id="start-error"></p>
           <button class="btn gold big" id="start">Start quiz →</button>
         </div>
@@ -203,6 +219,13 @@
           <div class="mini-stat"><div class="n">${best == null ? '—' : best + '%'}</div><div class="l">your best score</div></div>
         </aside>
       </div>`;
+    view.querySelectorAll('[data-section]').forEach((b) => b.addEventListener('click', () => {
+      prefs.section = b.dataset.section;
+      if (prefs.topic && !sectionTopics(prefs.section).includes(prefs.topic)) prefs.topic = '';
+      view.querySelectorAll('[data-section]').forEach((x) => x.classList.toggle('on', x === b));
+      $('#topic').innerHTML = topicOptions();
+      $('#section-tip').innerHTML = introTip();
+    }));
     view.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => {
       prefs.level = b.dataset.level;
       view.querySelectorAll('[data-level]').forEach((x) => x.classList.toggle('on', x === b));
