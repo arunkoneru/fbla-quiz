@@ -50,6 +50,12 @@ function expect(cond, msg) {
     expect(att && att.status === 'finished' && typeof att.score === 'number', `admin sees the student's score (${att && att.score}%)`);
     const detail = await call(`attempt?id=${encodeURIComponent(att.id)}&user=${user}`, null, A);
     expect(detail.status === 200 && detail.json.questions.length === 3, 'admin can open the attempt review');
+    const meta = await call('meta', null, S);
+    const introTopics = meta.json.sections && meta.json.sections.intro && meta.json.sections.intro.topics;
+    expect(introTopics && introTopics.length > 0, 'meta lists the Introduction to FBLA section');
+    const intro = await call('quiz/start', { level: 'mixed', count: 100, section: 'intro' }, S);
+    expect(intro.status === 200 && intro.json.questions.length === 100, 'student can start a 100-question Introduction to FBLA practice test');
+    expect(intro.json.questions.every((q) => introTopics.includes(q.topic)), 'every practice-test question comes from the Introduction to FBLA section');
   } finally {
     const del = await call('manage/delete-student', { username: user }, A);
     expect(del.status === 200, 'temporary student deleted');

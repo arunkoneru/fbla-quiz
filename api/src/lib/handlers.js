@@ -9,7 +9,11 @@ const auth = require('./auth');
 const QUESTIONS = require(path.join(__dirname, '../../data/questions.json'));
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const LEVELS = ['easy', 'medium', 'hard'];
-const MAX_QUESTIONS = 50;
+const MAX_QUESTIONS = 100;
+const SECTIONS = {
+  intro: 'Introduction to FBLA',
+  business: 'Business topics',
+};
 
 const ok = (body) => ({ status: 200, body });
 const fail = (status, error) => ({ status, body: { error } });
@@ -109,12 +113,17 @@ async function me(req) {
 async function meta() {
   const topics = {};
   const levels = { easy: 0, medium: 0, hard: 0 };
+  const sections = {};
+  for (const [key, name] of Object.entries(SECTIONS)) sections[key] = { name, total: 0, topics: [] };
   for (const q of QUESTIONS) {
     levels[q.level]++;
-    topics[q.topic] = topics[q.topic] || { easy: 0, medium: 0, hard: 0 };
+    topics[q.topic] = topics[q.topic] || { easy: 0, medium: 0, hard: 0, section: q.section };
     topics[q.topic][q.level]++;
+    const sec = sections[q.section];
+    sec.total++;
+    if (!sec.topics.includes(q.topic)) sec.topics.push(q.topic);
   }
-  return ok({ total: QUESTIONS.length, levels, topics, maxQuestions: MAX_QUESTIONS });
+  return ok({ total: QUESTIONS.length, levels, topics, sections, maxQuestions: MAX_QUESTIONS });
 }
 
 async function startQuiz(req) {
@@ -122,9 +131,13 @@ async function startQuiz(req) {
   if (!u) return fail(401, 'Please sign in.');
   const level = String(req.body?.level || '');
   const topic = req.body?.topic ? String(req.body.topic) : '';
+  const section = req.body?.section ? String(req.body.section) : '';
   let count = parseInt(req.body?.count, 10);
   if (![...LEVELS, 'mixed'].includes(level)) return fail(400, 'Pick a level.');
-  const pool = QUESTIONS.filter((q) => (level === 'mixed' || q.level === level) && (!topic || q.topic === topic));
+  if (section && !SECTIONS[section]) return fail(400, 'Pick a section.');
+  const pool = QUESTIONS.filter((q) => (level === 'mixed' || q.level === level)
+    && (!section || q.section === section)
+    && (!topic || q.topic === topic));
   if (!pool.length) return fail(400, 'No questions match that choice.');
   if (!Number.isFinite(count) || count < 1) count = 10;
   count = Math.min(count, MAX_QUESTIONS, pool.length);
@@ -147,7 +160,7 @@ async function startQuiz(req) {
     rowKey: newRowKey(),
     displayName: u.n,
     level,
-    topic: topic || 'All topics',
+    topic: topic || (section ? `${SECTIONS[section]}: all topics` : 'All topics'),
     questions,
     answers: questions.map(() => null),
     score: 0,

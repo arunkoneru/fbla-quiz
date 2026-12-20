@@ -2,7 +2,7 @@
  {
   "id": "e01",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "What does FBLA stand for?",
   "options": [
    "Future Business Leaders of America",
@@ -16,12 +16,13 @@
    "Close, but FBLA covers all of business, not just banking.",
    "Not quite. FBLA is not a 'federation' and the word is 'Leaders', not 'Learners'.",
    "The word is 'Leaders', and the name ends with 'of America', not 'Association'."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e02",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "What are FBLA's official colors?",
   "options": [
    "Red and white",
@@ -35,12 +36,13 @@
    "Correct! FBLA's official colors are blue and gold.",
    "Green and silver are not FBLA's colors.",
    "Black and orange are not FBLA's colors."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e03",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "What is FBLA's motto?",
   "options": [
    "Learning to Do, Doing to Learn",
@@ -54,12 +56,13 @@
    "This sounds good, but it is not FBLA's official motto.",
    "Correct! FBLA's motto is 'Service, Education, Progress.'",
    "That is a common business saying, not FBLA's motto."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e04",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "What type of organization is FBLA?",
   "options": [
    "A government agency",
@@ -73,12 +76,13 @@
    "FBLA is a nonprofit, not a company that earns profit for owners.",
    "FBLA has nothing to do with professional sports.",
    "Correct! FBLA is a CTSO that helps students prepare for business careers."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e05",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Who came up with the idea for FBLA?",
   "options": [
    "Hamden L. Forkner",
@@ -92,12 +96,13 @@
    "Henry Ford founded Ford Motor Company, not FBLA.",
    "Benjamin Franklin lived long before FBLA existed (he died in 1790).",
    "Andrew Carnegie was a steel industrialist, not FBLA's founder."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e06",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In which state was the very first FBLA chapter started?",
   "options": [
    "Virginia",
@@ -111,12 +116,13 @@
    "Correct! The first chapter was chartered in Johnson City, Tennessee.",
    "California has many chapters, but it was not home to the first one.",
    "New York is where FBLA's idea was developed (at Columbia University), but the first chapter was in Tennessee."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e07",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In what year was the first FBLA chapter chartered?",
   "options": [
    "1937",
@@ -130,12 +136,13 @@
    "1969 is when FBLA became its own independent nonprofit.",
    "Correct! The first FBLA chapter was chartered in 1942.",
    "By 1995 FBLA had been around for more than 50 years."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e08",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "What is FBLA's biggest national conference called?",
   "options": [
    "The National Business Summit",
@@ -149,12 +156,13 @@
    "FBLA competitions are not called a World Cup.",
    "Shareholder meetings are for companies and their investors, not FBLA.",
    "Correct! The NLC is held each summer, where members compete and attend workshops."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e09",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Where is FBLA's national headquarters?",
   "options": [
    "Reston, Virginia",
@@ -168,12 +176,13 @@
    "Johnson City is where the first chapter started, not the headquarters.",
    "Chicago is not home to FBLA's headquarters.",
    "Close geographically! Reston is near Washington, D.C., but the office is in Virginia."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e10",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which FBLA division is for college and university students?",
   "options": [
    "FBLA Middle School",
@@ -187,12 +196,13 @@
    "Correct! FBLA Collegiate (formerly Phi Beta Lambda) is for college students.",
    "There is no 'FBLA Junior' division.",
    "FBLA High School is for high school students, not college students."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e11",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Who usually leads (presides over) a local chapter meeting?",
   "options": [
    "The chapter treasurer",
@@ -206,12 +216,13 @@
    "The reporter handles publicity, not running the meeting.",
    "Correct! The president presides over chapter meetings.",
    "The national CEO leads the whole organization, not local meetings."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e12",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which chapter officer takes the minutes (the written record) of a meeting?",
   "options": [
    "Treasurer",
@@ -225,12 +236,13 @@
    "The parliamentarian advises on meeting rules.",
    "The historian keeps a record of chapter activities over the year, like a scrapbook, but not the official minutes.",
    "Correct! The secretary records the minutes of each meeting."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e13",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which chapter officer is in charge of the chapter's money?",
   "options": [
    "Treasurer",
@@ -244,12 +256,13 @@
    "The secretary keeps minutes and correspondence, not money.",
    "The reporter shares chapter news and publicity.",
    "The vice president helps the president and leads when the president is absent."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e14",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which officer helps make sure meetings follow parliamentary procedure?",
   "options": [
    "Historian",
@@ -263,12 +276,13 @@
    "Correct! The parliamentarian advises the president on proper meeting rules.",
    "The treasurer manages money.",
    "The reporter handles publicity."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e15",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which officer shares chapter news with the school and local media?",
   "options": [
    "Parliamentarian",
@@ -282,12 +296,13 @@
    "The secretary keeps minutes, though they may help with communication.",
    "Correct! The reporter publicizes chapter activities.",
    "The treasurer handles money, not publicity."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e16",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which officer keeps a scrapbook or record of the chapter's activities for the year?",
   "options": [
    "President",
@@ -301,12 +316,13 @@
    "The treasurer keeps financial records, not the chapter's history.",
    "The parliamentarian focuses on meeting rules.",
    "Correct! The historian collects photos and records of the chapter's year."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e17",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Who is the adult that guides and supervises a local FBLA chapter?",
   "options": [
    "The chapter adviser",
@@ -320,7 +336,8 @@
    "The president is a student officer, not the adult adviser.",
    "The state governor runs the state government, not FBLA chapters.",
    "An assistant principal is not the FBLA adviser unless they volunteer for that role."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e18",
@@ -339,7 +356,8 @@
    "Correct! FBLA uses Robert's Rules of Order (Newly Revised) to run meetings.",
    "The Constitution is the law of the country, not a meeting rulebook.",
    "The Wall Street Journal is a business newspaper, not a meeting guide."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e19",
@@ -358,12 +376,13 @@
    "Dues are collected by the treasurer.",
    "Correct! The presiding officer taps the gavel to open meetings and keep order.",
    "A gavel is a working tool, not decoration."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e20",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "What should members wear at FBLA conferences?",
   "options": [
    "Pajamas",
@@ -377,12 +396,13 @@
    "Gym clothes are too casual for FBLA events.",
    "Beach wear does not meet the FBLA dress code.",
    "Correct! FBLA has a business professional dress code for conferences."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e21",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which of these is an FBLA competitive event?",
   "options": [
    "Public Speaking",
@@ -396,7 +416,8 @@
    "Free throws are basketball, not FBLA.",
    "Marching band is a music activity, not an FBLA event.",
    "Science fair projects are not FBLA events."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e22",
@@ -415,7 +436,8 @@
    "Correct! A budget plans your income and spending.",
    "A loan is borrowed money, not a spending plan.",
    "A tax on purchases is a sales tax, not a budget."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e23",
@@ -434,7 +456,8 @@
    "This is backwards and would give a loss when the business is profitable.",
    "Correct! Profit is what's left after subtracting expenses from revenue.",
    "Multiplying revenue and expenses has no business meaning."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e24",
@@ -453,7 +476,8 @@
    "An entrepreneur is a person, not a loan.",
    "Inspectors check businesses; they don't start them.",
    "Correct! Entrepreneurs create businesses and take the risk to earn a reward."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e25",
@@ -472,7 +496,8 @@
    "Shoes are a physical product, so they are a good.",
    "A smartphone is a physical product, so it is a good.",
    "Cereal is a physical product, so it is a good."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e26",
@@ -491,7 +516,8 @@
    "Correct! Higher demand with the same supply usually pushes prices up.",
    "When demand changes, the price usually changes too.",
    "Higher demand makes things more valuable, not free."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e27",
@@ -510,7 +536,8 @@
    "A tariff is a tax on imported goods.",
    "Correct! Banks pay interest on savings.",
    "A fee is money you pay the bank, not money it pays you."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e28",
@@ -529,7 +556,8 @@
    "A driver's license application is a different form.",
    "Taxes are filed with tax forms, not a résumé.",
    "Correct! A résumé shows employers why you're a good fit."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e29",
@@ -548,7 +576,8 @@
    "Video games are fun but not necessary, so they are a want.",
    "You need shoes, but designer brands are a want.",
    "Concerts are enjoyable but not necessary."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e30",
@@ -567,12 +596,13 @@
    "Correct! Listening and solving the problem builds trust and loyalty.",
    "Arguing usually loses the customer.",
    "Blaming the customer damages the relationship."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e31",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "FBLA's mission focuses on inspiring and preparing students to become what?",
   "options": [
    "Professional athletes",
@@ -586,12 +616,13 @@
    "FBLA is not focused on entertainment careers.",
    "Correct! FBLA prepares students to become community-minded business leaders in a global society.",
    "Some members may enter politics, but that is not FBLA's mission."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e32",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which FBLA division is designed for middle school students?",
   "options": [
    "FBLA Collegiate",
@@ -605,12 +636,13 @@
    "FBLA Professional is for adults and alumni who support FBLA.",
    "There is no FBLA Elementary division.",
    "Correct! FBLA Middle School is for middle school students."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e33",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "At what level do members usually compete before going to the National Leadership Conference?",
   "options": [
    "State Leadership Conference",
@@ -624,12 +656,13 @@
    "The Olympics are a sports event, not FBLA.",
    "City council meetings are local government meetings.",
    "School board meetings are about running school districts."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e34",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "Why do FBLA chapters do community service projects?",
   "options": [
    "Only to earn money for members",
@@ -643,12 +676,13 @@
    "Correct! Service is part of FBLA's motto and builds leadership.",
    "No law requires FBLA chapters to do service.",
    "Service projects are not a way to skip school."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e35",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "What does CTSO stand for?",
   "options": [
    "Certified Teacher Support Office",
@@ -662,7 +696,8 @@
    "That sounds business-like, but it is not the meaning of CTSO.",
    "Correct! FBLA is a Career and Technical Student Organization.",
    "That is not what CTSO stands for."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e36",
@@ -681,7 +716,8 @@
    "Leaving early isn't a motion.",
    "Counting votes happens after a motion is discussed.",
    "Correct! A motion is a formal proposal, like 'I move that we hold a car wash.'"
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e37",
@@ -700,7 +736,8 @@
    "The meeting continues so the motion can be handled.",
    "Main motions are usually discussed (debated) before voting.",
    "The treasurer doesn't approve motions; the members vote."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e38",
@@ -719,7 +756,8 @@
    "Correct! Adjourning formally ends the meeting.",
    "Voting is a separate step.",
    "Reading minutes is a step near the beginning of a meeting."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e39",
@@ -738,7 +776,8 @@
    "A quorum has nothing to do with money.",
    "Correct! Without a quorum, the group can't officially make decisions.",
    "The person who runs the meeting is the presiding officer (chair)."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e40",
@@ -757,7 +796,8 @@
    "A patent protects inventions; it's not one of the 4 Ps.",
    "A partnership is a type of business ownership.",
    "Correct! The 4 Ps are Product, Price, Place and Promotion."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e41",
@@ -776,7 +816,8 @@
    "Debit cards use your own money; credit cards borrow money.",
    "Nothing is free; you must pay the bill later.",
    "Gift cards are prepaid; credit cards are borrowed money."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e42",
@@ -795,7 +836,8 @@
    "Correct! A sole proprietorship has one owner.",
    "A partnership has two or more owners.",
    "A cooperative is owned by its members."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e43",
@@ -814,7 +856,8 @@
    "Employees work for a company; owning stock makes you a part owner.",
    "Correct! A share of stock is a small slice of ownership.",
    "Customers buy products; shareholders own part of the company."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e44",
@@ -833,7 +876,8 @@
    "Gaming isn't professional networking.",
    "TV is not networking.",
    "Correct! Networking means making connections that can help your career."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e45",
@@ -852,7 +896,8 @@
    "Taking company supplies for personal use is a form of theft.",
    "Sharing private information breaks trust and may break the law.",
    "Passing off others' work as your own is dishonest."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e46",
@@ -871,7 +916,8 @@
    "Correct! It's short enough to deliver during an elevator ride, about 30 to 60 seconds.",
    "It's a business term, not a sports term.",
    "It's about being brief and clear, not loud."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e47",
@@ -890,7 +936,8 @@
    "A budget plans money.",
    "Correct! An agenda keeps a meeting organized.",
    "A thank-you note is a courtesy, not an agenda."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e48",
@@ -909,12 +956,13 @@
    "Unpaid bills are liabilities.",
    "Taxes owed are liabilities.",
    "Correct! Cash is something of value the business owns, so it's an asset."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e49",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which groups of students can join FBLA?",
   "options": [
    "Middle school, high school and college students",
@@ -928,7 +976,8 @@
    "FBLA welcomes younger students too.",
    "You don't need to own a business to join.",
    "Students in many grades can join FBLA."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e50",
@@ -947,12 +996,13 @@
    "Correct! Knowing about the company helps you answer and ask good questions.",
    "Dress professionally for interviews.",
    "Preparation helps you feel confident and give strong answers."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m01",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In what year did Hamden L. Forkner develop the concept of FBLA?",
   "options": [
    "1937",
@@ -966,12 +1016,13 @@
    "1942 is when the first chapter was chartered, five years after the idea.",
    "1958 is when the college division (Phi Beta Lambda) began.",
    "1969 is when FBLA became an independent nonprofit."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m02",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Hamden L. Forkner developed the FBLA concept while at which school?",
   "options": [
    "Harvard Business School",
@@ -985,12 +1036,13 @@
    "Correct! Forkner was a professor at Teachers College, Columbia University in New York.",
    "Stanford is not connected to FBLA's founding.",
    "The first chapter was in Tennessee, but the idea came from Columbia's Teachers College."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m03",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In which city was the first FBLA chapter chartered?",
   "options": [
    "Reston, Virginia",
@@ -1004,12 +1056,13 @@
    "Right state, wrong city.",
    "Correct! The first chapter was at Science Hill High School in Johnson City, Tennessee.",
    "New York is where the idea started, not the first chapter."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m04",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Which organization officially agreed to sponsor FBLA in 1940?",
   "options": [
    "The U.S. Chamber of Commerce",
@@ -1023,12 +1076,13 @@
    "The Federal Reserve is the central bank and does not sponsor student groups.",
    "The Department of Labor is a government agency, not FBLA's sponsor.",
    "Correct! The National Council for Business Education accepted sponsorship of FBLA in 1940."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m05",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In what year was the college division, originally called Phi Beta Lambda, formed?",
   "options": [
    "1958",
@@ -1042,12 +1096,13 @@
    "1937 is when the overall FBLA idea was developed.",
    "1994 is when the middle school division was created.",
    "2022 is when Phi Beta Lambda was renamed FBLA Collegiate."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m06",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In what year did FBLA become an independent, nonprofit educational association with its own board of directors?",
   "options": [
    "1942",
@@ -1061,12 +1116,13 @@
    "Correct! In 1969 FBLA-PBL, Inc. became an independent nonprofit.",
    "1987 is not the year FBLA became independent.",
    "FBLA was independent long before 2001."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m07",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "In what year was the middle school division (originally FBLA-Middle Level) created?",
   "options": [
    "1958",
@@ -1080,12 +1136,13 @@
    "1969 is when FBLA became independent.",
    "Correct! The middle school division was created in 1994.",
    "The middle school division already existed by 2010."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m08",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "In 2022, what was Phi Beta Lambda renamed?",
   "options": [
    "FBLA Professional",
@@ -1099,12 +1156,13 @@
    "There is no 'FBLA University' division.",
    "This is not an FBLA division name.",
    "Correct! In 2022 Phi Beta Lambda became FBLA Collegiate."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m09",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "How does the FBLA Creed begin?",
   "options": [
    "\"I believe education is the right of every person.\"",
@@ -1118,12 +1176,13 @@
    "This is not part of the FBLA Creed.",
    "This imitates the U.S. Constitution, not the FBLA Creed.",
    "This is a nice quote, but not the Creed's opening."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m10",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "During which season is the National Leadership Conference usually held?",
   "options": [
    "Winter",
@@ -1137,12 +1196,13 @@
    "Correct! NLC is held each summer, usually in late June or early July.",
    "FBLA has fall leadership events, but NLC is in summer.",
    "Spring is when most State Leadership Conferences happen."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m11",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "In which type of FBLA event do competitors act out a business scenario in front of judges?",
   "options": [
    "Objective test",
@@ -1156,12 +1216,13 @@
    "Production events focus on creating a product or skill demonstration.",
    "Correct! In role play events, you respond to a business situation as if it were real.",
    "Written reports are submitted documents, not acted out."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m12",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "What do FBLA objective test events mainly measure?",
   "options": [
    "Public speaking skills",
@@ -1175,7 +1236,8 @@
    "Skits are part of role plays or presentations.",
    "Design is judged in events like Graphic Design.",
    "Correct! Objective tests measure knowledge of a subject like Accounting or Economics."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m13",
@@ -1194,7 +1256,8 @@
    "Amend changes the wording of a motion.",
    "Refer sends the motion to a committee for study.",
    "Recess is a short break in the meeting."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m14",
@@ -1213,7 +1276,8 @@
    "Correct! A main motion passes with a majority vote.",
    "Unanimous consent is used for routine matters, not required for main motions.",
    "One-quarter is far too low to pass a motion."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m15",
@@ -1232,7 +1296,8 @@
    "Lay on the Table temporarily sets a motion aside.",
    "Correct! Amend changes a motion by adding, striking out or substituting words.",
    "Previous Question ends debate."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m16",
@@ -1251,7 +1316,8 @@
    "Adjourn ends the meeting.",
    "Point of Order points out a rule being broken.",
    "Correct! Referring (Commit) sends the motion to a committee to study and report back."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m17",
@@ -1270,7 +1336,8 @@
    "Ending the meeting is done with a motion to adjourn.",
    "A break is a motion to recess.",
    "Changing a motion is done by amending."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m18",
@@ -1289,7 +1356,8 @@
    "Correct! Two taps call the meeting to order.",
    "Three taps signal members to stand.",
    "Vote results are announced aloud, not with two taps."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m19",
@@ -1308,12 +1376,13 @@
    "Adjournment is the last step.",
    "Correct! Approving the last meeting's minutes comes early.",
    "Announcements come near the end."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m20",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "If the chapter president is absent, who normally presides over the meeting?",
   "options": [
    "The secretary",
@@ -1327,12 +1396,13 @@
    "The adviser guides the chapter, but student officers run meetings.",
    "The treasurer handles money.",
    "Correct! The vice president presides when the president is absent."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m21",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Publications & Programs",
   "q": "Which month is Career and Technical Education (CTE) Month, which FBLA chapters celebrate?",
   "options": [
    "February",
@@ -1346,31 +1416,33 @@
    "May is not CTE Month.",
    "September is not CTE Month.",
    "December is not CTE Month."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m22",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Publications & Programs",
   "q": "What are the four levels of FBLA's Business Achievement Awards (BAA)?",
   "options": [
-   "Bronze, Silver, Gold, Platinum",
+   "Contributor, Leader, Advocate, Capstone",
    "Future, Business, Leader, America",
-   "Rookie, Pro, All-Star, Legend",
-   "Service, Education, Progress, Leadership"
+   "Bronze, Silver, Gold, Platinum",
+   "Local, State, Regional, National"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": [
-   "Those sound like medal levels, but not BAA.",
-   "Correct! The BAA levels spell out the organization's name: Future, Business, Leader, America.",
-   "Those are sports-style levels, not BAA.",
-   "'Service, Education, Progress' is FBLA's motto, not the BAA levels."
-  ]
+   "Correct! The Business Achievement Awards now have four levels: Contributor, Leader, Advocate and Capstone.",
+   "Future, Business, Leader, America was the older BAA structure. It has been replaced.",
+   "These are not BAA levels.",
+   "These are organization levels, not BAA levels."
+  ],
+  "section": "intro"
  },
  {
   "id": "m23",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Publications & Programs",
   "q": "What does FBLA's Community Service Awards program recognize?",
   "options": [
    "The best fundraiser",
@@ -1384,13 +1456,14 @@
    "Test scores are recognized in competitive events.",
    "Correct! Members earn Community Service Awards for documented volunteer hours.",
    "Attendance is not what this program recognizes."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m24",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
-  "q": "Who is the FBLA Professional division for?",
+  "topic": "FBLA Organization",
+  "q": "Who is the FBLA Network (formerly the Professional Division) for?",
   "options": [
    "Middle school students",
    "High school seniors only",
@@ -1403,7 +1476,8 @@
    "High school students belong to FBLA High School.",
    "College students belong to FBLA Collegiate.",
    "Correct! FBLA Professional connects alumni, business people and supporters."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m25",
@@ -1422,7 +1496,8 @@
    "Revenue minus expenses gives net income, not assets.",
    "This has the pieces in the wrong order.",
    "This combines unrelated items."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m26",
@@ -1441,7 +1516,8 @@
    "Correct! Gross pay is your total earnings; net pay is what's left after deductions.",
    "Gross pay is before taxes and deductions.",
    "Net pay is all take-home pay, not just bonuses."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m27",
@@ -1460,7 +1536,8 @@
    "Revenue is money earned from sales.",
    "Correct! Opportunity cost is the value of the next-best choice you give up.",
    "A sunk cost is money already spent that can't be recovered."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m28",
@@ -1479,7 +1556,8 @@
    "Compound interest applies to savings and investments too.",
    "Compound interest grows each period.",
    "Correct! Interest is added to your balance, so the next round earns even more."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m29",
@@ -1498,7 +1576,8 @@
    "Unemployment is a separate measure.",
    "Imports relate to trade, not inflation directly.",
    "Inflation is not a tax, though it reduces buying power."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m30",
@@ -1517,7 +1596,8 @@
    "Correct! GDP measures a country's total economic output.",
    "Employment is measured by labor statistics.",
    "The stock market's value is not GDP."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m31",
@@ -1536,7 +1616,8 @@
    "Objectives are goals, not part of SWOT.",
    "Correct! SWOT stands for Strengths, Weaknesses, Opportunities and Threats.",
    "Obligations are not part of SWOT."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m32",
@@ -1555,7 +1636,8 @@
    "An LLC can be sued; the owners are protected personally.",
    "LLCs can have one or many owners.",
    "Correct! Limited liability protects personal property like a home or car."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m33",
@@ -1574,7 +1656,8 @@
    "A mall is a place to sell, not a target market.",
    "The stock market is for buying and selling company shares.",
    "A target market can include anyone likely to buy, not just a competitor's customers."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m34",
@@ -1593,7 +1676,8 @@
    "Correct! Beyond the break-even point, the business starts earning profit.",
    "Closing is different from break-even.",
    "Cutting prices doesn't define break-even."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m35",
@@ -1612,7 +1696,8 @@
    "Shipping depends on order volume, so it's variable.",
    "Correct! Rent stays the same no matter how much you sell.",
    "Commissions rise with sales, so they're variable."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m36",
@@ -1631,7 +1716,8 @@
    "Age itself isn't scored, though length of credit history is.",
    "Bank accounts aren't part of a credit score.",
    "Correct! Paying bills on time is the biggest factor (about 35%)."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m37",
@@ -1650,7 +1736,8 @@
    "That is the opposite of diversification and is riskier.",
    "Cash at home earns nothing and can be lost or stolen.",
    "Lottery tickets are gambling, not investing."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m38",
@@ -1669,12 +1756,13 @@
    "Correct! Bonds are loans you make, which are repaid with interest.",
    "A checking account is for everyday banking.",
    "Insurance protects against risk; it is not a bond."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m39",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Bylaws",
   "q": "What are a chapter's bylaws?",
   "options": [
    "The chapter's social media posts",
@@ -1688,7 +1776,8 @@
    "Fundraisers are activities, not governing rules.",
    "Correct! Bylaws cover things like officer duties, elections and dues.",
    "Snack schedules are not bylaws."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m40",
@@ -1707,7 +1796,8 @@
    "Jokes aren't part of the official record.",
    "Minutes should be neutral and not reflect opinions.",
    "Correct! Minutes record actions taken, not every word."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m41",
@@ -1726,7 +1816,8 @@
    "Typing speed is a hard (technical) skill.",
    "Spreadsheet skills are hard skills.",
    "Programming is a hard skill."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m42",
@@ -1745,7 +1836,8 @@
    "Correct! A monopoly has a single seller and no close substitutes.",
    "An oligopoly has a few large sellers.",
    "A partnership is a type of business ownership, not a market structure."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m43",
@@ -1764,7 +1856,8 @@
    "Tax increases are government policy, not a recession.",
    "Correct! Recessions usually bring falling output and rising unemployment.",
    "A product launch is a business event."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m44",
@@ -1783,7 +1876,8 @@
    "Price is one of the 4 Ps, not the brand itself.",
    "That's 'place' in the marketing mix.",
    "Correct! A brand is how customers recognize and feel about a company."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m45",
@@ -1802,7 +1896,8 @@
    "Accounting tracks financial information.",
    "Payroll pays employees.",
    "Manufacturing makes products."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m46",
@@ -1821,12 +1916,13 @@
    "Correct! ROI = gain ÷ cost = $20 ÷ $100 = 20%.",
    "That's ten times too small.",
    "That would mean a $12 gain."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m47",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "How do members usually earn a spot to compete at the National Leadership Conference?",
   "options": [
    "By paying an extra fee",
@@ -1840,12 +1936,13 @@
    "Holding an office doesn't automatically qualify you to compete.",
    "Correct! Top finishers at state usually advance to nationals.",
    "Fundraising doesn't determine competitive eligibility."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m48",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which FBLA event asks competitors to write a plan for a new business and present it?",
   "options": [
    "Accounting",
@@ -1859,7 +1956,8 @@
    "Impromptu Speaking gives you a topic with little prep time.",
    "Job Interview focuses on applying for a position.",
    "Correct! Business Plan involves writing a plan and presenting it to judges."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m49",
@@ -1878,12 +1976,13 @@
    "Exactly half is a tie, which fails.",
    "Two-thirds is a higher threshold for special motions.",
    "That's unanimous, not majority."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m50",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "Which phrase best describes FBLA's vision?",
   "options": [
    "To be the largest sports club",
@@ -1897,12 +1996,13 @@
    "Correct! FBLA's vision is to be the premier student business organization.",
    "FBLA supports business education; it doesn't replace classes.",
    "FBLA is a nonprofit focused on education."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h01",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "On what date was the first FBLA chapter chartered?",
   "options": [
    "February 3, 1942",
@@ -1916,12 +2016,13 @@
    "1937 is when the idea was developed, and July 4 is Independence Day.",
    "1958 is the start of the college division.",
    "1969 is when FBLA became independent."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h02",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "At which school was the first FBLA chapter chartered?",
   "options": [
    "Central High School",
@@ -1935,12 +2036,13 @@
    "Correct! Science Hill High School in Johnson City, Tennessee, had the first chapter.",
    "The idea came from Columbia's Teachers College, but this school is not the answer.",
    "Reston is home to the headquarters, not the first chapter."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h03",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "Complete this line from the FBLA Creed: \"I believe every person should prepare for a useful ___.\"",
   "options": [
    "career path",
@@ -1954,12 +2056,13 @@
    "Education appears in the Creed's first line, not here.",
    "Correct! The line continues: '…and carry on that occupation in a manner that brings the greatest good to the greatest number.'",
    "Citizenship is not the word used in this line."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h04",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "Which of these is one of FBLA's official goals?",
   "options": [
    "Guarantee every member a job",
@@ -1973,12 +2076,13 @@
    "Competing is encouraged, but winning everything is not a goal.",
    "FBLA is not a lobbying organization.",
    "Correct! Helping students move from school to work is one of FBLA's goals."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h05",
   "level": "hard",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Publications & Programs",
   "q": "Which nonprofit was FBLA's long-time national service partner, supported through decades of chapter fundraising?",
   "options": [
    "March of Dimes",
@@ -1992,7 +2096,8 @@
    "Habitat is a great cause, but it was not FBLA's long-time national partner.",
    "Chapters may hold blood drives, but the Red Cross wasn't the long-time national partner.",
    "Make-A-Wish was not FBLA's long-time national service partner."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h06",
@@ -2011,7 +2116,8 @@
    "Correct! It sets a motion aside temporarily for urgent business; it can be taken from the table later.",
    "Sending to a committee is the motion to Refer (Commit).",
    "Ending the meeting is Adjourn."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h07",
@@ -2030,7 +2136,8 @@
    "The chair does not usually make motions.",
    "Correct! This prevents the losing side from simply re-arguing every decision.",
    "Absent members can't move to reconsider."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h08",
@@ -2049,7 +2156,8 @@
    "A main motion brings business before the group and ranks lowest.",
    "Reconsider is a motion that brings a question again before the assembly.",
    "Correct! Recess is a privileged motion, like Adjourn and Raise a Question of Privilege."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h09",
@@ -2068,7 +2176,8 @@
    "Main motions are fully debatable.",
    "An amendment to a debatable motion is itself debatable.",
    "Postpone to a certain time is debatable, but only on the postponement."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h10",
@@ -2087,7 +2196,8 @@
    "Correct! Fix the Time to Which to Adjourn is the highest-ranking motion.",
    "Recess ranks below Adjourn.",
    "Previous Question is a subsidiary motion and ranks below all privileged motions."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h11",
@@ -2106,7 +2216,8 @@
    "Unanimous consent can be used, but it's not required.",
    "Correct! Suspending the rules requires a two-thirds vote.",
    "One-third is far too low."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h12",
@@ -2125,7 +2236,8 @@
    "Unanimity isn't required.",
    "One-quarter is far too low.",
    "Correct! Changing the limits of debate requires a two-thirds vote."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h13",
@@ -2144,7 +2256,8 @@
    "No motion splits the chapter itself.",
    "Separating a motion into parts is 'Division of a Question', a different motion.",
    "Elections follow the bylaws and are not called a Division."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h14",
@@ -2163,7 +2276,8 @@
    "Correct! An Appeal lets the assembly decide whether to uphold the chair's ruling.",
    "Adjourn ends the meeting and doesn't address the ruling.",
    "Lay on the Table sets aside pending business, not rulings."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h15",
@@ -2182,7 +2296,8 @@
    "Unlimited amendments would make meetings confusing.",
    "Correct! A primary amendment can be amended once by a secondary amendment, and no further.",
    "Amendments of the third degree are not allowed."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h16",
@@ -2201,7 +2316,8 @@
    "One-third may be set by bylaws, but it's not the default.",
    "Whoever attends is not automatically a quorum.",
    "Correct! The default quorum is a majority of the entire membership."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h17",
@@ -2220,7 +2336,8 @@
    "A motion needs more 'yes' than 'no' votes to pass.",
    "The secretary does not break ties.",
    "There's no automatic revote."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h18",
@@ -2239,7 +2356,8 @@
    "Correct! It drops the motion for the rest of the session.",
    "That is Refer to a Committee.",
    "That is Adjourn."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h19",
@@ -2258,7 +2376,8 @@
    "The chair is a member and keeps the right to vote in some cases.",
    "Correct! The chair may vote when it affects the result, and always on secret ballots.",
    "There's no special rule about voting only on adjournment."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h20",
@@ -2277,7 +2396,8 @@
    "Losing customers is not an accounting term like this.",
    "Taxes on profit are income taxes.",
    "Correct! A $10,000 machine used for 5 years might be expensed at $2,000 per year."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h21",
@@ -2296,7 +2416,8 @@
    "Money owed to suppliers is accounts payable, a liability.",
    "Cash is its own asset account.",
    "The owner's investment is owner's equity."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h22",
@@ -2315,7 +2436,8 @@
    "Correct! The current ratio shows whether a business can pay its short-term debts.",
    "That is the debt-to-equity ratio.",
    "That is asset turnover."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h23",
@@ -2334,7 +2456,8 @@
    "Every transaction must be recorded.",
    "Correct! Assets increase with debits and decrease with credits.",
    "Equity is a separate category of accounts."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h24",
@@ -2353,7 +2476,8 @@
    "$80 is the gross profit in dollars, not the margin.",
    "Check the math: 200 − 120 = 80, and 80 ÷ 200 = 40%.",
    "Correct! Gross profit is $80, and $80 ÷ $200 = 40%."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h25",
@@ -2372,7 +2496,8 @@
    "That divides fixed costs by the price, ignoring variable costs.",
    "That divides fixed costs by the variable cost.",
    "That uses the wrong contribution per unit."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h26",
@@ -2391,7 +2516,8 @@
    "Correct! The cash flow statement tracks where cash came from and where it went.",
    "The income statement shows revenue, expenses and net income.",
    "A trial balance checks that debits equal credits."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h27",
@@ -2410,7 +2536,8 @@
    "Movie tickets have many substitutes, so demand is elastic.",
    "Correct! People need insulin regardless of price, so demand barely changes.",
    "Designer handbags are luxuries, so demand is elastic."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h28",
@@ -2429,7 +2556,8 @@
    "The Treasury manages government finances and issues debt.",
    "The SEC regulates securities markets.",
    "Correct! The Fed manages the money supply and interest rates."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h29",
@@ -2448,7 +2576,8 @@
    "Raising rates makes loans more expensive.",
    "Government spending is set by Congress.",
    "The Fed doesn't set taxes."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h30",
@@ -2467,7 +2596,8 @@
    "Correct! At the lower price, buyers want more than sellers will supply.",
    "A binding ceiling changes how much is supplied and demanded.",
    "A ceiling keeps prices from rising above it."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h31",
@@ -2486,7 +2616,8 @@
    "Protectionism limits trade with tariffs and quotas.",
    "Correct! Comparative advantage explains why trade benefits both sides.",
    "Inflation is rising prices."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h32",
@@ -2505,7 +2636,8 @@
    "An oligopoly has a few large sellers.",
    "Monopolistic competition has many sellers with differentiated products.",
    "Correct! In perfect competition, sellers are price takers."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h33",
@@ -2524,7 +2656,8 @@
    "Economies of scale are about lower cost per unit as production grows.",
    "Opportunity cost is the next-best alternative you give up.",
    "Inflation is a rise in prices."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h34",
@@ -2543,7 +2676,8 @@
    "Correct! 72 ÷ 8 = 9 years.",
    "That would be a 6% rate.",
    "72 is the number you divide by, not the answer."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h35",
@@ -2562,7 +2696,8 @@
    "Unemployment is funded mostly by employer taxes (FUTA/SUTA).",
    "Correct! FICA stands for the Federal Insurance Contributions Act.",
    "Highways are funded by fuel taxes and other sources."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h36",
@@ -2581,7 +2716,8 @@
    "IRAs are individual accounts you fund yourself.",
    "Roth IRAs have annual contribution limits.",
    "Correct! You pay tax now so qualified withdrawals in retirement are tax-free."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h37",
@@ -2600,7 +2736,8 @@
    "Attendance bonuses aren't retirement matches.",
    "A match does not need to be repaid.",
    "Health insurance is a separate benefit."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h38",
@@ -2619,7 +2756,8 @@
    "Correct! APR helps you compare the true cost of loans.",
    "Credit scores are separate, though they affect your APR.",
    "That's the principal."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h39",
@@ -2638,7 +2776,8 @@
    "That ignores the debts.",
    "Correct! Net worth = assets − liabilities = $30,000.",
    "That's the debt amount."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h40",
@@ -2657,7 +2796,8 @@
    "Partnership profits pass through to partners and are taxed once.",
    "S corporations pass income through to shareholders.",
    "Correct! C corps pay corporate tax, then shareholders pay tax on dividends."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h41",
@@ -2676,7 +2816,8 @@
    "Politeness is nice but not a legal element.",
    "Taking time to think is wise, but it's not the legal meaning.",
    "Lawyer fees are not consideration in this sense."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h42",
@@ -2695,7 +2836,8 @@
    "Correct! Trademarks protect names, logos and slogans that identify a brand.",
    "Copyrights protect creative works like books, music and software.",
    "Trade secrets protect confidential business information, like recipes."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h43",
@@ -2714,7 +2856,8 @@
    "Prestige pricing uses high prices to signal luxury.",
    "Correct! Penetration pricing uses a low price to attract customers fast.",
    "Cost-plus adds a markup to cost and isn't about market share."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h44",
@@ -2733,7 +2876,8 @@
    "Maturity comes after growth.",
    "Growth comes before maturity.",
    "Correct! Products are introduced, grow, mature, then decline."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h45",
@@ -2752,7 +2896,8 @@
    "Safety is the second level.",
    "Esteem is just below the top.",
    "Physiological needs like food and water form the base."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h46",
@@ -2771,7 +2916,8 @@
    "Correct! These four functions describe what managers do.",
    "Those are financial activities.",
    "Those are the 4 Ps of marketing."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h47",
@@ -2790,7 +2936,8 @@
    "That's the definition of a stakeholder.",
    "Correct! Employees, customers and the community are stakeholders; shareholders are owners.",
    "The term has nothing to do with steak!"
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h48",
@@ -2809,7 +2956,8 @@
    "That describes a C corporation's double taxation.",
    "S corps are usually for-profit businesses.",
    "Correct! S corps avoid double taxation through pass-through taxation."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h49",
@@ -2828,7 +2976,8 @@
    "Subsidiary motions change or dispose of the main motion, like Amend.",
    "Privileged motions deal with urgent matters, like Recess or Adjourn.",
    "Main motions bring new business before the group."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h50",
@@ -2847,12 +2996,13 @@
    "Correct! Three taps signal members to rise, for example for the pledge.",
    "One tap follows the announcement of adjournment.",
    "Vote results are announced aloud, followed by one tap."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e051",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "What are the three levels of FBLA, from smallest to largest?",
   "options": [
    "Class, grade, school",
@@ -2866,12 +3016,13 @@
    "Those words fit sports, not FBLA's structure.",
    "FBLA isn't organized by government areas like counties.",
    "Correct! Members join a local chapter, which belongs to a state chapter and the national organization."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e052",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which FBLA division is for students in grades 9 through 12?",
   "options": [
    "FBLA Elementary",
@@ -2885,12 +3036,13 @@
    "FBLA Professional is for adults and alumni.",
    "Correct! FBLA High School serves students in grades 9 to 12.",
    "FBLA Collegiate is for college students."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e053",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which officer helps the president and takes over when the president is absent?",
   "options": [
    "Reporter",
@@ -2904,12 +3056,13 @@
    "The treasurer manages chapter money.",
    "The historian keeps a record of chapter activities.",
    "Correct! The vice president supports the president and presides when needed."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e054",
   "level": "easy",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "How are chapter officers usually chosen?",
   "options": [
    "The principal picks them at random",
@@ -2923,12 +3076,13 @@
    "Officers are elected, not first come, first served.",
    "Correct! Chapter members vote to elect officers, following the bylaws.",
    "The national office doesn't choose local officers."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e055",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "Mission, Pledge, Creed & Goals",
   "q": "Which word is NOT part of FBLA's motto 'Service, Education, Progress'?",
   "options": [
    "Service",
@@ -2942,12 +3096,13 @@
    "Education is the second word of the motto.",
    "Progress is the third word of the motto.",
    "Correct! 'Victory' is not in the motto."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e056",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "The letter 'A' in FBLA stands for what?",
   "options": [
    "Association",
@@ -2961,12 +3116,13 @@
    "FBLA is not an academy.",
    "Achievement is important, but it is not part of the name.",
    "Correct! Future Business Leaders of America."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e057",
   "level": "easy",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "The 'L' in FBLA stands for what?",
   "options": [
    "League",
@@ -2980,12 +3136,13 @@
    "FBLA members are learners, but the name says 'Leaders'.",
    "Correct! FBLA prepares students to become business leaders.",
    "Business law is a topic, but 'L' stands for Leaders."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e058",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Publications & Programs",
   "q": "What do FBLA members do at conferences besides competing?",
   "options": [
    "Take final exams for school",
@@ -2999,12 +3156,13 @@
    "There's a lot more than competitions at a conference.",
    "Correct! Conferences are full of learning and networking.",
    "Conferences are focused on leadership and learning."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e059",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which FBLA event asks you to answer an interviewer's questions about a job?",
   "options": [
    "Job Interview",
@@ -3018,12 +3176,13 @@
    "Graphic Design is about creating visuals.",
    "Accounting is an objective test about financial records.",
    "Economics is an objective test."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e060",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which FBLA event involves building a website?",
   "options": [
    "Business Law",
@@ -3037,12 +3196,13 @@
    "Personal Finance is a test about money management.",
    "Correct! Competitors design and build a website on a given topic.",
    "Public Speaking is a speech, not a website."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e061",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which FBLA event involves writing computer programs?",
   "options": [
    "Banking & Financial Systems",
@@ -3056,12 +3216,13 @@
    "Impromptu Speaking is about speaking with little prep.",
    "Marketing focuses on promoting products.",
    "Correct! Competitors create and present a program that solves a problem."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e062",
   "level": "easy",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "In Impromptu Speaking, how much preparation time do you get?",
   "options": [
    "You read a speech someone else wrote",
@@ -3075,7 +3236,8 @@
    "Impromptu speakers get only a few minutes at most.",
    "That's a prepared speech, not impromptu.",
    "Correct! 'Impromptu' means without much preparation."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "e063",
@@ -3094,7 +3256,8 @@
    "Expenses are money going out.",
    "Correct! Revenue (or sales) is money coming in from customers.",
    "Debt is money owed to others."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e064",
@@ -3113,7 +3276,8 @@
    "Assets are things the business owns.",
    "Revenue is money coming in, not going out.",
    "Correct! Expenses are the costs of running a business."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e065",
@@ -3132,7 +3296,8 @@
    "A sole proprietorship has only one owner.",
    "A franchise fee is a payment, not a type of business ownership.",
    "A monopoly is a market with one seller, not an ownership type."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e066",
@@ -3151,7 +3316,8 @@
    "Correct! Every time you buy a snack, you're a consumer.",
    "That's not a consumer.",
    "That's a producer."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e067",
@@ -3170,7 +3336,8 @@
    "That's not the economic meaning of producer.",
    "That's not what a producer is.",
    "Correct! Producers create what consumers buy."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e068",
@@ -3189,7 +3356,8 @@
    "That's not a type of business organization.",
    "Correct! Multinational companies operate across many countries.",
    "A local nonprofit serves its community."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e069",
@@ -3208,7 +3376,8 @@
    "Many nonprofits have paid staff.",
    "Nonprofits can earn more than they spend; they reinvest it.",
    "Correct! FBLA itself is a nonprofit."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e070",
@@ -3227,7 +3396,8 @@
    "That's production.",
    "That's accounting.",
    "That's human resources."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e071",
@@ -3246,7 +3416,8 @@
    "A logo is a visual symbol.",
    "A contract is a legal agreement, not a logo.",
    "A logo is not a tax."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e072",
@@ -3265,7 +3436,8 @@
    "That's a staff directory.",
    "That's net income.",
    "Slogans are short and catchy."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e073",
@@ -3284,7 +3456,8 @@
    "That's product.",
    "That's promotion.",
    "Correct! Place is about where and how customers can buy the product."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e074",
@@ -3303,7 +3476,8 @@
    "Debit cards draw from a bank account.",
    "Correct! Debit cards spend money you already have.",
    "That's store credit."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e075",
@@ -3322,7 +3496,8 @@
    "Correct! Experts often suggest saving 3 to 6 months of expenses.",
    "That's not what emergency savings are for.",
    "Emergency funds aren't for taxes."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e076",
@@ -3341,7 +3516,8 @@
    "Borrowing to save usually costs more in interest than you earn.",
    "Correct! 'Pay yourself first' builds savings automatically.",
    "Waiting for luck isn't a plan."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e077",
@@ -3360,7 +3536,8 @@
    "That's debt.",
    "That's spending or expenses.",
    "Correct! Income is money coming in."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e078",
@@ -3379,7 +3556,8 @@
    "Investing is putting money to work to grow.",
    "Correct! It helps you get the best value.",
    "Bartering is trading goods without money."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e079",
@@ -3398,7 +3576,8 @@
    "Planned purchases are thought out ahead of time.",
    "Correct! Stores often place items near checkout to encourage these.",
    "An investment is meant to grow your money."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e080",
@@ -3417,7 +3596,8 @@
    "Banking involves money and accounts.",
    "Investing uses money to try to earn more.",
    "Taxes are paid to governments."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e081",
@@ -3436,7 +3616,8 @@
    "Correct! Scarcity is why we must make choices.",
    "Profit is money left after expenses.",
    "A surplus is having more than enough."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e082",
@@ -3455,7 +3636,8 @@
    "Tips are given for good service.",
    "Wages are paid to workers.",
    "Dividends are paid by companies to shareholders."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e083",
@@ -3474,7 +3656,8 @@
    "Exports are sent out to other countries.",
    "Tariffs are taxes on imports.",
    "Subsidies are government payments to support industries."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e084",
@@ -3493,7 +3676,8 @@
    "An embargo is a ban on trade.",
    "Correct! Exports go out to other countries.",
    "Quotas limit the amount of imports."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e085",
@@ -3512,7 +3696,8 @@
    "Speaking too fast makes you hard to follow.",
    "Correct! Eye contact builds trust and keeps people engaged.",
    "Natural gestures make you look more confident."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e086",
@@ -3531,7 +3716,8 @@
    "Answering calls in an interview is a big mistake.",
    "Music would distract the interviewer.",
    "Correct! It shows respect and keeps you focused."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e087",
@@ -3550,7 +3736,8 @@
    "Correct! A simple name-based address looks professional.",
    "Hobbies in an email address don't look professional.",
    "This could give the wrong first impression."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e088",
@@ -3569,7 +3756,8 @@
    "That's not a good first question to ask.",
    "Always thank the interviewer for their time.",
    "Speaking negatively about past jobs looks unprofessional."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e089",
@@ -3588,7 +3776,8 @@
    "Correct! Teams accomplish more by combining strengths.",
    "Teammates cooperate rather than compete.",
    "That's not fair to your team."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e090",
@@ -3607,7 +3796,8 @@
    "Tax returns are for reporting income.",
    "A budget is a money plan.",
    "Correct! People form opinions within seconds of meeting you."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e091",
@@ -3626,7 +3816,8 @@
    "Procrastinating leads to rushed work.",
    "Correct! Planning ahead helps you meet deadlines.",
    "Ignoring deadlines causes problems."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e092",
@@ -3645,7 +3836,8 @@
    "Volume isn't leadership.",
    "Correct! Great leaders listen, support and earn trust.",
    "That destroys trust."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e093",
@@ -3664,7 +3856,8 @@
    "A goal comes with a plan to achieve it.",
    "That's not a goal.",
    "Correct! Clear goals guide your actions."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e094",
@@ -3683,7 +3876,8 @@
    "Correct! SMART goals are Specific, Measurable, Achievable, Relevant and Time-bound.",
    "Speed isn't part of SMART.",
    "Close, but the S stands for Specific."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e095",
@@ -3702,7 +3896,8 @@
    "Correct! Integrity is a core business value.",
    "Winning at all costs can lead to unethical choices.",
    "Trends aren't about character."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e096",
@@ -3721,7 +3916,8 @@
    "Correct! Always cite your sources.",
    "Studying together is fine.",
    "That's original work."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e097",
@@ -3740,7 +3936,8 @@
    "A résumé summarizes your experience.",
    "A receipt proves a purchase.",
    "Correct! Contracts can be enforced in court."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e098",
@@ -3759,7 +3956,8 @@
    "Birthdays are easy for others to find.",
    "Correct! Long passwords with mixed characters are hardest to guess.",
    "This is extremely easy to guess."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e099",
@@ -3778,7 +3976,8 @@
    "Correct! Your digital footprint can last forever.",
    "Likes matter less than whether the post could hurt you or others later.",
    "Posts can be saved, shared and found later."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e100",
@@ -3797,7 +3996,8 @@
    "That's not phishing.",
    "Spreadsheets organize data.",
    "Correct! Don't click suspicious links or share passwords."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e101",
@@ -3816,7 +4016,8 @@
    "Photo editors work with images.",
    "Music players play audio.",
    "Correct! Spreadsheets calculate totals automatically."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e102",
@@ -3835,7 +4036,8 @@
    "A startup is a private business.",
    "That's a different meaning of 'start up'.",
    "Correct! Many startups aim to grow quickly."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e103",
@@ -3854,7 +4056,8 @@
    "It's a planning tool, not decoration.",
    "A business plan doesn't change taxes.",
    "No law requires it, but it's very useful."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e104",
@@ -3873,7 +4076,8 @@
    "Banks need government charters and lots of capital.",
    "Car factories cost billions to build.",
    "Airlines need huge amounts of money and licenses."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e105",
@@ -3892,7 +4096,8 @@
    "Correct! Profit is the entrepreneur's reward.",
    "Businesses must pay for supplies.",
    "No one guarantees a business owner's pay."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e106",
@@ -3911,7 +4116,8 @@
    "That's not a receipt.",
    "That's an invoice.",
    "That's a loan agreement."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "e107",
@@ -3930,12 +4136,13 @@
    "Assets are things the business owns.",
    "Revenue is money earned from sales.",
    "Equity is the owner's share of the business."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m051",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Before 2022, what was the full organization (high school plus college divisions) commonly called?",
   "options": [
    "DECA-FBLA",
@@ -3949,12 +4156,13 @@
    "Business Professionals of America is a different CTSO.",
    "That was not the organization's name.",
    "Correct! FBLA-PBL combined FBLA and Phi Beta Lambda."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m052",
   "level": "medium",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "What do the Greek letters in 'Phi Beta Lambda' represent in English letters?",
   "options": [
    "D, E, C",
@@ -3968,12 +4176,13 @@
    "Phi isn't Alpha, and Lambda isn't Gamma.",
    "Lambda is the Greek letter L, not A. The division was abbreviated PBL.",
    "Correct! Phi = P, Beta = B, Lambda = L."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m053",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Bylaws",
   "q": "Which group elects FBLA's national officers?",
   "options": [
    "Only the national CEO",
@@ -3987,12 +4196,13 @@
    "Correct! Chapters send voting delegates who elect national officers at NLC.",
    "Officers are elected, not drawn.",
    "The government doesn't elect FBLA officers."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m054",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Bylaws",
   "q": "Who represents a chapter and casts its votes during national business sessions?",
   "options": [
    "Every member who attends",
@@ -4006,12 +4216,13 @@
    "Advisers guide; student delegates vote.",
    "Speakers inspire, but they don't vote.",
    "Correct! Voting delegates carry the chapter's voice."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m055",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "What should a chapter treasurer prepare for each meeting?",
   "options": [
    "A ruling on parliamentary procedure",
@@ -4025,12 +4236,13 @@
    "That's the reporter's area.",
    "Correct! The treasurer's report keeps members informed about funds.",
    "That's the secretary's job."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m056",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "Which officer is responsible for letters and official chapter correspondence?",
   "options": [
    "Historian",
@@ -4044,12 +4256,13 @@
    "The parliamentarian advises on procedure.",
    "Correct! The secretary handles minutes and correspondence.",
    "The treasurer manages finances."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m057",
   "level": "medium",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Organization",
   "q": "What is a chapter committee?",
   "options": [
    "A small group of members assigned to plan or study a specific task",
@@ -4063,12 +4276,13 @@
    "That's much larger than a committee.",
    "Committees are work groups, not events.",
    "That's the national governing board."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m058",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "How are most FBLA competitive event performances scored?",
   "options": [
    "By a coin toss",
@@ -4082,12 +4296,13 @@
    "Correct! Rating sheets keep judging fair and consistent.",
    "Popularity isn't scored.",
    "Applause doesn't count toward scores."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m059",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Where can members find the official rules for each competitive event?",
   "options": [
    "The school cafeteria menu",
@@ -4101,12 +4316,13 @@
    "Social posts aren't official rules.",
    "Correct! Guidelines explain format, time limits and rating sheets.",
    "That's not where FBLA rules are published."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m060",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which event lets members demonstrate how to run a meeting using proper procedure?",
   "options": [
    "Graphic Design",
@@ -4120,12 +4336,13 @@
    "Accounting is a financial test.",
    "Correct! Teams conduct a mock meeting and are judged on their procedure.",
    "That's about creating software."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m061",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which event is designed for younger members to test their knowledge of FBLA itself?",
   "options": [
    "Website Design",
@@ -4139,12 +4356,13 @@
    "Business Law covers legal topics.",
    "Economics covers markets and the economy.",
    "Correct! It covers FBLA history, structure and programs."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m062",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "Which event involves creating an app for phones or tablets?",
   "options": [
    "Mobile Application Development",
@@ -4158,12 +4376,13 @@
    "Job Interview focuses on hiring skills.",
    "Public Speaking is a speech.",
    "Personal Finance is an objective test."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m063",
   "level": "medium",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "What happens if a competitor goes far over the time limit in a presentation event?",
   "options": [
    "They get bonus points for effort",
@@ -4177,7 +4396,8 @@
    "Correct! Time limits are enforced, so practice with a timer.",
    "Time limits are part of the rules.",
    "Judges follow the guidelines' time rules."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "m064",
@@ -4196,7 +4416,8 @@
    "Adjournment ends the meeting.",
    "No one is asked to leave.",
    "Correct! Members can now speak for or against the motion."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m065",
@@ -4215,7 +4436,8 @@
    "Members have the right to debate.",
    "Correct! Each member may speak twice per motion per day, unless the rules are changed.",
    "Limits keep debate fair for everyone."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m066",
@@ -4234,7 +4456,8 @@
    "Refer sends a motion to a committee.",
    "Correct! A recess is a short intermission.",
    "Adjourn ends the meeting."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m067",
@@ -4253,7 +4476,8 @@
    "Correct! Unfinished business picks up where the last meeting left off.",
    "Announcements come near the end.",
    "That's new business."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m068",
@@ -4272,7 +4496,8 @@
    "Correct! The chair asks 'Is there any objection?' and, hearing none, it's approved.",
    "That's a two-thirds vote.",
    "Everyone has the chance to object."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m069",
@@ -4291,7 +4516,8 @@
    "You must be recognized first.",
    "Interrupting breaks the rules of order.",
    "Correct! This is called 'obtaining the floor'."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m070",
@@ -4310,7 +4536,8 @@
    "Franchises are usually for-profit.",
    "A franchise is a business arrangement.",
    "Correct! Many fast-food restaurants are franchises."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m071",
@@ -4329,7 +4556,8 @@
    "Corporations are owned by shareholders.",
    "That's a department.",
    "Correct! Shareholders own it, and it can sign contracts and be sued."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m072",
@@ -4348,7 +4576,8 @@
    "That's accounting.",
    "That's product development or R&D.",
    "That's marketing."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m073",
@@ -4367,7 +4596,8 @@
    "Correct! For example, a store hiring another firm for IT support.",
    "That's exporting.",
    "That's not outsourcing."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m074",
@@ -4386,7 +4616,8 @@
    "Correct! Online shopping is e-commerce.",
    "Spam is unwanted email.",
    "That's not e-commerce."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m075",
@@ -4405,7 +4636,8 @@
    "That's reducing a company's size.",
    "That's a sudden drop in stock prices.",
    "Bartering is trading without money."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m076",
@@ -4424,7 +4656,8 @@
    "That's visual merchandising.",
    "That's not a demographic.",
    "Taxes aren't demographics."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m077",
@@ -4443,7 +4676,8 @@
    "Insurance protects against risk.",
    "Correct! Brands partner with creators to reach their followers.",
    "Accounting records finances."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m078",
@@ -4462,7 +4696,8 @@
    "That's a financing term.",
    "Correct! It could be lower prices, better quality or great service.",
    "That's not what it means."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m079",
@@ -4481,7 +4716,8 @@
    "Central banks manage a country's money supply.",
    "Correct! Retailers sell to the final consumer.",
    "Manufacturers make products and often sell through others."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m080",
@@ -4500,7 +4736,8 @@
    "Correct! It's also called a profit and loss statement.",
    "That's a staff roster.",
    "That's a mission statement."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m081",
@@ -4519,7 +4756,8 @@
    "That's marketing material.",
    "That's the cash flow statement.",
    "Correct! It must balance: assets = liabilities + equity."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m082",
@@ -4538,7 +4776,8 @@
    "That's an asset.",
    "Correct! Accounts payable is a liability.",
    "That's accounts receivable."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m083",
@@ -4557,7 +4796,8 @@
    "Correct! Invoices list what was sold and the amount due.",
    "An agenda lists meeting topics.",
    "A receipt shows payment was already made."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m084",
@@ -4576,7 +4816,8 @@
    "Correct! Good records are essential for every business.",
    "It can be, but there are important reasons.",
    "Customers rarely see the books."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m085",
@@ -4595,7 +4836,8 @@
    "That's a purchase history.",
    "That's about grades.",
    "Correct! Lenders use it to decide whether to lend to you."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m086",
@@ -4614,7 +4856,8 @@
    "Insurance isn't an investment for quick profit.",
    "Correct! You pay a premium to transfer risk to the insurer.",
    "You still pay premiums."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m087",
@@ -4633,7 +4876,8 @@
    "Dividends are paid to shareholders.",
    "Principal is the original amount of a loan.",
    "A deductible is what you pay before insurance pays a claim."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m088",
@@ -4652,7 +4896,8 @@
    "That's not a deductible.",
    "That's unrelated.",
    "That's the premium."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m089",
@@ -4671,7 +4916,8 @@
    "Correct! Interest is charged on the principal.",
    "Different meaning!",
    "Late fees are penalties."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m090",
@@ -4690,7 +4936,8 @@
    "A bonus is extra pay.",
    "Gross pay is before deductions.",
    "Correct! Deductions reduce gross pay to net pay."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m091",
@@ -4709,7 +4956,8 @@
    "The I-9 verifies you're eligible to work.",
    "Form 1040 is your yearly tax return.",
    "Correct! The W-4 tells your employer how much to withhold."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m092",
@@ -4728,7 +4976,8 @@
    "The W-4 is filled out when you start a job.",
    "Correct! You use your W-2 to file your tax return.",
    "That reports interest income from a bank."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m093",
@@ -4747,7 +4996,8 @@
    "That's an embargo.",
    "That's a subsidy.",
    "Correct! Tariffs make imports more expensive."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m094",
@@ -4766,7 +5016,8 @@
    "That describes a command economy.",
    "Correct! Buying choices guide what businesses make.",
    "That describes a traditional economy."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m095",
@@ -4785,7 +5036,8 @@
    "Correct! It's a key measure of economic health.",
    "That's unrelated.",
    "That's not unemployment."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m096",
@@ -4804,7 +5056,8 @@
    "Correct! Generally, higher prices encourage more supply.",
    "Different meaning.",
    "Price is set where supply meets demand."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m097",
@@ -4823,7 +5076,8 @@
    "Correct! It's where the supply and demand curves cross.",
    "That's production cost.",
    "That's not equilibrium."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m098",
@@ -4842,7 +5096,8 @@
    "That's not a surplus.",
    "That's a budget surplus, a different meaning.",
    "Correct! Surpluses often lead to sales and lower prices."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m099",
@@ -4861,7 +5116,8 @@
    "Correct! Autocratic leaders keep decision-making to themselves.",
    "Democratic leaders involve the team in decisions.",
    "Laissez-faire leaders give the team lots of freedom."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m100",
@@ -4880,7 +5136,8 @@
    "Autocratic leaders decide alone.",
    "Correct! The team shares in decision-making.",
    "That's the opposite of asking for input."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m101",
@@ -4899,7 +5156,8 @@
    "Correct! Good leaders delegate to use everyone's strengths.",
    "That's the opposite of delegating.",
    "Similar word, but delegation means assigning work."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m102",
@@ -4918,7 +5176,8 @@
    "That's in the financial statements.",
    "That's a job posting.",
    "Correct! It explains why the organization exists."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m103",
@@ -4937,7 +5196,8 @@
    "That's normal debate.",
    "Correct! For example, hiring a family member without a fair process.",
    "That's competition."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m104",
@@ -4956,7 +5216,8 @@
    "Patents protect inventions.",
    "Correct! Copyright protects original creative works.",
    "Trademarks protect brand names and logos."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m105",
@@ -4975,7 +5236,8 @@
    "Responsible businesses listen to customers.",
    "That isn't socially responsible.",
    "That's social media marketing."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m106",
@@ -4994,7 +5256,8 @@
    "Correct! It introduces you and highlights your strengths.",
    "That's for leaving a job.",
    "That's sent after the interview."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m107",
@@ -5013,7 +5276,8 @@
    "Close, but it's Result.",
    "References are people who vouch for you.",
    "Correct! STAR = Situation, Task, Action, Result."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m108",
@@ -5032,7 +5296,8 @@
    "That's salary expectation.",
    "That's a citation.",
    "Correct! Teachers, coaches or past supervisors make good references."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m109",
@@ -5051,7 +5316,8 @@
    "That signals you're not paying attention.",
    "Correct! It shows you understand and care.",
    "Interrupting is the opposite of active listening."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m110",
@@ -5070,7 +5336,8 @@
    "Correct! It makes accounts much harder to hack.",
    "Written passwords are risky.",
    "Accounts shouldn't be shared."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m111",
@@ -5089,7 +5356,8 @@
    "That's hardware.",
    "Correct! Services like online storage use the cloud.",
    "That's not the cloud."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m112",
@@ -5108,7 +5376,8 @@
    "Payroll is paying employees.",
    "Revenue comes from sales after the business starts.",
    "Correct! Capital can come from savings, loans or investors."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m113",
@@ -5127,7 +5396,8 @@
    "That's a public offering.",
    "Correct! Platforms let entrepreneurs fund ideas this way.",
    "That's a bank loan."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "m114",
@@ -5146,12 +5416,13 @@
    "Correct! Prototypes help find problems before full production.",
    "That's promotion.",
    "That's the finished product."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h051",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "The FBLA idea was developed in 1937, but the first chapter wasn't chartered until 1942. How many years apart were these events?",
   "options": [
    "5 years",
@@ -5165,12 +5436,13 @@
    "That's double the actual gap.",
    "That's too many; the gap is 5 years.",
    "Check the math: 1942 − 1937 = 5."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h052",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Put these FBLA milestones in order from earliest to latest.",
   "options": [
    "College division formed, first chapter, middle school division formed, became independent",
@@ -5184,12 +5456,13 @@
    "Correct! 1942, 1958, 1969, 1994.",
    "The college division (1958) came before independence (1969).",
    "The middle school division came last, in 1994."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h053",
   "level": "hard",
-  "topic": "FBLA History & Traditions",
+  "topic": "FBLA History",
   "q": "Which 2022 change happened to FBLA's division names?",
   "options": [
    "FBLA became DECA",
@@ -5203,12 +5476,13 @@
    "FBLA still has separate divisions.",
    "Correct! The rebrand unified all divisions under the FBLA name.",
    "It was the other way around: PBL took the FBLA name."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h054",
   "level": "hard",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Bylaws",
   "q": "Which body is responsible for governing FBLA at the national level?",
   "options": [
    "Each local chapter president, voting weekly",
@@ -5222,12 +5496,13 @@
    "Congress doesn't govern FBLA.",
    "Correct! A board sets policy, while national staff run daily operations.",
    "Judges score events but don't govern FBLA."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h055",
   "level": "hard",
-  "topic": "FBLA Organization & Officers",
+  "topic": "FBLA Bylaws",
   "q": "Why does a chapter need a constitution and bylaws?",
   "options": [
    "To replace Robert's Rules completely",
@@ -5241,12 +5516,13 @@
    "Judges use rating sheets for that.",
    "Correct! They give the chapter structure and fairness.",
    "Grades aren't part of bylaws."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h056",
   "level": "hard",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "In most team competitive events, how many members can be on a team?",
   "options": [
    "Up to twenty",
@@ -5260,12 +5536,13 @@
    "Correct! Most team events allow one to three members; check each event's guidelines.",
    "That's far more than most events allow.",
    "Teams have a size limit."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h057",
   "level": "hard",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "A member wants an event that tests reading and analyzing data, charts and statistics. Which event fits best?",
   "options": [
    "Impromptu Speaking",
@@ -5279,12 +5556,13 @@
    "That's a visual design event.",
    "Correct! It focuses on interpreting data to make business decisions.",
    "That's a speech event."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h058",
   "level": "hard",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "A member interested in protecting computer networks from attacks should consider which event?",
   "options": [
    "Cybersecurity",
@@ -5298,12 +5576,13 @@
    "That's about legal concepts.",
    "That's about events and travel.",
    "That's about sports and entertainment businesses."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h059",
   "level": "hard",
-  "topic": "Conferences, Events & Programs",
+  "topic": "FBLA Competitive Events",
   "q": "In a role-play event, what is usually the best first step after receiving your scenario?",
   "options": [
    "Memorize a speech from a different event",
@@ -5317,7 +5596,8 @@
    "Scenarios are fixed for fairness.",
    "You'll likely miss key details.",
    "Correct! A clear plan leads to a confident, organized solution."
-  ]
+  ],
+  "section": "intro"
  },
  {
   "id": "h060",
@@ -5336,7 +5616,8 @@
    "This is lowest to highest, the reverse order.",
    "This mixes the ranks.",
    "The main motion always ranks lowest."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h061",
@@ -5355,7 +5636,8 @@
    "Main motions need a majority.",
    "Recess needs a majority.",
    "Correct! Closing debate limits members' rights, so it needs two-thirds."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h062",
@@ -5374,7 +5656,8 @@
    "You can amend the time.",
    "You can amend details like which committee.",
    "Main motions can be amended."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h063",
@@ -5393,7 +5676,8 @@
    "Main motions need a second.",
    "Adjourn needs a second.",
    "Correct! Points of order go straight to the chair for a ruling."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h064",
@@ -5412,7 +5696,8 @@
    "Reconsider applies to a motion already voted on.",
    "Adjourn ends the meeting.",
    "Rescind cancels a previously adopted motion."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h065",
@@ -5431,7 +5716,8 @@
    "Correct! Rescind (or Amend Something Previously Adopted) changes past decisions.",
    "Refer sends something to a committee.",
    "That verifies a vote."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h066",
@@ -5450,7 +5736,8 @@
    "Correct! 'The question' is the pending motion.",
    "Not in this context.",
    "That's the order of business."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h067",
@@ -5469,7 +5756,8 @@
    "That calls for a rising vote.",
    "Correct! It splits a motion into parts.",
    "Amend changes wording but doesn't split votes."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h068",
@@ -5488,7 +5776,8 @@
    "There's no such rule.",
    "On a ballot, the chair votes with everyone at the same time.",
    "Correct! A ballot keeps everyone's vote secret, including the chair's."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h069",
@@ -5507,7 +5796,8 @@
    "Correct! Equity = Assets − Liabilities = $80,000 − $30,000.",
    "You subtract liabilities, not add them.",
    "That's the liabilities amount."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h070",
@@ -5526,7 +5816,8 @@
    "You subtract expenses from revenue.",
    "Revenue is larger than expenses, so it's a profit, not a loss.",
    "That's the expense total."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h071",
@@ -5545,7 +5836,8 @@
    "Buildings are long-term (fixed) assets.",
    "That's a long-term liability.",
    "Correct! Inventory is expected to be sold within a year."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h072",
@@ -5564,7 +5856,8 @@
    "One asset was swapped for another.",
    "Nothing doubles in this transaction.",
    "Supplies are also an asset."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h073",
@@ -5583,7 +5876,8 @@
    "That's payroll.",
    "That's a product trial.",
    "That's a legal trial."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h074",
@@ -5602,7 +5896,8 @@
    "That's the selling price as a percent of cost.",
    "Correct! ($30 − $20) ÷ $20 = 50%.",
    "That's the margin as a percent of the selling price."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h075",
@@ -5621,7 +5916,8 @@
    "Correct! A profitable business can still fail if it runs out of cash.",
    "That's just one part of cash.",
    "Profit and cash flow are different."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h076",
@@ -5640,7 +5936,8 @@
    "Correct! $1,000 × 0.05 × 3 = $150.",
    "That's just one year of interest.",
    "That's compound interest, but the question says simple interest."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h077",
@@ -5659,7 +5956,8 @@
    "Correct! Year 1: $1,100. Year 2: $1,100 × 1.10 = $1,210.",
    "That's simple interest; compounding adds interest on interest.",
    "That's after just one year."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h078",
@@ -5678,7 +5976,8 @@
    "Mortgages are secured by the house, so rates are lower.",
    "These usually have lower, fixed rates.",
    "Car loans are secured and usually lower."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h079",
@@ -5697,7 +5996,8 @@
    "Needs come first in this rule.",
    "That's not the rule.",
    "It's percentages of income, not fixed dollars."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h080",
@@ -5716,7 +6016,8 @@
    "T-bills are among the safest investments.",
    "CDs are low-risk with fixed returns.",
    "Savings are very safe but earn little."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h081",
@@ -5735,7 +6036,8 @@
    "Correct! It makes diversification easy.",
    "Mutual funds are investments.",
    "That's a personal loan."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h082",
@@ -5754,7 +6056,8 @@
    "Markets set stock prices.",
    "That's the Bureau of Engraving and Printing.",
    "That's the IRS."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h083",
@@ -5773,7 +6076,8 @@
    "The Fed handles monetary policy.",
    "The FDIC insures bank deposits.",
    "Correct! The IRS is part of the U.S. Treasury."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h084",
@@ -5792,7 +6096,8 @@
    "Substitute goods are affected by price changes.",
    "Correct! People switch to substitutes when a product gets more expensive.",
    "Substitutes become more attractive, not less."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h085",
@@ -5811,7 +6116,8 @@
    "Complements are linked.",
    "Demand for jelly would fall.",
    "Correct! Complements are used together, so less peanut butter means less jelly."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h086",
@@ -5830,7 +6136,8 @@
    "Correct! Fiscal policy uses government taxes and spending.",
    "That's a business decision.",
    "That's a business decision."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h087",
@@ -5849,7 +6156,8 @@
    "Correct! The U.S. is a mixed economy.",
    "In a command economy, the government makes most decisions.",
    "Barter economies trade goods without money."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h088",
@@ -5868,7 +6176,8 @@
    "Inflation is rising prices overall.",
    "That's when extra inputs add less and less output.",
    "That's the value of the next-best alternative."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h089",
@@ -5887,7 +6196,8 @@
    "That has just one seller.",
    "Correct! A few big firms control most of the market.",
    "That has many small sellers."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h090",
@@ -5906,7 +6216,8 @@
    "That's GDP.",
    "That's population data.",
    "Correct! CPI is the main measure of inflation."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h091",
@@ -5925,7 +6236,8 @@
    "Sales are falling.",
    "Sales are rising quickly but haven't peaked.",
    "Sales are just starting."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h092",
@@ -5944,7 +6256,8 @@
    "That's cost plus a markup.",
    "That's a high launch price.",
    "Correct! $9.99 feels much cheaper than $10 to many shoppers."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h093",
@@ -5963,7 +6276,8 @@
    "That's a tax on imports.",
    "That's a financial statement.",
    "Correct! A USP explains what makes you stand out."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h094",
@@ -5982,7 +6296,8 @@
    "That's a long channel.",
    "That's even longer.",
    "That includes a retailer as a middleman."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h095",
@@ -6001,7 +6316,8 @@
    "That's not the meaning.",
    "That's just a poor seller.",
    "That's a leader, not a loss leader."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h096",
@@ -6020,7 +6336,8 @@
    "You need options first.",
    "Correct! You can't solve a problem until you define it.",
    "Action comes after choosing a solution."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h097",
@@ -6039,7 +6356,8 @@
    "Correct! It's about checking progress, not bossing people around.",
    "That's not management.",
    "That's planning."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h098",
@@ -6058,7 +6376,8 @@
    "That's a sales chart.",
    "That's a catalog.",
    "That's not an org chart."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h099",
@@ -6077,7 +6396,8 @@
    "Esteem is about recognition and respect.",
    "Belonging is about relationships and acceptance.",
    "That's reaching your full potential."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h100",
@@ -6096,7 +6416,8 @@
    "Minors usually can cancel.",
    "Parents aren't automatically responsible.",
    "Correct! Minors generally have the right to cancel many contracts."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h101",
@@ -6115,7 +6436,8 @@
    "General partners have unlimited liability.",
    "C corps face double taxation.",
    "Sole proprietors have unlimited personal liability."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h102",
@@ -6134,7 +6456,8 @@
    "Correct! Sole proprietors and general partners face this risk.",
    "It's a legal risk, not insurance.",
    "That's the opposite."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h103",
@@ -6153,7 +6476,8 @@
    "Branding builds identity honestly.",
    "Correct! It's illegal and enforced by the Federal Trade Commission.",
    "Research gathers information."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h104",
@@ -6172,7 +6496,8 @@
    "Correct! The FTC enforces consumer protection laws.",
    "NASA handles space exploration.",
    "That's the military."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h105",
@@ -6191,7 +6516,8 @@
    "Ignoring employers loses opportunities.",
    "Correct! Prompt, polished replies make a strong impression.",
    "Slow replies and all caps look unprofessional."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h106",
@@ -6210,7 +6536,8 @@
    "That's still verbal.",
    "Writing is verbal (it uses words).",
    "Phone calls use words."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h107",
@@ -6229,7 +6556,8 @@
    "Slides should support you, not replace you.",
    "Correct! This structure keeps the audience engaged and tells them what to do.",
    "You need supporting points."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h108",
@@ -6248,7 +6576,8 @@
    "Correct! This avoids phishing links.",
    "This is how phishing steals accounts.",
    "That spreads the scam."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h109",
@@ -6267,7 +6596,8 @@
    "Correct! SUM adds a range of cells.",
    "AVERAGE finds the mean, not the total.",
    "MAX finds the largest value."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h110",
@@ -6286,7 +6616,8 @@
    "That's sales.",
    "That's a deposit account.",
    "That's not venture capital."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h111",
@@ -6305,7 +6636,8 @@
    "Correct! It helps entrepreneurs learn quickly before investing more.",
    "That's not an MVP.",
    "An MVP has only the essential features."
-  ]
+  ],
+  "section": "business"
  },
  {
   "id": "h112",
@@ -6324,6 +6656,2607 @@
    "That's a brief overview of the whole plan.",
    "Correct! It shows the opportunity and the competition.",
    "That holds supporting documents."
+  ],
+  "section": "business"
+ },
+ {
+  "id": "ie01",
+  "level": "easy",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In which decade was FBLA founded?",
+  "options": [
+   "The 1940s",
+   "The 1920s",
+   "The 1960s",
+   "The 1980s"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The idea came in 1937, FBLA was named in 1940 and the first chapter was chartered in 1942.",
+   "Too early. Hamden Forkner first had the idea in 1937.",
+   "Too late. 1969 is when FBLA became independent, but it started in the 1940s.",
+   "Too late. By the 1980s FBLA already had more than 200,000 members."
+  ]
+ },
+ {
+  "id": "ie02",
+  "level": "easy",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Which state is home to FBLA's National Center?",
+  "options": [
+   "Virginia",
+   "Tennessee",
+   "Iowa",
+   "New York"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The National Center is in Reston, Virginia, near Washington, D.C.",
+   "Tennessee is where the first chapter was chartered, not where the headquarters is.",
+   "Iowa was the first state chapter, not the headquarters.",
+   "Hamden Forkner worked at Columbia University in New York, but the headquarters is in Virginia."
+  ]
+ },
+ {
+  "id": "ie03",
+  "level": "easy",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "About how many members does FBLA have today?",
+  "options": [
+   "More than 230,000",
+   "About 2,300",
+   "About 23,000",
+   "More than 2 million"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA serves more than 230,000 members, making it the largest business CTSO in the world.",
+   "Far too low. Some single states have more members than that.",
+   "Too low. FBLA passed 200,000 members back in 1987.",
+   "Too high. FBLA is big, but it has around a quarter million members."
+  ]
+ },
+ {
+  "id": "ie04",
+  "level": "easy",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "FBLA describes itself as the largest business career and technical student organization in the ___.",
+  "options": [
+   "World",
+   "State of Virginia",
+   "Southern United States",
+   "Eastern region"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA calls itself the largest business CTSO in the world.",
+   "FBLA is headquartered in Virginia, but it is national and international.",
+   "FBLA has chapters across the whole country and beyond.",
+   "The Eastern region is only one of FBLA's regions."
+  ]
+ },
+ {
+  "id": "ie05",
+  "level": "easy",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In 2022, the organization known as FBLA-PBL rebranded. What is its name now?",
+  "options": [
+   "Future Business Leaders of America (FBLA)",
+   "Phi Beta Lambda",
+   "Business Professionals of America",
+   "Junior Achievement"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! In 2022 FBLA-PBL became simply Future Business Leaders of America, with Middle School, High School and Collegiate divisions.",
+   "Phi Beta Lambda was the old name of the college division, which is now FBLA Collegiate.",
+   "BPA is a different student organization.",
+   "Junior Achievement is a separate organization."
+  ]
+ },
+ {
+  "id": "ie06",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which grades does FBLA Middle School serve?",
+  "options": [
+   "Grades 5 through 9",
+   "Grades 1 through 4",
+   "Grades 9 through 12",
+   "Grades 11 and 12 only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA Middle School, formed in 1994, is for grades 5 through 9.",
+   "FBLA does not have an elementary division.",
+   "Grades 9 through 12 is the High School division.",
+   "Juniors and seniors are in the High School division."
+  ]
+ },
+ {
+  "id": "ie07",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which FBLA group is for alumni and business professionals who support the organization?",
+  "options": [
+   "The FBLA Network",
+   "FBLA Middle School",
+   "FBLA Collegiate",
+   "The National Executive Council"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Professional Division became the FBLA Network in 2021.",
+   "FBLA Middle School is for students in grades 5 through 9.",
+   "FBLA Collegiate is for college and university students.",
+   "The National Executive Council is made up of the national student officers."
+  ]
+ },
+ {
+  "id": "ie08",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "What are the three student divisions of FBLA?",
+  "options": [
+   "Middle School, High School and Collegiate",
+   "Junior, Senior and Alumni",
+   "Local, State and National",
+   "Bronze, Silver and Gold"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA has Middle School, High School and Collegiate divisions.",
+   "These are not FBLA division names.",
+   "These are the three levels of the organization, not its divisions.",
+   "These are not FBLA divisions."
+  ]
+ },
+ {
+  "id": "ie09",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Who is the top elected student officer of the FBLA High School division?",
+  "options": [
+   "The national president",
+   "The president and CEO",
+   "The chapter adviser",
+   "The state chair"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The national president is elected by state voting delegates at the National Leadership Conference.",
+   "The president and CEO is the adult staff leader, not an elected student.",
+   "An adviser is an adult who guides a local chapter.",
+   "State chairs are adults who lead state chapters."
+  ]
+ },
+ {
+  "id": "ie10",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which adult staff leader runs FBLA's day-to-day operations at the national level?",
+  "options": [
+   "The president and CEO",
+   "The national president",
+   "The national parliamentarian",
+   "The local chapter adviser"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA's president and CEO leads the national staff and administers the organization.",
+   "The national president is a student officer.",
+   "The parliamentarian advises on meeting procedure.",
+   "A local adviser leads one chapter, not the national organization."
+  ]
+ },
+ {
+  "id": "ie11",
+  "level": "easy",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Every local FBLA chapter must have which of the following?",
+  "options": [
+   "A faculty adviser",
+   "A paid staff member",
+   "At least 100 members",
+   "Its own office building"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws require local chapters to have a faculty adviser.",
+   "Advisers are usually teachers, not paid FBLA staff.",
+   "Chapters can be any size.",
+   "Chapters usually meet at school."
+  ]
+ },
+ {
+  "id": "ie12",
+  "level": "easy",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What are FBLA's official colors, as named in the bylaws?",
+  "options": [
+   "Blue and gold",
+   "Red and white",
+   "Green and silver",
+   "Black and orange"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws name blue and gold as the official colors.",
+   "Red and white are not FBLA colors.",
+   "Green and silver are not FBLA colors.",
+   "Black and orange are not FBLA colors."
+  ]
+ },
+ {
+  "id": "ie13",
+  "level": "easy",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which book is FBLA's official parliamentary authority?",
+  "options": [
+   "Robert's Rules of Order Newly Revised",
+   "The U.S. Constitution",
+   "The FBLA Creed",
+   "Webster's Dictionary"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws say Robert's Rules of Order Newly Revised governs meetings when it doesn't conflict with FBLA's own rules.",
+   "The Constitution is the law of the country, not a meeting guide.",
+   "The Creed states beliefs, not meeting rules.",
+   "A dictionary does not govern meetings."
+  ]
+ },
+ {
+  "id": "ie14",
+  "level": "easy",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What are bylaws?",
+  "options": [
+   "Written rules that govern how an organization operates",
+   "A list of competitive event winners",
+   "A record of what happened at a meeting",
+   "A budget of income and expenses"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Bylaws set rules for membership, officers, elections, meetings and more.",
+   "That would be a results list.",
+   "That is the minutes.",
+   "That is a budget or treasurer's report."
+  ]
+ },
+ {
+  "id": "ie15",
+  "level": "easy",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "How long is the term of a national FBLA officer?",
+  "options": [
+   "One year",
+   "Six months",
+   "Two years",
+   "Four years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! National officers serve one year, starting when the National Leadership Conference closes.",
+   "Terms are a full year.",
+   "Terms are one year, so a new team is elected each NLC.",
+   "Four years would be far too long for a student officer."
+  ]
+ },
+ {
+  "id": "ie16",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which grades can compete in \"Introduction to FBLA\"?",
+  "options": [
+   "9th and 10th grade only",
+   "11th and 12th grade only",
+   "Any high school grade",
+   "College students only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Introduction to FBLA is one of the 9th and 10th grade only events.",
+   "Juniors and seniors cannot enter Introduction events.",
+   "The \"Introduction\" events are limited to 9th and 10th graders.",
+   "It is a High School division event."
+  ]
+ },
+ {
+  "id": "ie17",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "What type of competitive event is \"Introduction to FBLA\"?",
+  "options": [
+   "An objective test",
+   "A role play",
+   "A presentation",
+   "A chapter event"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It is a multiple-choice objective test.",
+   "Role plays are acted out in front of judges.",
+   "Presentation events have a speech or demo.",
+   "Chapter events, like the Community Service Project, represent the whole chapter."
+  ]
+ },
+ {
+  "id": "ie18",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "How many questions are on the Introduction to FBLA test?",
+  "options": [
+   "100",
+   "25",
+   "50",
+   "200"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The test has 100 multiple-choice questions.",
+   "Too few. It is a 100-question test.",
+   "50 is the number of minutes, not questions.",
+   "Too many. It is 100 questions."
+  ]
+ },
+ {
+  "id": "ie19",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "How much time do competitors have for the Introduction to FBLA test?",
+  "options": [
+   "50 minutes",
+   "15 minutes",
+   "2 hours",
+   "There is no time limit"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! You get 50 minutes for 100 questions, about 30 seconds each.",
+   "Too short for 100 questions.",
+   "Too long. It is a 50-minute test.",
+   "All FBLA objective tests are timed."
+  ]
+ },
+ {
+  "id": "ie20",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "What does FBLA call its biggest yearly conference, where national champions are named?",
+  "options": [
+   "The National Leadership Conference (NLC)",
+   "The National Fall Leadership Conference",
+   "FBLA Week",
+   "The Regional Officer Summit"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The NLC is held each summer and is where national winners are recognized.",
+   "The NFLC is a fall leadership training conference without national competitions.",
+   "FBLA Week is a celebration in February.",
+   "That is not an FBLA conference."
+  ]
+ },
+ {
+  "id": "ie21",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Where will the 2027 National Leadership Conference be held?",
+  "options": [
+   "Columbus, Ohio",
+   "San Antonio, Texas",
+   "Anaheim, California",
+   "Reston, Virginia"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! NLC 2027 is in Columbus, Ohio, June 23 to 26.",
+   "San Antonio hosted the 2026 Middle School and High School NLC.",
+   "Anaheim is the planned 2028 host.",
+   "Reston is home to the National Center, not the NLC."
+  ]
+ },
+ {
+  "id": "ie22",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which of these is a 9th and 10th grade only objective test event?",
+  "options": [
+   "Introduction to Parliamentary Procedure",
+   "Business Law",
+   "Accounting",
+   "Economics"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Introduction to Parliamentary Procedure is one of the Introduction events.",
+   "Business Law is open to all high school grades.",
+   "Accounting is open to all high school grades.",
+   "Economics is open to all high school grades."
+  ]
+ },
+ {
+  "id": "ie23",
+  "level": "easy",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which competitive event category has competitors respond to a business scenario in front of judges?",
+  "options": [
+   "Role play",
+   "Objective test",
+   "Production",
+   "Chapter event"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! In role plays you act out a solution to a scenario for the judges.",
+   "Objective tests are multiple choice.",
+   "Production events have you create something on a computer, like Computer Applications.",
+   "Chapter events, like the Annual Business Report, represent the chapter."
+  ]
+ },
+ {
+  "id": "ie24",
+  "level": "easy",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "What is the name of FBLA's national magazine?",
+  "options": [
+   "Tomorrow's Business Leader",
+   "The Wall Street Journal",
+   "Business Today",
+   "The Blue and Gold Gazette"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Tomorrow's Business Leader is FBLA's flagship magazine.",
+   "That is a newspaper not published by FBLA.",
+   "That is not FBLA's magazine.",
+   "That is a made-up name."
+  ]
+ },
+ {
+  "id": "ie25",
+  "level": "easy",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "What do FBLA's Business Achievement Awards (BAA) recognize?",
+  "options": [
+   "Individual members who complete leadership and business learning levels",
+   "Chapters with the most members",
+   "Advisers with the longest service",
+   "Schools that host conferences"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The BAA is an individual program where high school members work through four levels.",
+   "Chapter membership awards are separate.",
+   "Adviser awards are separate.",
+   "Hosting conferences is not what the BAA recognizes."
+  ]
+ },
+ {
+  "id": "ie26",
+  "level": "easy",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "In which month does FBLA celebrate FBLA Week?",
+  "options": [
+   "February",
+   "June",
+   "September",
+   "December"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA Week falls in February during Career and Technical Education Month.",
+   "June is when the National Leadership Conference is usually held.",
+   "September is the start of the school year.",
+   "FBLA Week is not in December."
+  ]
+ },
+ {
+  "id": "ie27",
+  "level": "easy",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete FBLA's mission: \"FBLA inspires and prepares students to become ___ business leaders in a global society.\"",
+  "options": [
+   "community-minded",
+   "wealthy",
+   "world-famous",
+   "independent"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The mission says \"community-minded business leaders in a global society.\"",
+   "The mission is about leadership and community, not wealth.",
+   "Fame is not part of the mission.",
+   "The word is \"community-minded.\""
+  ]
+ },
+ {
+  "id": "ie28",
+  "level": "easy",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "How many lines start with \"I believe\" in the FBLA Creed?",
+  "options": [
+   "Seven",
+   "Three",
+   "Ten",
+   "Twelve"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Creed has seven \"I believe\" statements.",
+   "There are more than three.",
+   "There are seven, not ten.",
+   "There are seven, not twelve."
+  ]
+ },
+ {
+  "id": "ie29",
+  "level": "easy",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which FBLA statement begins \"I solemnly promise...\"?",
+  "options": [
+   "The FBLA Pledge",
+   "The FBLA Creed",
+   "The FBLA mission",
+   "The FBLA Code of Ethics"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Pledge begins \"I solemnly promise to support the mission of Future Business Leaders of America...\"",
+   "The Creed begins \"I believe education is the right of every person.\"",
+   "The mission begins \"FBLA inspires and prepares students...\"",
+   "The Code of Ethics is a list of commitments."
+  ]
+ },
+ {
+  "id": "ie30",
+  "level": "easy",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "How many official goals does FBLA have?",
+  "options": [
+   "Nine",
+   "Three",
+   "Five",
+   "Twelve"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA has nine goals, from developing business leaders to easing the move from school to work.",
+   "There are more than three.",
+   "There are nine, not five. Five is the number of Introduction to FBLA test areas.",
+   "There are nine, not twelve."
+  ]
+ },
+ {
+  "id": "im01",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In 1946, which organization took over sponsorship of FBLA?",
+  "options": [
+   "The United Business Education Association",
+   "The National Council for Business Education",
+   "The U.S. Department of Labor",
+   "The March of Dimes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! In 1946 the United Business Education Association became the sponsor and set up headquarters in Washington, D.C.",
+   "The National Council for Business Education was the original sponsor in 1940.",
+   "The Department of Labor never sponsored FBLA.",
+   "The March of Dimes was a service partner, not a sponsor."
+  ]
+ },
+ {
+  "id": "im02",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Which state became FBLA's first state chapter, in 1947?",
+  "options": [
+   "Iowa",
+   "Tennessee",
+   "Virginia",
+   "Texas"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Iowa was the first state chapter, in 1947.",
+   "Tennessee had the first local chapter, not the first state chapter.",
+   "Virginia is home to the National Center.",
+   "Texas was not the first state chapter."
+  ]
+ },
+ {
+  "id": "im03",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Who became FBLA's first full-time executive director in 1973?",
+  "options": [
+   "Edward D. Miller",
+   "Hamden L. Forkner",
+   "Jean Buckley",
+   "Alexander T. Graham"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Edward D. Miller became the first full-time executive director in 1973.",
+   "Forkner came up with the idea for FBLA in 1937.",
+   "Jean Buckley followed Miller in 1997.",
+   "Alexander Graham became president and CEO in 2019."
+  ]
+ },
+ {
+  "id": "im04",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Where was FBLA's first national headquarters set up in 1946?",
+  "options": [
+   "Washington, D.C.",
+   "Reston, Virginia",
+   "Johnson City, Tennessee",
+   "New York City"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The 1946 headquarters was in Washington, D.C. The Reston National Center opened in 1991.",
+   "Reston came later, in 1991.",
+   "Johnson City is where the first chapter was chartered.",
+   "Columbia University is in New York, but the headquarters was in D.C."
+  ]
+ },
+ {
+  "id": "im05",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In what year did the National Center in Reston, Virginia open?",
+  "options": [
+   "1991",
+   "1942",
+   "1969",
+   "2016"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The National Center opened in 1991.",
+   "1942 is when the first chapter was chartered.",
+   "1969 is when FBLA became independent.",
+   "2016 was FBLA's 75th anniversary."
+  ]
+ },
+ {
+  "id": "im06",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "What membership milestone did FBLA pass for the first time in 1987?",
+  "options": [
+   "200,000 members",
+   "10,000 members",
+   "1 million members",
+   "50 state chapters"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Membership passed 200,000 for the first time in 1987.",
+   "FBLA was much larger than that by 1987.",
+   "FBLA has never had a million members.",
+   "The 1987 milestone was about total membership."
+  ]
+ },
+ {
+  "id": "im07",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Who was named FBLA's fourth president and CEO in 2025?",
+  "options": [
+   "Jennifer Woods",
+   "Jean Buckley",
+   "Edward D. Miller",
+   "Hamden L. Forkner"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Jennifer Woods was named the fourth president and CEO in 2025.",
+   "Jean Buckley led FBLA starting in 1997.",
+   "Edward Miller was the first full-time executive director, in 1973.",
+   "Forkner was the founder, not a CEO."
+  ]
+ },
+ {
+  "id": "im08",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Who succeeded Jean Buckley as FBLA president and CEO in 2019?",
+  "options": [
+   "Alexander T. Graham",
+   "Edward D. Miller",
+   "Jennifer Woods",
+   "Hamden L. Forkner"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Alexander T. Graham became president and CEO in 2019.",
+   "Miller was before Buckley.",
+   "Jennifer Woods became president and CEO in 2025.",
+   "Forkner founded FBLA in the 1930s and 40s."
+  ]
+ },
+ {
+  "id": "im09",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In 2021, the Professional Division was renamed what?",
+  "options": [
+   "The FBLA Network",
+   "FBLA Collegiate",
+   "Phi Beta Lambda",
+   "The Alumni Division"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! In 2021 the Professional Division became the FBLA Network.",
+   "FBLA Collegiate is the college division, renamed from Phi Beta Lambda in 2022.",
+   "Phi Beta Lambda was the old college division name.",
+   "The Alumni Division was the 1979 name, renamed Professional in 1989."
+  ]
+ },
+ {
+  "id": "im10",
+  "level": "medium",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "What happened with the National Leadership Conference in 2020 and 2021?",
+  "options": [
+   "It was held online because of the COVID-19 pandemic",
+   "It was cancelled with no events",
+   "It moved to Canada",
+   "It was combined with another organization's conference"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The NLC went virtual in 2020 and 2021, drawing more than 10,000 and then 12,000 students.",
+   "It was not cancelled. It moved online.",
+   "It did not move to Canada.",
+   "It stayed an FBLA-only conference."
+  ]
+ },
+ {
+  "id": "im11",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "How many regions does the FBLA High School division have after the 2025 regional realignment?",
+  "options": [
+   "Four",
+   "Three",
+   "Five",
+   "Seven"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The realigned regions are Eastern, Central, Southern and Western.",
+   "There are four regions.",
+   "Five was the old count (including Mountain Plains and North Central) before the realignment.",
+   "There are four regions."
+  ]
+ },
+ {
+  "id": "im12",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which of these is one of FBLA High School's current regions?",
+  "options": [
+   "Central",
+   "Mountain Plains",
+   "North Central",
+   "Pacific"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The four regions are Eastern, Central, Southern and Western.",
+   "Mountain Plains was an old region before the 2025 realignment.",
+   "North Central was an old region before the 2025 realignment.",
+   "Pacific has never been an FBLA region."
+  ]
+ },
+ {
+  "id": "im13",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the realigned regions, which region is Texas in?",
+  "options": [
+   "Central",
+   "Southern",
+   "Western",
+   "Eastern"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Texas is in the Central region, along with states like Oklahoma, Kansas and Illinois.",
+   "Texas is not in the Southern region, which includes states like Florida, Georgia and Tennessee.",
+   "Texas is not in the Western region.",
+   "Texas is not in the Eastern region."
+  ]
+ },
+ {
+  "id": "im14",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the realigned regions, which region is Florida in?",
+  "options": [
+   "Southern",
+   "Eastern",
+   "Central",
+   "Western"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Florida is in the Southern region with Alabama, Georgia, Tennessee and others.",
+   "Florida is not in the Eastern region.",
+   "Florida is not in the Central region.",
+   "Florida is not in the Western region."
+  ]
+ },
+ {
+  "id": "im15",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the realigned regions, which region is California in?",
+  "options": [
+   "Western",
+   "Central",
+   "Southern",
+   "Eastern"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! California is in the Western region.",
+   "California is not in the Central region.",
+   "California is not in the Southern region.",
+   "California is not in the Eastern region."
+  ]
+ },
+ {
+  "id": "im16",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which national officers does each region elect for itself?",
+  "options": [
+   "A regional vice president",
+   "A regional treasurer",
+   "A regional president and CEO",
+   "A regional parliamentarian"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Each region elects a vice president who helps lead that region.",
+   "The treasurer is a national office elected by state delegates.",
+   "The president and CEO is an adult staff position.",
+   "There is one national parliamentarian."
+  ]
+ },
+ {
+  "id": "im17",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which group is FBLA's policymaking body?",
+  "options": [
+   "The board of directors",
+   "The national officer team",
+   "The local chapter advisers",
+   "The competitive event judges"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The board of directors sets policy and manages FBLA's affairs and property.",
+   "National officers lead students but do not set organizational policy alone.",
+   "Local advisers lead their own chapters.",
+   "Judges score events."
+  ]
+ },
+ {
+  "id": "im18",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Who sits on the National Executive Council?",
+  "options": [
+   "The national officers",
+   "All state advisers",
+   "The local chapter presidents",
+   "The competitive event winners"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The National Executive Council is made up of the national officers, with some non-voting adult members.",
+   "State advisers are not voting council members.",
+   "Local presidents lead their own chapters.",
+   "Winning an event does not put you on the council."
+  ]
+ },
+ {
+  "id": "im19",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "What are FBLA's three levels of organization, from largest to smallest?",
+  "options": [
+   "National, state, local",
+   "Local, regional, global",
+   "Division, chapter, committee",
+   "Board, council, team"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA is national, with state chapters and local chapters.",
+   "This is in the wrong order and \"global\" is not a level.",
+   "These are not the three organization levels.",
+   "These are not the three organization levels."
+  ]
+ },
+ {
+  "id": "im20",
+  "level": "medium",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which officer is responsible for keeping meetings orderly according to the bylaws and parliamentary rules?",
+  "options": [
+   "Parliamentarian",
+   "Historian",
+   "Reporter",
+   "Treasurer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The parliamentarian advises on proper procedure.",
+   "The historian records the chapter's activities.",
+   "The reporter shares chapter news.",
+   "The treasurer handles money."
+  ]
+ },
+ {
+  "id": "im21",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What vote is needed to adopt an amendment to the FBLA High School bylaws?",
+  "options": [
+   "A two-thirds vote of the state voting delegates present and voting",
+   "A simple majority of all members",
+   "A unanimous vote of the board",
+   "Approval by the national president alone"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Amendments need a two-thirds vote of state voting delegates present and voting at the NLC.",
+   "A majority is not enough, and only voting delegates vote.",
+   "Amendments are voted on by state delegates, not just the board.",
+   "The president alone cannot change the bylaws."
+  ]
+ },
+ {
+  "id": "im22",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Who votes to elect the national president, secretary and treasurer?",
+  "options": [
+   "State voting delegates",
+   "Local voting delegates",
+   "The board of directors",
+   "Every FBLA member online"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! State delegates vote for the national president, secretary and treasurer, and on bylaw amendments.",
+   "Local delegates vote for their regional vice president.",
+   "The board does not elect student officers.",
+   "Voting is done by delegates, not every member."
+  ]
+ },
+ {
+  "id": "im23",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Who votes to elect a regional vice president?",
+  "options": [
+   "Local voting delegates from that region",
+   "State voting delegates from every state",
+   "The national president",
+   "The president and CEO"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Local delegates in a region elect their regional vice president.",
+   "State delegates vote for president, secretary and treasurer.",
+   "The national president does not choose vice presidents.",
+   "The CEO does not elect student officers."
+  ]
+ },
+ {
+  "id": "im24",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "How many voting delegates does each state chapter send to vote at the NLC?",
+  "options": [
+   "Two voting delegates and one alternate",
+   "One delegate per 100 members",
+   "Ten delegates",
+   "Only the state president"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Each state has two voting delegates plus one alternate.",
+   "State delegate counts do not depend on membership.",
+   "States send two voting delegates.",
+   "States send two delegates, not just the president."
+  ]
+ },
+ {
+  "id": "im25",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "How many voting delegates can a local chapter have at the NLC?",
+  "options": [
+   "Two to four, depending on chapter size",
+   "Exactly one",
+   "One per member",
+   "Ten"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Chapters get 2, 3 or 4 local voting delegates based on membership.",
+   "Chapters get at least two.",
+   "That would be far too many.",
+   "The maximum is four."
+  ]
+ },
+ {
+  "id": "im26",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What voting method is used to elect national officers?",
+  "options": [
+   "Ranked-choice ballots, with a majority needed to win",
+   "A coin toss",
+   "A show of hands with the most votes winning",
+   "The adviser chooses"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Officers are elected by ranked-choice voting and must receive a majority.",
+   "Elections are decided by votes.",
+   "Ranked ballots are used, and a majority is required.",
+   "Delegates elect national officers."
+  ]
+ },
+ {
+  "id": "im27",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Who can be an \"active\" member of the FBLA High School division?",
+  "options": [
+   "High school students who pay dues and support FBLA's purpose",
+   "Any adult who supports FBLA",
+   "Only the national officers",
+   "Only students who win at NLC"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Active members are students who pay dues. They can compete, vote and hold office.",
+   "Adults are professional or honorary members.",
+   "All dues-paying students are active members.",
+   "Membership does not depend on winning."
+  ]
+ },
+ {
+  "id": "im28",
+  "level": "medium",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which type of member pays no dues and is elected to honor service to FBLA?",
+  "options": [
+   "Honorary life member",
+   "Active member",
+   "Professional member",
+   "Voting delegate"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Honorary life members are elected to honor them and pay no dues.",
+   "Active members are students who pay dues.",
+   "Professional members, like advisers, pay dues.",
+   "A voting delegate is a role, not a membership type."
+  ]
+ },
+ {
+  "id": "im29",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which of these is a chapter event at the 2026-27 NLC?",
+  "options": [
+   "Community Service Project",
+   "Public Speaking",
+   "Accounting",
+   "Job Interview"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Community Service Project and Local Chapter Annual Business Report are the chapter events.",
+   "Public Speaking is an individual presentation event.",
+   "Accounting is an individual objective test.",
+   "Job Interview is an individual presentation event."
+  ]
+ },
+ {
+  "id": "im30",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which event is the only production event for high school in 2026-27?",
+  "options": [
+   "Computer Applications",
+   "Graphic Design",
+   "Business Plan",
+   "Website Design"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Computer Applications is the production event.",
+   "Graphic Design is a presentation event.",
+   "Business Plan is a presentation event.",
+   "Website Design is a presentation event."
+  ]
+ },
+ {
+  "id": "im31",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "To compete at the NLC, national dues must be paid by which date?",
+  "options": [
+   "March 1",
+   "January 1",
+   "June 1",
+   "September 1"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! National dues must be received by 11:59 p.m. ET on March 1.",
+   "The deadline is March 1.",
+   "June is too late. That is when the NLC happens.",
+   "Dues can be paid then, but the competition deadline is March 1."
+  ]
+ },
+ {
+  "id": "im32",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "At the NLC, how many events may a competitor enter?",
+  "options": [
+   "One individual or team event, plus one chapter event",
+   "As many as they want",
+   "Three individual events",
+   "Only one chapter event"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Members get one individual or team event and one chapter event at NLC.",
+   "There is a limit.",
+   "Only one individual or team event is allowed.",
+   "They may also enter an individual or team event."
+  ]
+ },
+ {
+  "id": "im33",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Can competitors bring their own calculators to an FBLA objective test?",
+  "options": [
+   "No. A calculator is built into the testing platform",
+   "Yes, any calculator",
+   "Yes, but only graphing calculators",
+   "Only phones may be used"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Personal calculators are not allowed. The online test has one built in.",
+   "Personal calculators are not permitted.",
+   "Graphing calculators are specifically prohibited.",
+   "Phones are prohibited during testing."
+  ]
+ },
+ {
+  "id": "im34",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "How are FBLA objective tests taken at the NLC?",
+  "options": [
+   "Online, on-site, with a proctor",
+   "On paper at home",
+   "Over the phone",
+   "As an oral exam with judges"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! NLC tests are online, proctored and taken on-site.",
+   "They are not taken at home.",
+   "They are not phone interviews.",
+   "Objective tests are multiple choice, not oral."
+  ]
+ },
+ {
+  "id": "im35",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Up to how many entries can each state send to the NLC per event?",
+  "options": [
+   "Four",
+   "One",
+   "Ten",
+   "Unlimited"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Each state may send up to four entries per event.",
+   "States can send more than one.",
+   "Ten is the number of places recognized at NLC.",
+   "There is a limit."
+  ]
+ },
+ {
+  "id": "im36",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "How many total competitive events did FBLA High School offer in 2026-27?",
+  "options": [
+   "76",
+   "12",
+   "30",
+   "150"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! There are 76 high school competitive events.",
+   "There are many more than 12.",
+   "There are more than 30. About 31 are objective tests alone.",
+   "There are 76, not 150."
+  ]
+ },
+ {
+  "id": "im37",
+  "level": "medium",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "How many 9th and 10th grade only objective tests (the \"Introduction to...\" tests) are there?",
+  "options": [
+   "Nine",
+   "Two",
+   "Five",
+   "Twenty"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! There are nine, including Introduction to FBLA and Introduction to Business Concepts.",
+   "There are more than two.",
+   "There are nine.",
+   "There are nine."
+  ]
+ },
+ {
+  "id": "im38",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "Which Business Achievement Award level asks members to design and complete a project that solves a real-world problem?",
+  "options": [
+   "Capstone Award",
+   "Contributor Award",
+   "Leader Award",
+   "Advocate Award"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Capstone (Level 4) is an 80+ hour project using design thinking.",
+   "Contributor (Level 1) covers the basics of FBLA.",
+   "Leader (Level 2) builds leadership skills.",
+   "Advocate (Level 3) builds a chosen business skill."
+  ]
+ },
+ {
+  "id": "im39",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "Which Business Achievement Award level is the first one, introducing members to FBLA?",
+  "options": [
+   "Contributor Award",
+   "Capstone Award",
+   "Advocate Award",
+   "America Award"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Contributor Award (Level 1) is about learning FBLA's basics.",
+   "Capstone is the top level.",
+   "Advocate is Level 3.",
+   "The America Award was part of the older BAA structure."
+  ]
+ },
+ {
+  "id": "im40",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "About how many times a year is Tomorrow's Business Leader published?",
+  "options": [
+   "Six",
+   "Once",
+   "Twelve",
+   "Fifty-two"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Tomorrow's Business Leader is published six times a year.",
+   "It comes out more often than once a year.",
+   "It is not monthly.",
+   "It is not weekly."
+  ]
+ },
+ {
+  "id": "im41",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "In what format is Tomorrow's Business Leader mainly published today?",
+  "options": [
+   "Digital issues read online",
+   "Daily printed newspaper",
+   "Radio broadcast",
+   "A podcast only"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Issues are published digitally and read online.",
+   "It is not a daily newspaper.",
+   "It is a magazine, not a radio show.",
+   "It is a magazine."
+  ]
+ },
+ {
+  "id": "im42",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "Which nonprofit was FBLA's national service partner for decades?",
+  "options": [
+   "March of Dimes",
+   "Red Cross",
+   "Habitat for Humanity",
+   "United Way"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA chapters supported the March of Dimes for decades.",
+   "Red Cross was not FBLA's long-time national partner.",
+   "Habitat for Humanity was not FBLA's long-time national partner.",
+   "United Way was not FBLA's long-time national partner."
+  ]
+ },
+ {
+  "id": "im43",
+  "level": "medium",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "What is the National Fall Leadership Conference (NFLC)?",
+  "options": [
+   "A fall conference with workshops and leadership training",
+   "The national competition finals",
+   "A summer camp for advisers only",
+   "An online-only test day"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The NFLC focuses on leadership and career workshops in the fall.",
+   "National finals happen at the summer NLC.",
+   "Students and advisers both attend.",
+   "It is an in-person conference."
+  ]
+ },
+ {
+  "id": "im44",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the Creed: \"I believe every person has the right to earn a living at a ___ occupation.\"",
+  "options": [
+   "useful",
+   "high-paying",
+   "business",
+   "famous"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...to earn a living at a useful occupation.\"",
+   "The Creed is about useful work, not pay.",
+   "The word is \"useful.\"",
+   "The word is \"useful.\""
+  ]
+ },
+ {
+  "id": "im45",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the last Creed line: \"I believe I have the responsibility to work efficiently and to ___.\"",
+  "options": [
+   "think clearly",
+   "earn money",
+   "win competitions",
+   "lead others"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...to work efficiently and to think clearly.\"",
+   "The line is about thinking clearly.",
+   "Winning is not part of the Creed.",
+   "The line ends \"think clearly.\""
+  ]
+ },
+ {
+  "id": "im46",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which is one of FBLA's nine goals?",
+  "options": [
+   "Encourage efficient money management",
+   "Win the most national awards",
+   "Recruit only top students",
+   "Replace business classes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! One goal is to encourage and practice efficient money management.",
+   "Winning awards is not an official goal.",
+   "FBLA welcomes all students in business programs.",
+   "FBLA supports business classes."
+  ]
+ },
+ {
+  "id": "im47",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which is one of FBLA's nine goals?",
+  "options": [
+   "Encourage scholarship and promote school loyalty",
+   "Guarantee every member a job",
+   "Create a national sports league",
+   "Elect members to public office"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Encouraging scholarship and school loyalty is one of the goals.",
+   "FBLA prepares members for careers but does not guarantee jobs.",
+   "FBLA is a business organization.",
+   "FBLA builds citizenship but does not elect members to government."
+  ]
+ },
+ {
+  "id": "im48",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "The FBLA Pledge says members will abide by FBLA's Code of Ethics and what other code?",
+  "options": [
+   "The Code of Conduct",
+   "The tax code",
+   "The dress code of their employer",
+   "The honor roll"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Pledge commits members to the Code of Ethics and the Code of Conduct.",
+   "The tax code is not mentioned.",
+   "The Pledge refers to FBLA's own Code of Conduct.",
+   "Honor roll is a school recognition."
+  ]
+ },
+ {
+  "id": "im49",
+  "level": "medium",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which is part of the FBLA Code of Ethics?",
+  "options": [
+   "Act ethically with honesty, accountability and transparency",
+   "Always put winning first",
+   "Keep information from teammates",
+   "Ignore feedback"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Acting with honesty, accountability and transparency is in the Code of Ethics.",
+   "The Code is about ethics, not winning at any cost.",
+   "The Code values trust and openness.",
+   "The Code asks members to welcome constructive feedback."
+  ]
+ },
+ {
+  "id": "ih01",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Put these in order from earliest to latest: (A) United Business Education Association sponsorship, (B) Iowa becomes first state chapter, (C) National Council for Business Education sponsors FBLA, (D) first chapter chartered.",
+  "options": [
+   "C, D, A, B",
+   "D, C, B, A",
+   "C, A, D, B",
+   "A, B, C, D"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! 1940 NCBE sponsorship, 1942 first chapter, 1946 UBEA sponsorship, 1947 Iowa.",
+   "The NCBE sponsored FBLA in 1940, before the first chapter in 1942.",
+   "The first chapter (1942) came before UBEA sponsorship (1946).",
+   "UBEA sponsorship (1946) came after the NCBE (1940)."
+  ]
+ },
+ {
+  "id": "ih02",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "What happened to the FBLA Alumni Division in 1989?",
+  "options": [
+   "It was renamed the Professional Division",
+   "It was closed",
+   "It merged with Phi Beta Lambda",
+   "It became FBLA Middle School"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The 1979 Alumni Division was renamed the Professional Division in 1989, then the FBLA Network in 2021.",
+   "It continued under a new name.",
+   "Phi Beta Lambda was the college division.",
+   "The middle school division was created in 1994."
+  ]
+ },
+ {
+  "id": "ih03",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "What financial milestone did FBLA reach in 2001?",
+  "options": [
+   "It paid off the National Center mortgage",
+   "It first charged national dues",
+   "It sold the National Center",
+   "It received its first government grant"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The National Center mortgage was paid off in 2001.",
+   "Dues existed long before 2001.",
+   "FBLA still owns the National Center.",
+   "That is not the 2001 milestone."
+  ]
+ },
+ {
+  "id": "ih04",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "In what year did FBLA celebrate its 75th anniversary?",
+  "options": [
+   "2016",
+   "2012",
+   "2017",
+   "2022"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA marked its 75th anniversary in 2016.",
+   "Not 2012.",
+   "Not 2017.",
+   "2022 is when FBLA-PBL rebranded to FBLA."
+  ]
+ },
+ {
+  "id": "ih05",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "Which pair correctly matches a year with an FBLA leadership change?",
+  "options": [
+   "1997: Jean Buckley becomes president and CEO",
+   "1973: Alexander Graham becomes executive director",
+   "2019: Edward Miller retires",
+   "2025: Jean Buckley returns as CEO"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Jean Buckley succeeded Edward Miller in 1997.",
+   "Edward Miller became executive director in 1973.",
+   "Alexander Graham succeeded Jean Buckley in 2019.",
+   "Jennifer Woods became CEO in 2025."
+  ]
+ },
+ {
+  "id": "ih06",
+  "level": "hard",
+  "topic": "FBLA History",
+  "section": "intro",
+  "q": "How many years passed between the first FBLA chapter (1942) and FBLA becoming an independent nonprofit (1969)?",
+  "options": [
+   "27 years",
+   "17 years",
+   "32 years",
+   "22 years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! 1969 minus 1942 is 27 years.",
+   "Check the math: 1969 minus 1942.",
+   "32 years would be 1974.",
+   "22 years would be 1964."
+  ]
+ },
+ {
+  "id": "ih07",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the 2025 regional realignment, which region now includes Ohio and Virginia?",
+  "options": [
+   "Eastern",
+   "Central",
+   "Southern",
+   "Western"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Ohio, Virginia and West Virginia are now in the Eastern region.",
+   "Ohio and Virginia are not in Central.",
+   "Virginia moved out of the Southern region in the realignment.",
+   "They are not in the Western region."
+  ]
+ },
+ {
+  "id": "ih08",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the 2025 regional realignment, which region includes Canada and Guam?",
+  "options": [
+   "Western",
+   "Eastern",
+   "Central",
+   "Southern"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Canada, Guam, American Samoa and the Northern Mariana Islands are in the Western region.",
+   "The Eastern region includes Puerto Rico and the U.S. Virgin Islands.",
+   "They are not in the Central region.",
+   "They are not in the Southern region."
+  ]
+ },
+ {
+  "id": "ih09",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Under the 2025 regional realignment, which region includes Puerto Rico and the U.S. Virgin Islands?",
+  "options": [
+   "Eastern",
+   "Southern",
+   "Western",
+   "Central"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Puerto Rico and the U.S. Virgin Islands are in the Eastern region.",
+   "They are not in the Southern region.",
+   "The Western region includes Pacific territories like Guam.",
+   "They are not in the Central region."
+  ]
+ },
+ {
+  "id": "ih10",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which of these states is in the Central region after the 2025 realignment?",
+  "options": [
+   "Nebraska",
+   "Colorado",
+   "Georgia",
+   "New Jersey"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Nebraska is in the Central region.",
+   "Colorado is in the Western region.",
+   "Georgia is in the Southern region.",
+   "New Jersey is in the Eastern region."
+  ]
+ },
+ {
+  "id": "ih11",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "According to the bylaws, at least how many local chapters are needed before a state chapter can be chartered?",
+  "options": [
+   "Five",
+   "Two",
+   "Ten",
+   "Twenty-five"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! A state charter requires at least five local chapters.",
+   "Two is not enough.",
+   "The minimum is five.",
+   "The minimum is five."
+  ]
+ },
+ {
+  "id": "ih12",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Who appoints committees at the national level and serves as a non-voting member of all committees?",
+  "options": [
+   "The national president",
+   "The national secretary",
+   "The parliamentarian",
+   "The chair of the board"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The national president appoints committees and is an ex-officio, non-voting member of them.",
+   "The secretary keeps records.",
+   "The parliamentarian advises on procedure.",
+   "The board chair is an adult board member."
+  ]
+ },
+ {
+  "id": "ih13",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which national officer's duties include presenting an annual financial report at the National Leadership Conference?",
+  "options": [
+   "Treasurer",
+   "Secretary",
+   "Regional vice president",
+   "Parliamentarian"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The national treasurer presents an annual financial report at the NLC.",
+   "The secretary keeps minutes and records.",
+   "Vice presidents help lead their regions.",
+   "The parliamentarian advises on procedure."
+  ]
+ },
+ {
+  "id": "ih14",
+  "level": "hard",
+  "topic": "FBLA Organization",
+  "section": "intro",
+  "q": "Which national officer keeps the records and minutes of business meetings and executive council meetings?",
+  "options": [
+   "Secretary",
+   "Treasurer",
+   "President",
+   "Regional vice president"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The national secretary keeps records and provides minutes.",
+   "The treasurer handles financial reports.",
+   "The president presides over meetings.",
+   "Vice presidents focus on their regions."
+  ]
+ },
+ {
+  "id": "ih15",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "According to the bylaws, what is FBLA's fiscal year?",
+  "options": [
+   "August 1 through July 31",
+   "January 1 through December 31",
+   "July 1 through June 30",
+   "September 1 through August 31"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws set the fiscal year from August 1 to July 31.",
+   "FBLA does not use the calendar year.",
+   "It starts in August, not July.",
+   "It starts August 1."
+  ]
+ },
+ {
+  "id": "ih16",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Who sets the amount of national dues?",
+  "options": [
+   "State voting delegates, by majority vote at the NLC",
+   "Each local chapter on its own",
+   "The national president alone",
+   "The U.S. Department of Education"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! National dues are set by a majority vote of state voting delegates at the NLC.",
+   "Local chapters can set local dues, but not national dues.",
+   "One officer cannot set dues.",
+   "The government does not set FBLA dues."
+  ]
+ },
+ {
+  "id": "ih17",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Is proxy voting allowed for voting delegates at the National Leadership Conference?",
+  "options": [
+   "No, proxy voting is not permitted",
+   "Yes, any member can vote for another",
+   "Yes, but only for the president",
+   "Only for absent advisers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws do not allow proxy voting.",
+   "Delegates must vote for themselves.",
+   "Proxy voting is not allowed for any office.",
+   "Advisers are not voting delegates."
+  ]
+ },
+ {
+  "id": "ih18",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What is the quorum for business at the National Leadership Conference?",
+  "options": [
+   "A majority of registered voting delegates",
+   "All members present",
+   "Ten delegates",
+   "Two-thirds of all chapters"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Quorum is a majority of registered voting delegates.",
+   "Quorum counts voting delegates, not all members.",
+   "Quorum is a majority, not a fixed number.",
+   "Quorum is a majority of registered voting delegates."
+  ]
+ },
+ {
+  "id": "ih19",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "What vote does the National Executive Council need to adopt operating policies?",
+  "options": [
+   "Three-fourths",
+   "Simple majority",
+   "Two-thirds",
+   "Unanimous"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The council adopts operating policies by a three-fourths vote, subject to board approval.",
+   "A majority is not enough for council policies.",
+   "Two-thirds is the vote for bylaw amendments.",
+   "Unanimous is not required."
+  ]
+ },
+ {
+  "id": "ih20",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which rule applies to the home states of national officers?",
+  "options": [
+   "No two national officers may come from the same state chapter",
+   "All officers must come from the host state of the NLC",
+   "Each officer must be from a different division",
+   "Officers must live within 50 miles of Reston"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The bylaws say no two national officers may come from the same state chapter.",
+   "Officers come from many states.",
+   "All High School officers are in the same division.",
+   "There is no location rule like that."
+  ]
+ },
+ {
+  "id": "ih21",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which is a requirement to run for national office?",
+  "options": [
+   "Having held an elective office in a local chapter",
+   "Winning first place at the NLC",
+   "Being a senior in high school",
+   "Being a member for at least four years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Candidates must have held an elective chapter office, among other requirements.",
+   "Winning at NLC is not required.",
+   "Candidates need at least one full year left in school, so seniors usually cannot run.",
+   "There is no four-year membership rule."
+  ]
+ },
+ {
+  "id": "ih22",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Why can't a graduating senior usually run for national office?",
+  "options": [
+   "Candidates must have at least one full year of school left to serve",
+   "Seniors cannot be FBLA members",
+   "Only freshmen can run",
+   "Seniors must be advisers"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Officers serve a one-year term, so candidates must have a full year of school remaining.",
+   "Seniors can be members.",
+   "Students in different grades can run.",
+   "Students cannot be advisers."
+  ]
+ },
+ {
+  "id": "ih23",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "When does a national officer's term begin?",
+  "options": [
+   "When the National Leadership Conference closes",
+   "On January 1",
+   "On the first day of school",
+   "When the state conference ends"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Terms begin at the close of the NLC where the officers are elected.",
+   "Terms do not follow the calendar year.",
+   "Terms start in the summer at NLC.",
+   "National officers are elected at NLC, not state conferences."
+  ]
+ },
+ {
+  "id": "ih24",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Under the bylaws, who can use the FBLA name?",
+  "options": [
+   "Only chartered chapters in good standing",
+   "Any business club",
+   "Any school, with or without a chapter",
+   "Any company that sponsors an event"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Only chapters chartered by FBLA and in good standing may use the name.",
+   "Clubs must be chartered.",
+   "A school needs a chartered chapter.",
+   "Sponsors cannot use the name as their own."
+  ]
+ },
+ {
+  "id": "ih25",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which law protects the FBLA emblem, according to the bylaws?",
+  "options": [
+   "The Trademark Act of 1946",
+   "The Copyright Act of 1976",
+   "The Civil Rights Act of 1964",
+   "The Sherman Antitrust Act"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The emblem is protected by trademark registration under the Trademark Act of 1946.",
+   "Copyright protects creative works like books and music.",
+   "The Civil Rights Act is about discrimination.",
+   "The Sherman Act is about monopolies."
+  ]
+ },
+ {
+  "id": "ih26",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Which type of FBLA member is NOT allowed to vote or hold office, even though they pay dues?",
+  "options": [
+   "Professional member",
+   "Active member",
+   "Voting delegate",
+   "National officer"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Professional members (like advisers) pay dues but cannot compete, vote or hold office.",
+   "Active members can vote and hold office.",
+   "Voting delegates are active members who vote.",
+   "National officers hold office by definition."
+  ]
+ },
+ {
+  "id": "ih27",
+  "level": "hard",
+  "topic": "FBLA Bylaws",
+  "section": "intro",
+  "q": "Under the bylaws, which members can be voting delegates and hold national office?",
+  "options": [
+   "Active members",
+   "Professional members",
+   "Honorary life members",
+   "National honorary life members"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Only active (student) members can vote as delegates and hold office.",
+   "Professional members cannot vote or hold office.",
+   "Honorary life members cannot vote or hold office.",
+   "National honorary life members cannot vote or hold office."
+  ]
+ },
+ {
+  "id": "ih28",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "At the NLC, how many competitors per event are recognized on stage?",
+  "options": [
+   "Up to 10",
+   "Only the top 3",
+   "Up to 25",
+   "Every competitor"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! NLC recognizes up to 10 places per event.",
+   "More than three places are recognized.",
+   "Recognition goes to the top 10.",
+   "Only the top finishers are recognized."
+  ]
+ },
+ {
+  "id": "ih29",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "If a member placed in the top 10 of an event at a past NLC, can they compete in that same event again at NLC?",
+  "options": [
+   "No, they may not repeat that event",
+   "Yes, as many times as they like",
+   "Only if they placed 10th",
+   "Only in odd-numbered years"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Members who placed in the top 10 at NLC cannot compete in that event again.",
+   "There is a repeat rule for top 10 finishers.",
+   "All top 10 finishers are covered.",
+   "There is no odd-year rule."
+  ]
+ },
+ {
+  "id": "ih30",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "What is the dress code penalty at the NLC for a competitor who is not in proper attire?",
+  "options": [
+   "Five points",
+   "Immediate disqualification in all cases",
+   "No penalty",
+   "Fifty points"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The NLC dress code penalty is five points.",
+   "It is a point deduction, not automatic disqualification.",
+   "There is a penalty.",
+   "The penalty is five points."
+  ]
+ },
+ {
+  "id": "ih31",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "At the NLC, how are ties broken on an objective test?",
+  "options": [
+   "By comparing pre-selected questions, then the faster submission time",
+   "By a coin flip",
+   "By who registered first",
+   "Ties are never broken"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Tie-breakers compare 10, then 20 pre-selected questions, then submission time.",
+   "Coin flips are not used.",
+   "Registration time does not matter.",
+   "Ties are broken."
+  ]
+ },
+ {
+  "id": "ih32",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which list contains only 9th and 10th grade only events?",
+  "options": [
+   "Introduction to FBLA, Introduction to Business Concepts, Introduction to Public Speaking",
+   "Introduction to FBLA, Accounting, Business Law",
+   "Public Speaking, Job Interview, Business Plan",
+   "Economics, Personal Finance, Introduction to Marketing Concepts"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! All three are \"Introduction\" events for 9th and 10th graders.",
+   "Accounting and Business Law are open to all grades.",
+   "These are all open to all high school grades.",
+   "Economics and Personal Finance are open to all grades."
+  ]
+ },
+ {
+  "id": "ih33",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which of these is a 9th and 10th grade only presentation event (not a test)?",
+  "options": [
+   "Introduction to Business Presentation",
+   "Introduction to Business Concepts",
+   "Introduction to FBLA",
+   "Introduction to Information Technology"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Introduction to Business Presentation is a presentation event.",
+   "Introduction to Business Concepts is an objective test.",
+   "Introduction to FBLA is an objective test.",
+   "Introduction to Information Technology is an objective test."
+  ]
+ },
+ {
+  "id": "ih34",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "The Introduction to FBLA test covers five areas. Which list matches them?",
+  "options": [
+   "Organization; Bylaws; Competitive Events; National Publications; Mission, Pledge, Creed and Goals",
+   "Accounting; Marketing; Economics; Law; Finance",
+   "Public Speaking; Interviewing; Writing; Ethics; Teamwork",
+   "History; Geography; Math; Science; English"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Those are the five competency areas listed in the event guidelines.",
+   "Those are general business subjects, not this test's areas.",
+   "Those are communication skills, not this test's areas.",
+   "Those are school subjects."
+  ]
+ },
+ {
+  "id": "ih35",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "You have 50 minutes for 100 questions. About how long can you spend per question on average?",
+  "options": [
+   "30 seconds",
+   "1 minute",
+   "5 seconds",
+   "2 minutes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! 50 minutes is 3,000 seconds, divided by 100 questions is 30 seconds each.",
+   "That would take 100 minutes.",
+   "That would only use about 8 minutes.",
+   "That would take 200 minutes."
+  ]
+ },
+ {
+  "id": "ih36",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which event is a team role play in 2026-27 where members demonstrate how to run a meeting?",
+  "options": [
+   "Parliamentary Procedure",
+   "Introduction to Parliamentary Procedure",
+   "Business Ethics",
+   "Public Speaking"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Parliamentary Procedure is the team role play.",
+   "Introduction to Parliamentary Procedure is an objective test.",
+   "Business Ethics is a presentation event.",
+   "Public Speaking is an individual presentation."
+  ]
+ },
+ {
+  "id": "ih37",
+  "level": "hard",
+  "topic": "FBLA Competitive Events",
+  "section": "intro",
+  "q": "Which of these is NOT an FBLA competitive event category?",
+  "options": [
+   "Athletic events",
+   "Objective tests",
+   "Role plays",
+   "Chapter events"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! FBLA has objective tests, role plays, presentations, production and chapter events, but no athletic events.",
+   "Objective tests are a category.",
+   "Role plays are a category.",
+   "Chapter events are a category."
+  ]
+ },
+ {
+  "id": "ih38",
+  "level": "hard",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "About how many hours does the Capstone Award (BAA Level 4) take?",
+  "options": [
+   "80 or more hours",
+   "1 to 2 hours",
+   "4 to 6 hours",
+   "8 to 10 hours"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Capstone takes 80+ hours.",
+   "1 to 2 hours is the Contributor Award.",
+   "4 to 6 hours is the Leader Award.",
+   "8 to 10 hours is the Advocate Award."
+  ]
+ },
+ {
+  "id": "ih39",
+  "level": "hard",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "Which Business Achievement Award level focuses on studying business concepts tied to a member's career goals?",
+  "options": [
+   "Advocate Award",
+   "Contributor Award",
+   "Leader Award",
+   "Capstone Award"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Advocate Award (Level 3) builds a chosen business skill or content area.",
+   "Contributor (Level 1) covers FBLA basics.",
+   "Leader (Level 2) covers leadership.",
+   "Capstone (Level 4) is a real-world project."
+  ]
+ },
+ {
+  "id": "ih40",
+  "level": "hard",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "What extra opportunity do members who finish the Capstone Award have?",
+  "options": [
+   "Submit their project for a competitive review at the NLC",
+   "Become an automatic national officer",
+   "Skip all state competitions",
+   "Receive free lifetime dues"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Capstone projects can be submitted for the BAA Capstone Competitive Review, with a cash grand prize.",
+   "National officers are elected.",
+   "Capstone does not affect competition qualification.",
+   "Capstone does not give free dues."
+  ]
+ },
+ {
+  "id": "ih41",
+  "level": "hard",
+  "topic": "FBLA Publications & Programs",
+  "section": "intro",
+  "q": "What does a local chapter submit in the \"Local Chapter Annual Business Report\" event?",
+  "options": [
+   "A report of the chapter's activities and accomplishments for the year",
+   "A single member's tax return",
+   "A business plan for a new company",
+   "A video advertisement"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! It is a chapter event documenting the chapter's year.",
+   "It is about the chapter, not one member's taxes.",
+   "Business Plan is a separate event.",
+   "Video events are separate."
+  ]
+ },
+ {
+  "id": "ih42",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the Creed: \"I believe the future depends on mutual understanding and ___ among business, labor, religious, family, and educational institutions...\"",
+  "options": [
+   "cooperation",
+   "competition",
+   "profit",
+   "regulation"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...mutual understanding and cooperation among business, labor, religious, family, and educational institutions.\"",
+   "The Creed stresses cooperation, not competition.",
+   "Profit is not in this line.",
+   "Regulation is not in this line."
+  ]
+ },
+ {
+  "id": "ih43",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the Creed: \"...carry on that occupation in a manner that brings the greatest good to the greatest ___.\"",
+  "options": [
+   "number",
+   "company",
+   "nation",
+   "leaders"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...the greatest good to the greatest number.\"",
+   "The word is \"number.\"",
+   "The word is \"number.\"",
+   "The word is \"number.\""
+  ]
+ },
+ {
+  "id": "ih44",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the Creed: \"I believe every person should actively work toward improving social, political, community, and ___ life.\"",
+  "options": [
+   "family",
+   "business",
+   "school",
+   "personal"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...social, political, community, and family life.\"",
+   "The word is \"family.\"",
+   "The word is \"family.\"",
+   "The word is \"family.\""
+  ]
+ },
+ {
+  "id": "ih45",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Complete the Creed: \"I believe every person should take responsibility for carrying out assigned tasks in a manner that brings credit to self, associates, school, and ___.\"",
+  "options": [
+   "community",
+   "country",
+   "family",
+   "FBLA"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! \"...credit to self, associates, school, and community.\"",
+   "The word is \"community.\"",
+   "Family appears in a different line.",
+   "The word is \"community.\""
+  ]
+ },
+ {
+  "id": "ih46",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which statement ends with \"I promise to use my abilities to make the world a better place for everyone\"?",
+  "options": [
+   "The FBLA Creed",
+   "The FBLA Pledge",
+   "The FBLA mission",
+   "The FBLA Code of Ethics"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! This is the end of the last line of the Creed.",
+   "The Pledge is about supporting the mission and following the codes.",
+   "The mission is one sentence about inspiring and preparing students.",
+   "The Code of Ethics is a list of commitments."
+  ]
+ },
+ {
+  "id": "ih47",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which of these is NOT one of FBLA's nine goals?",
+  "options": [
+   "Guarantee every member a college scholarship",
+   "Develop competent, aggressive business leadership",
+   "Develop character, prepare for useful citizenship and foster patriotism",
+   "Assist students in establishing occupational goals"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Guaranteeing scholarships is not a goal. The other three are official goals.",
+   "Developing business leadership is the first goal.",
+   "Character, citizenship and patriotism is an official goal.",
+   "Establishing occupational goals is an official goal."
+  ]
+ },
+ {
+  "id": "ih48",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which FBLA goal is about individual projects?",
+  "options": [
+   "Encourage members to take part in individual projects that improve home, business and community",
+   "Encourage members to complete projects only for grades",
+   "Require each member to start a business",
+   "Limit projects to competitive events"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! One goal is to encourage individual projects that improve home, business and community.",
+   "The goal is about improving the community, not grades.",
+   "Starting a business is not required.",
+   "Projects go beyond competitions."
+  ]
+ },
+ {
+  "id": "ih49",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "How many commitments are in the FBLA Code of Ethics?",
+  "options": [
+   "Eight",
+   "Seven",
+   "Nine",
+   "Ten"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Code of Ethics has eight commitments.",
+   "Seven is the number of Creed lines.",
+   "Nine is the number of goals.",
+   "There are eight."
+  ]
+ },
+ {
+  "id": "ih50",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "Which is the correct match?",
+  "options": [
+   "Creed: 7 lines; Goals: 9; Code of Ethics: 8",
+   "Creed: 9 lines; Goals: 7; Code of Ethics: 8",
+   "Creed: 8 lines; Goals: 9; Code of Ethics: 7",
+   "Creed: 7 lines; Goals: 8; Code of Ethics: 9"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! Seven Creed lines, nine goals and eight Code of Ethics commitments.",
+   "The Creed has 7 lines and there are 9 goals.",
+   "The Creed has 7 lines and the Code has 8.",
+   "There are 9 goals and 8 Code commitments."
+  ]
+ },
+ {
+  "id": "ih51",
+  "level": "hard",
+  "topic": "Mission, Pledge, Creed & Goals",
+  "section": "intro",
+  "q": "The FBLA Pledge asks members to develop the qualities needed to become what?",
+  "options": [
+   "Community-minded business leaders",
+   "Millionaires",
+   "National officers",
+   "Professional athletes"
+  ],
+  "answer": 0,
+  "why": [
+   "Correct! The Pledge echoes the mission: becoming community-minded business leaders.",
+   "Wealth is not mentioned.",
+   "Not every member is expected to be a national officer.",
+   "FBLA is a business organization."
   ]
  }
 ]
